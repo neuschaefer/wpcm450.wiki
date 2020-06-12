@@ -1,5 +1,6 @@
  Physical address                                                                                                    | Description
 ---------------------------------------------------------------------------------------------------------------------|------------------------------------------
+[0x00000000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/include/asm-arm/arch-wpcm450/map.h#L66)   | DRAM
  0x40000000                                                                                                          | memory-mapped SPI flash
 [0xb0000000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L33)   | [System Global Control Registers](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L26)
 [0xb0000200](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L34)   | [Clock Registers](./Clocks-and-resets)

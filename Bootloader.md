@@ -1,0 +1,88 @@
+The ATEN firmware for WPCM450 on Supermicro boards comes with a custom bootloader that has some interactive commands.
+
+```
+bootloader > h
+
+W90P710 Command Shell v1.0 Rebuilt on Mar 23 2012 at 17:48:54
+
+H        Display the available commands
+B        Set Baud Rate
+D        Display memory. D -? for help
+E        Edit memory. E -? for help
+G        Goto address
+I        information
+MX       Xmodem download
+MT       TFTP download
+FT       Program the flash by TFTP. FT -? for help
+FX       Program the flash by Xmodem. FX -? for help
+CP       Memory copy
+LS       List the images in the flash
+SET      Setting boot loader configuration. SET -? for help
+CHK      Check the flash
+RUN      Execute image
+DEL      DEL the image or flash block
+MSET     Fill memory
+TERM     Change the terminal output port
+BOOT     Reboot the system
+CACHE    Cache setting
+UNZIP    Unzip image
+ATTRIB   Change the image attribution
+MEMREAD  Upload Read from memory
+MEMWRITE Download write to memory sequence of values
+
+bootloader >
+```
+
+
+## E - edit memory
+
+This command lets you interactively change memory. To change the presented value, it must first be removed with backspace (which in this case must be entered as ^H)
+
+```
+bootloader > e 0x00010000
+[10000]  E3A0020B --> E3A0020B
+[10004]  4001DD78 --> E3A01041
+[10008]  e5c010_
+```
+
+Once you're done inputting values, press the ESC key.
+
+
+## Flash partition format
+
+The bootloader keeps track of flash partitions through their footers. 
+
+```
+Image: 3 name:kernel base:0x40980000 size:0x00112AA8 exec:0x00008000 -acxz
+```
+
+```
+00a9ffc0  ff ff ff ff ff ff ff ff  ff ff ff ff 03 00 00 00  |................|
+00a9ffd0  00 00 98 40 a8 2a 11 00  00 80 00 00 00 80 00 00  |...@.*..........|
+00a9ffe0  6b 65 72 6e 65 6c 00 00  00 00 00 00 00 00 00 00  |kernel..........|
+00a9fff0  0a 78 dd 57 9f ff ff a0  17 00 00 00 c3 8b 05 58  |.x.W...........X|
+```
+
+Footers are at offset 0xffc0 after 64 KiB alignment and have the following format:
+
+ offset  | type   | description
+---------|--------|-----------------------------------------------------------
+  0x0c   |  u32   | image number
+  0x10   |  u32   | base
+  0x14   |  u32   | size
+  0x18   |  u32   | exec address
+  0x20   |  string| image name
+  0x30   |  u32   | some kind of checksum over the content
+  0x38   |  u8    | attributes
+  0x3c   |  u32   | some kind of checksum over the footer
+
+
+### Attributes
+
+ bitmask | ATTRIB command flag | description
+---------|---------------------|----------------------------------------------
+    1    |    -a               | active image
+    2    |    -c               | copy image to RAM
+    4    |    -x               | executable image
+    8    |    -f               | filesystem image
+   16    |    -z               | the image is [ZIP](https://en.wikipedia.org/wiki/Zip_(file_format)) compressed

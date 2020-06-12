@@ -30,5 +30,6 @@
 [0xb8009000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L58)   | ADC
 [0xb800b000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L59)   | AES
  0xc0000000                                                                                                          | memory-mapped SPI flash
+[0xc6000000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L67)   | internal RAM, 0x400 bytes
 [0xc8000000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L69)   | "FIU"/[boot SPI flash controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/drivers/mtd/spichips/hermon_spi.c#L32)
 [0xc8001000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L71)   | Shared memory(?)

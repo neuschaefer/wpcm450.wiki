@@ -50,7 +50,9 @@ Once you're done inputting values, press the ESC key.
 
 ## Flash partition format
 
-The bootloader keeps track of flash partitions through their footers. 
+The bootloader keeps track of flash partitions through their footers.
+
+The ATEN SDK includes [a tool](https://github.com/Knogle/Supermicro-Nuvoton-WPCM450-IPMI-ATEN/blob/master/SDK/MKIMG_Tool/Host/HERMON/mkimage.c) to write such footers.
 
 ```
 Image: 3 name:kernel base:0x40980000 size:0x00112AA8 exec:0x00008000 -acxz

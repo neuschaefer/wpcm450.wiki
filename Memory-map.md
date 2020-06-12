@@ -1,15 +1,15 @@
  Physical address                                                                                                    | Description
 ---------------------------------------------------------------------------------------------------------------------|------------------------------------------
 [0xb0000000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L33)   | [System Global Control Registers](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L26)
-[0xb0000200](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L34)   | [Clock Registers](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L81)
+[0xb0000200](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L34)   | [Clock Registers](./Clocks-and-resets)
 [0xb0001000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L35)   | [Memory controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L95)
 [0xb0002000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L36)   | [Ethernet MAC 1](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/drivers/net/arm/wpcm450_mac.c)
 [0xb0003000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L37)   | Ethernet MAC 2
 [0xb0005000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/include/asm-arm/arch-wpcm450/map.h#L108)  | USB 2.0 device controller
 [0xb0006000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/include/asm-arm/arch-wpcm450/map.h#L113)  | USB 1.1 device controller
 [0xb0010000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L40)   | "VCD"
-[0xb8000000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L41)   | UART0
-[0xb8000100](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L42)   | UART1
+[0xb8000000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L41)   | [UART0](./UARTs)
+[0xb8000100](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L42)   | [UART1](./UARTs)
 [0xb8000200](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L43)   | PECI
 [0xb8000300](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L44)   | "GFXI"
 [0xb8001000](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L45)   | [Timer](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L37)

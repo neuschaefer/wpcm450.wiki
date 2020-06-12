@@ -88,3 +88,24 @@ Footers are at offset 0xffc0 after 64 KiB alignment and have the following forma
    4     |    -x               | executable image
    8     |    -f               | filesystem image
   16     |    -z               | the image is [ZIP](https://en.wikipedia.org/wiki/Zip_(file_format)) compressed
+
+
+## TFTP
+
+New flash partitions (aka. images) can be installed over the network with the `FT` command:
+
+```
+bootloader > ft 7 scream 0x40e00000 0x40e00000 -x
+Find image 7 existed!
+Do you want to delete it?[y/N]
+Deleting image 7 ...
+.Waiting for download ...
+TFTP client: 192.168.2.18
+Download OK, file size:16
+
+Flash programming ...
+.
+bootloader >
+```
+
+Note that you shouldn't delete or overwrite image 4 (2ndFS) because it contains the `ATENs_FW` signature. Without this signature, the bootloaders enters a recovery mode instead of booting the kernel.

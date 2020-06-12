@@ -81,8 +81,8 @@ Footers are at offset 0xffc0 after 64 KiB alignment and have the following forma
 
  bitmask | ATTRIB command flag | description
 ---------|---------------------|----------------------------------------------
-    1    |    -a               | active image
-    2    |    -c               | copy image to RAM
-    4    |    -x               | executable image
-    8    |    -f               | filesystem image
-   16    |    -z               | the image is [ZIP](https://en.wikipedia.org/wiki/Zip_(file_format)) compressed
+   1     |    -a               | active image
+   2     |    -c               | copy image to RAM
+   4     |    -x               | executable image
+   8     |    -f               | filesystem image
+  16     |    -z               | the image is [ZIP](https://en.wikipedia.org/wiki/Zip_(file_format)) compressed

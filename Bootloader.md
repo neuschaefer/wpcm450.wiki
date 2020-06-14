@@ -128,4 +128,6 @@ Flash programming ...
 bootloader >
 ```
 
-Note that you shouldn't delete or overwrite image 4 (2ndFS) because it contains the `ATENs_FW` signature. Without this signature, the bootloaders enters a recovery mode instead of booting the kernel.
+Things to note:
+- If you delete or overwrite image 4 (2ndFS), the ATEN symbol is also deleted. Without the bootloader enters a recovery mode instead of booting the kernel.
+- If you upload an image with `ft`, the footer is actively stipped, and a new one is added unless you specify the `-nofooter` option

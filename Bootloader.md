@@ -133,5 +133,4 @@ bootloader >
 
 Things to note:
 - If you delete or overwrite image 4 (2ndFS), the ATEN symbol is also deleted. Without the bootloader enters a recovery mode instead of booting the kernel.
-- If you upload an image with `ft`, the footer is actively stipped, and a new one is added unless you specify the `-nofooter` option
 - Make sure that you configure your TFTP client to use binary mode. Netascii mode causes all `0a` bytes to be replaced by `0d 0a`!

@@ -132,5 +132,5 @@ bootloader >
 ```
 
 Things to note:
-- If you delete or overwrite image 4 (2ndFS), the ATEN symbol is also deleted. Without the bootloader enters a recovery mode instead of booting the kernel.
+- If you delete or overwrite image 4 (2ndFS), the ATEN symbol is also deleted. Without the bootloader enters a recovery mode instead of booting the kernel. You can, however, move the ATEN symbol into another image (for example, the kernel).
 - Make sure that you configure your TFTP client to use binary mode. Netascii mode causes all `0a` bytes to be replaced by `0d 0a`!

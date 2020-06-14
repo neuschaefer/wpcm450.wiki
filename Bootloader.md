@@ -72,9 +72,11 @@ Footers are at offset 0xffc0 after 64 KiB alignment and have the following forma
   0x0c   |  u32   | image number
   0x10   |  u32   | base
   0x14   |  u32   | size
-  0x18   |  u32   | exec address
+  0x18   |  u32   | load address
+  0x1c   |  u32   | exec address
   0x20   |  string| image name
   0x30   |  u32   | some kind of checksum over the content
+  0x34   |  u32   | magic number (0xA0FFFF9F)
   0x38   |  u8    | attributes
   0x3c   |  u32   | some kind of checksum over the footer
 
@@ -88,6 +90,24 @@ Footers are at offset 0xffc0 after 64 KiB alignment and have the following forma
    4     |    -x               | executable image
    8     |    -f               | filesystem image
   16     |    -z               | the image is [ZIP](https://en.wikipedia.org/wiki/Zip_(file_format)) compressed
+
+
+### ATEN symbol
+
+To indicate that the flash is complete, the last 64 KiB block of the last image (2ndFS) includes a signature, the _ATEN SYMBOL_:
+
+```
+00ddffb0  ff ff ff 41 54 45 4e 73  5f 46 57 03 38 71 ac 28  |...ATENs_FW.8q.(|
+00ddffc0  dd 95 17 ff ff ff ff ff  ff ff ff ff 04 00 00 00  |................|
+```
+
+ offset  | type   | description
+---------|--------|-----------------------------------------------------------
+ 0xffb3  | u8[8]  | "ATENs_FW"
+ 0xffbb  | u8     | unknown
+ 0xffbc  | u8     | unknown
+ 0xffbd  | u32    | a CRC32 checksum over an unknown area
+ 0xffc0  | --     | there should be an image footer here
 
 
 ## TFTP

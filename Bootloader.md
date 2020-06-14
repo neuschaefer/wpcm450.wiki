@@ -55,7 +55,10 @@ The bootloader keeps track of flash partitions through their footers.
 The ATEN SDK includes [a tool](https://github.com/Knogle/Supermicro-Nuvoton-WPCM450-IPMI-ATEN/blob/master/SDK/MKIMG_Tool/Host/HERMON/mkimage.c) to write such footers.
 
 ```
+Image: 0 name:BOOT INFO base:0x40010000 size:0x0000FFC8 exec:0x40010000 -f
+Image: 2 name:1stFS base:0x40180000 size:0x007FC000 exec:0x00D00000 -f
 Image: 3 name:kernel base:0x40980000 size:0x00112AA8 exec:0x00008000 -acxz
+Image: 4 name:2ndFS base:0x40B80000 size:0x00255000 exec:0x00D00000 -f
 ```
 
 ```

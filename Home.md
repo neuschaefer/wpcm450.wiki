@@ -1,4 +1,4 @@
-The Nuvoton WPCM450 is a BMC which was used in server mainboards from many vendors.
+The Nuvoton WPCM450 is a BMC which was used in server mainboards from multiple vendors.
 
 ## Features
 

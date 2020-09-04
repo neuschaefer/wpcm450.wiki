@@ -1,6 +1,6 @@
 UART 0 and 1 are 8-bit, 8250-style UARTs.
 
-The baud rate it calculated in a non-standard way.
+The baud rate is calculated in a non-standard way.
 
 [Physical address](./Memory-map) | [IRQ](./Interrupts) | Description
 ---------------------------------|---------------------|----------------

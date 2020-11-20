@@ -1,4 +1,4 @@
-UART 0 and 1 are 8-bit, 8250-style UARTs.
+UART 0 and 1 are 32-bit, 8250-style UARTs.
 
 The baud rate is calculated in a non-standard way.
 

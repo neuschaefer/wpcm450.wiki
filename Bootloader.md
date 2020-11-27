@@ -134,3 +134,12 @@ bootloader >
 Things to note:
 - If you delete or overwrite image 4 (2ndFS), the ATEN symbol is also deleted. Without the bootloader enters a recovery mode instead of booting the kernel. You can, however, move the ATEN symbol into another image (for example, the kernel).
 - Make sure that you configure your TFTP client to use binary mode. Netascii mode causes all `0a` bytes to be replaced by `0d 0a`!
+
+
+## Installing custom code
+
+- The 2ndFS partition (at 0x40b80000) can be removed without making the original kernel and userspace unusable (it will just lack the web UI)
+- By placing the new kernel at 0x40b80000, it can be accessed from the original kernel (through the right /dev/mtd partition)
+- There is enough free space between the original kernel and 0x40b80000 to install something else there, such as a monitor program (see src/)
+- To install the monitor, run `ft 6 monitor 0x40b00000 0x8000 -acx` and send `src/monitor.bin` via TFTP
+- To install a custom kernel, run `ft 7 newkern 0x40b80000 0x8000 -acx` and send the zImage via TFTP

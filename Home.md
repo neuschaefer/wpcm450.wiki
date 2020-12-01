@@ -1,5 +1,6 @@
 The Nuvoton WPCM450 is a BMC which was used in server mainboards from multiple vendors.
-The code name of this chip is _Hermon_
+
+The code name of this chip is _Hermon_.
 
 ## Features
 

@@ -1,6 +1,6 @@
 UART 0 and 1 are 32-bit, 8250-style UARTs.
 
-The baud rate is calculated in a non-standard way.
+They have the same [quirks](https://elixir.bootlin.com/linux/latest/source/drivers/tty/serial/8250/8250_port.c#L2496) as newer Nuvoton UARTs, including a different forula for the baud rate divisor.
 
 [Physical address](./Memory-map) | [IRQ](./Interrupts) | Description
 ---------------------------------|---------------------|----------------

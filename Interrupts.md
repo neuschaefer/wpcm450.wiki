@@ -29,24 +29,24 @@ A very similar interrupt controller is found in the Winbond W90N745 SoC.
 
  Offset  | type  | name  | description
 ---------|-------|-------|----------------------------------------------
- `0000`  |       | SCR0  | Source control register 0
- `0004`  |       | SCR1  | Source control register 1
+ `0000`  |  u32  | SCR0  | Source control register 0
+ `0004`  |  u32  | SCR1  | Source control register 1
   ...    |  ...  | ...   |
- `007c`  |       | SCR31 | Source control register 31
- `0084`  |       | GEN   |
- `0088`  |       | GRSR  |
- `0100`  |       | IRSR  | Interrupt raw status register
- `0104`  |       | IASR  | Interrupt active status register
- `0108`  |       | ISR   | Interrupt status register
- `010c`  |       | IPER  | Interrupt priority encoding register
- `0110`  |       | ISNR  | Interrupt source number register
- `0114`  |       | IMR   | Interrupt mask register
- `0118`  |       | OISR  | Output interrupt status register
- `0120`  |       | MECR  | Mask enable command register
- `0124`  |       | MDCR  | Mask disable command register
- `0128`  |       | SSCR  | Source set command register
- `012c`  |       | SCCR  | Source clear command register
- `0130`  |       | EOSCR | End of service command register
+ `007c`  |  u32  | SCR31 | Source control register 31
+ `0084`  |  u32  | GEN   |
+ `0088`  |  u32  | GRSR  |
+ `0100`  |  u32  | IRSR  | Interrupt raw status register
+ `0104`  |  u32  | IASR  | Interrupt active status register
+ `0108`  |  u32  | ISR   | Interrupt status register
+ `010c`  |  u32  | IPER  | Interrupt priority encoding register
+ `0110`  |  u32  | ISNR  | Interrupt source number register
+ `0114`  |  u32  | IMR   | Interrupt mask register
+ `0118`  |  u32  | OISR  | Output interrupt status register
+ `0120`  |  u32  | MECR  | Mask enable command register
+ `0124`  |  u32  | MDCR  | Mask disable command register
+ `0128`  |  u32  | SSCR  | Source set command register
+ `012c`  |  u32  | SCCR  | Source clear command register
+ `0130`  |  u32  | EOSCR | End of service command register
 
 
 ## References

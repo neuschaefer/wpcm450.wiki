@@ -1,6 +1,6 @@
-The Nuvoton WPCM450 is a BMC which was used in server mainboards from multiple vendors.
-
-The code name of this chip is _Hermon_.
+The Nuvoton WPCM450, codenamed _Hermon_ is a BMC which was used in server
+mainboards from multiple vendors. It is closely related to the earlier Winbond
+W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
 
 ## Features
 
@@ -14,3 +14,4 @@ The code name of this chip is _Hermon_.
 - [Supermicro SCI-LN4F notes](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
 - [ATEN's port of Linux 2.6.17](https://github.com/neuschaefer/linux/tree/vendor/wpcm450-aten)
 - [AMI's port of Linux 2.6.24](https://github.com/neuschaefer/linux/tree/vendor/wpcm450-ami)
+- [My own WIP Linux branch](https://github.com/neuschaefer/linux/tree/wpcm)

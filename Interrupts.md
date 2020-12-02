@@ -1,8 +1,8 @@
-The SoC has an interrupt controller with 32 interrupt lines:
+The SoC has 32 interrupt lines:
 
  IRQ | description                     | IRQ | description
 -----|---------------------------------|-----|--------------------------------
-  0  | Reserved                        |  16 | Ethernet MAC 1 TX
+  0  | reserved                        |  16 | Ethernet MAC 1 TX
   1  | WDT                             |  17 | Ethernet MAC 2 RX
   2  | GPIO 0                          |  18 | Ethernet MAX 2 TX
   3  | GPIO 1                          |  19 | reserved
@@ -22,18 +22,35 @@ The SoC has an interrupt controller with 32 interrupt lines:
 
 ## Interrupt controller
 
-The interrupt controller (also called AIC) is configured through an MMIO block
+The _advanced interrupt controller_ (AIC) is configured through an MMIO block
 at 0xb8002000.
+
+A very similar interrupt controller is found in the Winbond W90N745 SoC.
 
  Offset  | type  | name  | description
 ---------|-------|-------|----------------------------------------------
- `0000`  |  u32  | SCR0  | Source control registers
- `0004`  |  u32  | SCR1  |
+ `0000`  |       | SCR0  | Source control register 0
+ `0004`  |       | SCR1  | Source control register 1
   ...    |  ...  | ...   |
- `007c`  |  u32  | SCR31 |
+ `007c`  |       | SCR31 | Source control register 31
+ `0084`  |       | GEN   |
+ `0088`  |       | GRSR  |
+ `0100`  |       | IRSR  | Interrupt raw status register
+ `0104`  |       | IASR  | Interrupt active status register
+ `0108`  |       | ISR   | Interrupt status register
+ `010c`  |       | IPER  | Interrupt priority encoding register
+ `0110`  |       | ISNR  | Interrupt source number register
+ `0114`  |       | IMR   | Interrupt mask register
+ `0118`  |       | OISR  | Output interrupt status register
+ `0120`  |       | MECR  | Mask enable command register
+ `0124`  |       | MDCR  | Mask disable command register
+ `0128`  |       | SSCR  | Source set command register
+ `012c`  |       | SCCR  | Source clear command register
+ `0130`  |       | EOSCR | End of service command register
 
 
 ## References
 
 - Register definitions [ATEN](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/include/asm-arm/arch-wpcm450/regs-irq.h), [AMI](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L60)
 - [AMI driver](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/arch/arm/soc-wpcm450/wpcm450_irq.c)
+- [Winbond W90N745 datasheet](https://www.keil.com/dd/docs/datashts/winbond/w90n745_ds.pdf)

@@ -4,7 +4,7 @@ The SoC has 32 interrupt lines:
 -----|---------------------------------|-----|--------------------------------
   0  | reserved                        |  16 | Ethernet MAC 1 TX
   1  | WDT                             |  17 | Ethernet MAC 2 RX
-  2  | GPIO 0                          |  18 | Ethernet MAX 2 TX
+  2  | GPIO 0                          |  18 | Ethernet MAC 2 TX
   3  | GPIO 1                          |  19 | reserved
   4  | GPIO 2                          |  20 | USB 2.0 device controller
   5  | GPIO 3                          |  21 | USB 1.1 device controller

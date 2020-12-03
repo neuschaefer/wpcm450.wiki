@@ -14,7 +14,7 @@
   `0xb8000100`      |  UART1 | [UART1](./UARTs)
   `0xb8000200`      |  PECI  | [PECI](https://en.wikipedia.org/wiki/Platform_Environment_Control_Interface) controller
   `0xb8000300`      |  GFXI  |
-  `0xb8001000`      |  TIMER | [Timer](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L37)
+  `0xb8001000`      |  TIMER | [Timers](./Timers)
   `0xb8002000`      |  AIC   | [Interrupt controller](./Interrupts)
   `0xb8003000`      |  GPIO  | GPIOs
   `0xb8004000`      |  TACH0 | tachometer 0

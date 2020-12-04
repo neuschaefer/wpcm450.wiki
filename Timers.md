@@ -1,5 +1,6 @@
 Timers in the WPCM450 are split between five _general timers_ and
-one _watchdog timer_.
+one _watchdog timer_. Both are controlled by a block of registers
+at `0xb8001000`.
 
 The timer controller is very similar to the one found in the Winbond W90N745.
 Please refer to the W90N745 datasheet for more details.

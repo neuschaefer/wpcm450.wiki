@@ -3,8 +3,13 @@ one _watchdog timer_. Both are controlled by a block of registers
 at `0xb8001000`.
 
 The timer controller is very similar to the one found in the Winbond W90N745.
-Please refer to the W90N745 datasheet for more details.
+The main difference is that the WPCM450 has five timers, whereas the W90N745
+has only two.
 
+The existing mainline timer driver for NPCM7xx uses the set of registers that
+is documented in the W90N745 datasheet.
+
+TODO: check TISR w.r.t. different timers
 
 ## Registers
 
@@ -31,4 +36,6 @@ offset | name  | description
 ## References
 
 - [Register definitions](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L37)
+- [ATEN driver](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/arch/arm/mach-wpcm450/time.c)
+- [Upstream timer driver for NPCM7xx](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/clocksource/timer-npcm7xx.c)
 - [Winbond W90N745 datasheet](https://www.keil.com/dd/docs/datashts/winbond/w90n745_ds.pdf)

@@ -4,8 +4,6 @@ W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
 
 ## Features
 
-- CPU: [ARM926EJ-S](https://static.docs.arm.com/ddi0198/e/DDI0198E_arm926ejs_r0p5_trm.pdf) (ARMv5)
-
 The following table summarizes the state of software support for various SoC
 features.
 

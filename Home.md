@@ -5,9 +5,46 @@ W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
 ## Features
 
 - CPU: [ARM926EJ-S](https://static.docs.arm.com/ddi0198/e/DDI0198E_arm926ejs_r0p5_trm.pdf) (ARMv5)
-- Ethernet, UARTs, SPI, I2C, PWM, ...
+
+The following table summarizes the state of software support for various SoC
+features.
+
+- _ATEN_ and _ATI_ indicate that the respective vendor kernel contains a driver
+- _blob_ means that one of the vendors shipped a driver in binary form
+- _5.x patch_ means that I have a patch for modern Linux, adding a driver
+  and/or driver tree
+- _mainline_ means that the feature is supported on [mainline](https://kernel.org/)
+  drivers and devicetrees for WPCM450
 
 
+ Feature               | ATEN | AMI | blob | 5.x patch | mainline | comments
+-----------------------|------|-----|------|-----------|----------|-------------------
+ CPU: [ARM926EJ-S]     |  ✓   | ✓   |      |  ✓        |          | very common CPU
+ [Interrupt controller]|  ✓   | ✓   |      |  ✓        |          |
+ [Timer]               |  ✓   | ✓   |      |  ✓        |          | same as in NPCM750
+ [Watchdog]            |      |     |      |           |          | TODO: check NPCM750
+ [UART]                |  ✓   | ✓   |      |  ✓        |          | same as in NPCM750
+ [Clock tree]          |      |     |      |           |          | Configured in bootloader
+ SPI/FIU               |  ✓   | ✓   |      |           |          | TODO: check NPCM750
+ BIOS flash access     |      |     |  ✓   |           |          |
+ Ethernet              |      | ✓   |  ✓   |           |          |
+ Ethernet NC/SI        |      | ✓   |  ✓   |           |          |
+ I2C                   |      |     |  ✓   |           |          |
+ PWM                   |      |     |      |           |          |
+ USB                   |      |     |  ✓   |           |          |
+ PECI                  |      |     |  ✓   |           |          |
+ GPIO                  |      |     |  ✓   |           |          |
+ Fan tachometer        |      |     |  ✓   |           |          |
+ ADC                   |      |     |  ✓   |           |          |
+
+
+
+[ARM926EJ-S]: https://static.docs.arm.com/ddi0198/e/DDI0198E_arm926ejs_r0p5_trm.pdf
+[Interrupt controller]: ./Interrupts
+[Timer]: ./Timers
+[Watchdog]: ./Timers
+[UART]: ./UARTs
+[Clock tree]: ./Clocks-and-resets
 
 ## References
 

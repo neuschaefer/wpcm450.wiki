@@ -52,5 +52,5 @@ A very similar interrupt controller is found in the Winbond W90N745 SoC.
 ## References
 
 - Register definitions: [ATEN](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/include/asm-arm/arch-wpcm450/regs-irq.h), [AMI](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L60)
-- [AMI driver](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/arch/arm/soc-wpcm450/wpcm450_irq.c)
+- [AMI driver](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/arch/arm/soc-wpcm450/wpcm450_irq.c), [ATEN driver](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/arch/arm/mach-wpcm450/irq.c)
 - [Winbond W90N745 datasheet](https://www.keil.com/dd/docs/datashts/winbond/w90n745_ds.pdf)

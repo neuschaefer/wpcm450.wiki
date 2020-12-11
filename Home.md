@@ -11,8 +11,8 @@ features.
 
 - _ATEN_ and _ATI_ indicate that the respective vendor kernel contains a driver
 - _blob_ means that one of the vendors shipped a driver in binary form
-- _5.x patch_ means that I have a patch for modern Linux, adding a driver
-  and/or driver tree
+- _5.x patch_ means that I have a patch for modern Linux, adding driver
+  and/or devicetree tree support
 - _mainline_ means that the feature is supported on [mainline](https://kernel.org/)
   drivers and devicetrees for WPCM450
 

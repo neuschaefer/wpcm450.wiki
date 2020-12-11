@@ -9,7 +9,7 @@ W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
 The following table summarizes the state of software support for various SoC
 features.
 
-- _ATEN_ and _ATI_ indicate that the respective vendor kernel contains a driver
+- _ATEN_ and _AMI_ indicate that the respective vendor kernel contains a driver
 - _blob_ means that one of the vendors shipped a driver in binary form
 - _5.x patch_ means that I have a patch for modern Linux, adding driver
   and/or devicetree tree support

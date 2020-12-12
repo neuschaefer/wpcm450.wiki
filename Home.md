@@ -20,7 +20,7 @@ features.
  CPU: [ARM926EJ-S]     |  ✓   | ✓   |      |  ✓        |          | very common CPU
  [Interrupt controller]|  ✓   | ✓   |      |  ✓        |          |
  [Timer]               |  ✓   | ✓   |      |  ✓        |          | same as in NPCM750
- [Watchdog]            |      |     |      |           |          | TODO: check NPCM750
+ [Watchdog]            |      |     |      |  ✓        |          | same as in NPCM750
  [UART]                |  ✓   | ✓   |      |  ✓        |          | same as in NPCM750
  [Clock tree]          |      |     |      |           |          | Configured in bootloader
  SPI/FIU               |  ✓   | ✓   |      |           |          | TODO: check NPCM750

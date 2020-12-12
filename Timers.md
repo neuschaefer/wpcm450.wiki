@@ -33,6 +33,11 @@ offset | name  | description
  `48`  | TICR4 | Timer initial control register 4
  `50`  | TDR4  | Timer data register 4
 
+
+## Watchdog Timer
+
+- To reset the system, write 0x82 to 0xb800101c.
+
 ## References
 
 - [Register definitions](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L37)

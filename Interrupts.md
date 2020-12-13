@@ -2,9 +2,9 @@ The SoC has 32 interrupt lines:
 
  IRQ | description                     | IRQ | description
 -----|---------------------------------|-----|--------------------------------
-  0  | reserved                        |  16 | Ethernet MAC 1 TX
-  1  | WDT                             |  17 | Ethernet MAC 2 RX
-  2  | GPIO 0                          |  18 | Ethernet MAC 2 TX
+  0  | reserved                        |  16 | [Ethernet MAC 1 TX](./Ethernet)
+  1  | WDT                             |  17 | [Ethernet MAC 2 RX](./Ethernet)
+  2  | GPIO 0                          |  18 | [Ethernet MAC 2 TX](./Ethernet)
   3  | GPIO 1                          |  19 | reserved
   4  | GPIO 2                          |  20 | USB 2.0 device controller
   5  | GPIO 3                          |  21 | USB 1.1 device controller
@@ -17,7 +17,7 @@ The SoC has 32 interrupt lines:
  12  | [timer 0](./Timers)             |  28 | PWM
  13  | [timer 1](./Timers)             |  29 | I2C 5
  14  | [timer 2/3/4](./Timers)         |  30 | reserved
- 15  | Ethernet MAC 1 RX               |  31 | ADC
+ 15  | [Ethernet MAC 1 RX](./Ethernet) |  31 | ADC
 
 
 ## Interrupt controller

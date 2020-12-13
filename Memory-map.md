@@ -5,7 +5,7 @@
   `0xb0000000`      |  GCR   | [System Global Control Registers](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L26)
   `0xb0000200`      |  CLK   | [Clock Registers](./Clocks-and-resets)
   `0xb0001000`      |  MC    | [Memory controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L95)
-  `0xb0002000`      |  MAC1  | [Ethernet MAC 1](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/drivers/net/arm/wpcm450_mac.c)
+  `0xb0002000`      |  MAC1  | [Ethernet MAC 1](./Ethernet)
   `0xb0003000`      |  MAC2  | Ethernet MAC 2
   `0xb0005000`      |  USB2  | USB 2.0 device controller
   `0xb0006000`      |  USB1  | USB 1.1 device controller

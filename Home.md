@@ -25,7 +25,7 @@ features.
  [Clock tree]          |      |     |      |           |          | Configured in bootloader
  SPI/FIU               |  ✓   | ✓   |      |           |          | TODO: check NPCM750
  BIOS flash access     |      |     |  ✓   |           |          |
- Ethernet              |      | ✓   |  ✓   |           |          |
+ [Ethernet]            |      | ✓   |  ✓   |           |          | OpenBMC has driver for NPCM750
  Ethernet NC/SI        |      | ✓   |  ✓   |           |          |
  I2C                   |      |     |  ✓   |           |          |
  PWM                   |      |     |      |           |          |
@@ -43,6 +43,7 @@ features.
 [Watchdog]: ./Timers
 [UART]: ./UARTs
 [Clock tree]: ./Clocks-and-resets
+[Ethernet]: ./Ethernet
 
 ## References
 

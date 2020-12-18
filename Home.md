@@ -51,3 +51,4 @@ features.
 - [ATEN's port of Linux 2.6.17](https://github.com/neuschaefer/linux/tree/vendor/wpcm450-aten)
 - [AMI's port of Linux 2.6.24](https://github.com/neuschaefer/linux/tree/vendor/wpcm450-ami)
 - [My own WIP Linux branch](https://github.com/neuschaefer/linux/tree/wpcm)
+- [Winbond W90N745 datasheet](https://www.keil.com/dd/docs/datashts/winbond/w90n745_ds.pdf)

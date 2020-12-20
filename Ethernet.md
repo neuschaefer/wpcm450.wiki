@@ -6,6 +6,12 @@ The WPCM450 contains two instances of Winbond's own Ethernet MAC controller
   1       | 0xb0002000 |  15    |  16
   2       | 0xb0003000 |  17    |  18
 
+Although the register layout and theory of operation appears to the the same
+for _EMC_ instances in different SoCs (W90N745, WPCM450, NPCM750), there are
+differences in SoC integration ([reset](./Clocks-and-resets.md) lines,
+[interrupt](./Interrupts) lines, [clocks](./Clocks-and-resets.md),
+[MMIO](./Memory-map) addresses).
+
 
 ## References
 

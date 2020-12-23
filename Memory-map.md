@@ -2,7 +2,7 @@
 --------------------|--------|------------------------------------------
   `0x00000000`      |        | DRAM
   `0x40000000`      |        | memory-mapped SPI flash
-  `0xb0000000`      |  GCR   | [System Global Control Registers](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L26)
+  `0xb0000000`      |  GCR   | [System Global Control Registers](./Global-control-registers)
   `0xb0000200`      |  CLK   | [Clock Registers](./Clocks-and-resets)
   `0xb0001000`      |  MC    | [Memory controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L95)
   `0xb0002000`      |  MAC1  | [Ethernet MAC 1](./Ethernet)

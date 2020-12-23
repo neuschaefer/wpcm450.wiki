@@ -10,6 +10,39 @@ There are a few registers of miscellaneous purpose at `0xb0000000`, called the _
  `0108`   | ETSR   |
 
 
+## MFSEL1/MFSEL2: Multi-function selection registers
+
+MFSEL1 and MFSEL2 control the function associated with the SoC's pins.
+
+### MFSEL1
+
+ bits  | name      | description
+-------|-----------|---------------------------------------
+ 26    | MBEN      |
+ 24    | GSPISEL   |
+ 23    |           | something related to USB
+ 21    | CLKOSEL   |
+ 20:18 | DVOSEL    |
+ 16    | R2MDSEL   |
+ 15    | R2ERRSEL  |
+ 14    | RMII2SEL  |
+ 13    | R1MDSEL   |
+ 12    | R1ERRSEL  |
+ 11    | HSP2SEL   |
+ 10    | HSP1SEL   |
+  9    | BSPSEL    |
+  5    | SCS3SEL   | enable SPI chip select 3
+  4    | SCS2SEL   | enable SPI chip select 2
+  3    | SCS1SEL   | enable SPI chip select 1
+
+### MFSEL2
+
+ bits  | name      | description
+-------|-----------|---------------------------------------
+ 19    | PWM3SEL   |
+
 ## References
 
-- [List of register (AMI)](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L26)
+- [List of registers (AMI)](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L26)
+- [MFSEL bit definitions](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwdef.h#L69)
+- [MFSEL1 usage in ATEN USB driver](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/drivers/usb/gadget/wpcm450/wpcm450_vusbhs_dev.c#L256)

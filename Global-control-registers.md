@@ -18,22 +18,22 @@ MFSEL1 and MFSEL2 control the function associated with the SoC's pins.
 
  bits  | name      | description
 -------|-----------|---------------------------------------
- 26    | MBEN      |
- 24    | GSPISEL   |
- 23    |           | something related to USB
- 21    | CLKOSEL   |
- 20:18 | DVOSEL    |
- 16    | R2MDSEL   |
- 15    | R2ERRSEL  |
- 14    | RMII2SEL  |
- 13    | R1MDSEL   |
- 12    | R1ERRSEL  |
- 11    | HSP2SEL   |
- 10    | HSP1SEL   |
-  9    | BSPSEL    |
-  5    | SCS3SEL   | enable SPI chip select 3
-  4    | SCS2SEL   | enable SPI chip select 2
   3    | SCS1SEL   | enable SPI chip select 1
+  4    | SCS2SEL   | enable SPI chip select 2
+  5    | SCS3SEL   | enable SPI chip select 3
+  9    | BSPSEL    | serial port...
+ 10    | HSP1SEL   | serial port pins 1
+ 11    | HSP2SEL   | serial port pins 2
+ 12    | R1ERRSEL  | Ethernet...
+ 13    | R1MDSEL   | Ethernet...
+ 14    | RMII2SEL  | Ethernet...
+ 15    | R2ERRSEL  | Ethernet...
+ 16    | R2MDSEL   | Ethernet...
+ 20:18 | DVOSEL    |
+ 21    | CLKOSEL   |
+ 23    |           | something related to USB
+ 24    | GSPISEL   |
+ 26    | MBEN      |
 
 ### MFSEL2
 

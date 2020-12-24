@@ -3,7 +3,7 @@ mainboards from multiple vendors. It is closely related to the earlier Winbond
 W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
 
 - various Supermicro X7/X8/X9 boards, e.g. [Supermicro X9SCI-LN4F](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
-- [Dell PowerEdge R210 II](https://downloads.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r210-2_setup%20guide_zh-cn.pdf)
+- [Dell PowerEdge R210 II](https://downloads.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r210-2_setup%20guide_zh-cn.pdf) and others
   ([list](https://dl.dell.com/FOLDER00808231M/1/BMC_1%2092_A00_README.txt))
 
 ## Features
@@ -11,7 +11,7 @@ W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
 The following table summarizes the state of software support for various SoC
 features.
 
-- _ATEN_ and _AMI_ indicate that the respective vendor kernel contains a driver
+- _ATEN_, _AMI_, and _DELL_ indicate that the respective vendor kernel contains a driver
 - _blob_ means that one of the vendors shipped a driver in binary form
 - _5.x patch_ means that I have a patch for modern Linux, adding driver
   and/or devicetree tree support
@@ -19,25 +19,25 @@ features.
   drivers and devicetrees for WPCM450
 
 
- Feature               | ATEN | AMI | blob | 5.x patch | mainline | comments
------------------------|------|-----|------|-----------|----------|-------------------
- CPU: [ARM926EJ-S]     |  ✓   | ✓   |      |  ✓        |          | very common CPU
- [Interrupt controller]|  ✓   | ✓   |      |  ✓        |          |
- [Timer]               |  ✓   | ✓   |      |  ✓        |          | same as in NPCM750
- [Watchdog]            |      |     |      |  ✓        |          | same as in NPCM750
- [UART]                |  ✓   | ✓   |      |  ✓        |          | same as in NPCM750
- [Clock tree]          |      |     |      |           |          | Configured in bootloader
- SPI/FIU               |  ✓   | ✓   |      |           |          | TODO: check NPCM750
- BIOS flash access     |      |     |  ✓   |           |          |
- [Ethernet]            |      | ✓   |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
- Ethernet NC/SI        |      | ✓   |  ✓   |           |          |
- I2C                   |      |     |  ✓   |           |          |
- PWM                   |      |     |      |           |          |
- USB                   |      |     |  ✓   |           |          |
- PECI                  |      |     |  ✓   |           |          |
- GPIO                  |      |     |  ✓   |           |          |
- Fan tachometer        |      |     |  ✓   |           |          |
- ADC                   |      |     |  ✓   |           |          |
+ Feature               | ATEN | AMI | DELL | blob | 5.x patch | mainline | comments
+-----------------------|------|-----|------|------|-----------|----------|-------------------
+ CPU: [ARM926EJ-S]     |  ✓   | ✓   | ✓    |      |  ✓        |          | very common CPU
+ [Interrupt controller]|  ✓   | ✓   | ✓    |      |  ✓        |          |
+ [Timer]               |  ✓   | ✓   | ✓    |      |  ✓        |          | same as in NPCM750
+ [Watchdog]            |      |     | ✓    |      |  ✓        |          | same as in NPCM750
+ [UART]                |  ✓   | ✓   | ✓    |      |  ✓        |          | same as in NPCM750
+ [Clock tree]          |      |     |      |      |           |          | Configured in bootloader
+ SPI/FIU               |  ✓   | ✓   | ✓    |      |           |          | TODO: check NPCM750
+ BIOS flash access     |      |     |      |  ✓   |           |          |
+ [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
+ Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
+ I2C                   |      |     | ✓    |  ✓   |           |          |
+ PWM                   |      |     | ✓    |  ✓   |           |          |
+ USB                   |      |     |      |  ✓   |           |          |
+ PECI                  |      |     | ✓    |  ✓   |           |          |
+ GPIO                  |      |     | ✓    |  ✓   |           |          |
+ Fan tachometer        |      |     | ✓    |  ✓   |           |          |
+ ADC                   |      |     | ✓    |  ✓   |           |          |
 
 
 
@@ -54,5 +54,6 @@ features.
 - [Supermicro SCI-LN4F notes](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
 - [ATEN's port of Linux 2.6.17](https://github.com/neuschaefer/linux/tree/vendor/wpcm450-aten)
 - [AMI's port of Linux 2.6.24](https://github.com/neuschaefer/linux/tree/vendor/wpcm450-ami)
+- [DELL's port of Linux 2.6.23.1](https://github.com/neuschaefer/linux/tree/vendor/dell-idrac6-1.70)
 - [My own WIP Linux branch](https://github.com/neuschaefer/linux/tree/wpcm)
 - [Winbond W90N745 datasheet](https://www.keil.com/dd/docs/datashts/winbond/w90n745_ds.pdf)

@@ -33,7 +33,7 @@ features.
  Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
  I2C                   |      |     | ✓    |  ✓   |           |          |
  PWM                   |      |     | ✓    |  ✓   |           |          |
- USB                   |      |     |      |  ✓   |           |          |
+ USB                   |      |     | ✓    |  ✓   |           |          |
  PECI                  |      |     | ✓    |  ✓   |           |          |
  GPIO                  |      |     | ✓    |  ✓   |           |          |
  Fan tachometer        |      |     | ✓    |  ✓   |           |          |

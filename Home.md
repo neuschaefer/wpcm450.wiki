@@ -35,7 +35,7 @@ features.
  PWM                   |      |     | ✓    |  ✓   |           |          |
  USB                   |      |     | ✓    |  ✓   |           |          |
  PECI                  |      |     | ✓    |  ✓   |           |          |
- GPIO                  |      |     | ✓    |  ✓   |           |          |
+ [GPIO]                |      |     | ✓    |  ✓   |           |          |
  Fan tachometer        |      |     | ✓    |  ✓   |           |          |
  ADC                   |      |     | ✓    |  ✓   |           |          |
 
@@ -48,6 +48,7 @@ features.
 [UART]: ./UARTs
 [Clock tree]: ./Clocks-and-resets
 [Ethernet]: ./Ethernet
+[GPIO]: ./GPIOs-and-pinmux
 
 ## References
 

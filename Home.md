@@ -4,6 +4,7 @@ W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
 
 - various Supermicro X7/X8/X9 boards, e.g. [Supermicro X9SCI-LN4F](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
 - [Dell PowerEdge R210 II](https://downloads.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r210-2_setup%20guide_zh-cn.pdf)
+  ([list](https://dl.dell.com/FOLDER00808231M/1/BMC_1%2092_A00_README.txt))
 
 ## Features
 

@@ -6,7 +6,7 @@
   `0xb0000200`      |  CLK   | [Clock Registers](./Clocks-and-resets)
   `0xb0001000`      |  MC    | [Memory controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L95)
   `0xb0002000`      |  MAC1  | [Ethernet MAC 1](./Ethernet)
-  `0xb0003000`      |  MAC2  | Ethernet MAC 2
+  `0xb0003000`      |  MAC2  | [Ethernet MAC 2](./Ethernet)
   `0xb0005000`      |  USB2  | USB 2.0 device controller
   `0xb0006000`      |  USB1  | USB 1.1 device controller
   `0xb0010000`      |  VCD   |
@@ -16,7 +16,7 @@
   `0xb8000300`      |  GFXI  |
   `0xb8001000`      |  TIMER | [Timers](./Timers)
   `0xb8002000`      |  AIC   | [Interrupt controller](./Interrupts)
-  `0xb8003000`      |  GPIO  | GPIOs
+  `0xb8003000`      |  GPIO  | [GPIOs](./GPIOs-and-pinmux)
   `0xb8004000`      |  TACH0 | tachometer 0
   `0xb8005000`      |  TACH1 | tachometer 1
   `0xb8006000`      |  I2C0  | I2C controllers

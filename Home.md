@@ -38,6 +38,8 @@ features.
  [GPIO]                |      |     | ✓    |  ✓   |           |          |
  Fan tachometer        |      |     | ✓    |  ✓   |           |          |
  ADC                   |      |     | ✓    |  ✓   |           |          |
+ GFXI                  |      |     |      |      |           |          |
+ VCD                   |      |     |      |  ✓   |           |          |
 
 
 

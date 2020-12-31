@@ -5,7 +5,7 @@ The GPIO controller has an [MMIO window](./Memory-map) at `0xb8003000`, and four
 ## Pinmux
 
 Pin multiplexing is configured through the multifunction selection registers
-MFSEL1 and MFSEL2.
+[MFSEL1](./Global-control-registers) and [MFSEL2](./Global-control-registers).
 
 ### MFSEL1
 

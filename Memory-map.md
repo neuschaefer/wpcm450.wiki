@@ -9,6 +9,7 @@
   `0xb0003000`      |  MAC2  | [Ethernet MAC 2](./Ethernet)
   `0xb0005000`      |  USB2  | USB 2.0 device controller
   `0xb0006000`      |  USB1  | USB 1.1 device controller
+  `0xb0007000`      |  SDHC  | SD Card host controller
   `0xb0010000`      |  VCD   |
   `0xb8000000`      |  UART0 | [UART0](./UARTs)
   `0xb8000100`      |  UART1 | [UART1](./UARTs)

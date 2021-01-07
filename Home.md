@@ -31,7 +31,7 @@ features.
  BIOS flash access     |      |     |      |  ✓   |           |          |
  [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
  Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
- I2C                   |      |     | ✓    |  ✓   |           |          |
+ [I2C]                 |      |     | ✓    |  ✓   |           |          | compatible with NPCM750
  PWM                   |      |     | ✓    |  ✓   |           |          |
  USB                   |      |     | ✓    |  ✓   |           |          |
  PECI                  |      |     | ✓    |  ✓   |           |          |
@@ -51,6 +51,7 @@ features.
 [Clock tree]: ./Clocks-and-resets
 [SPI/FIU]: ./SPI
 [Ethernet]: ./Ethernet
+[I2C]: ./I2C
 [GPIO]: ./GPIOs-and-pinmux
 
 ## References

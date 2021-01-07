@@ -27,7 +27,7 @@ features.
  [Watchdog]            |      |     | ✓    |      |  ✓        |          | same as in NPCM750
  [UART]                |  ✓   | ✓   | ✓    |      |  ✓        |          | same as in NPCM750
  [Clock tree]          |      |     |      |      |           |          | Configured in bootloader
- SPI/FIU               |  ✓   | ✓   | ✓    |      |           |          | TODO: check NPCM750
+ [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           |          |
  BIOS flash access     |      |     |      |  ✓   |           |          |
  [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
  Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
@@ -49,6 +49,7 @@ features.
 [Watchdog]: ./Timers
 [UART]: ./UARTs
 [Clock tree]: ./Clocks-and-resets
+[SPI/FIU]: ./SPI
 [Ethernet]: ./Ethernet
 [GPIO]: ./GPIOs-and-pinmux
 

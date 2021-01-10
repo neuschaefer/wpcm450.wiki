@@ -29,14 +29,14 @@ features.
  [Clock tree]          |      |     |      |      |           |          | Configured in bootloader
  [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           |          |
  BIOS flash access     |      |     |      |  ✓   |           |          |
+ [GPIO]                |      |     | ✓    |  ✓   |           |          |
  [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
  Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
  [I2C]                 |      |     | ✓    |  ✓   |           |          | compatible with NPCM750
- PWM                   |      |     | ✓    |  ✓   |           |          |
+ [PWM]                 |      |     | ✓    |  ✓   |           |          |
+ [Fan tachometer]      |      |     | ✓    |  ✓   |           |          |
  USB                   |      |     | ✓    |  ✓   |           |          |
  PECI                  |      |     | ✓    |  ✓   |           |          |
- [GPIO]                |      |     | ✓    |  ✓   |           |          |
- Fan tachometer        |      |     | ✓    |  ✓   |           |          |
  [ADC]                 |      |     | ✓    |  ✓   |           |          |
  GFXI                  |      |     |      |      |           |          |
  VCD                   |      |     |      |  ✓   |           |          |
@@ -52,6 +52,8 @@ features.
 [SPI/FIU]: ./SPI
 [Ethernet]: ./Ethernet
 [I2C]: ./I2C
+[PWM]: ./PWM-and-Tachometer
+[Fan tachometer]: ./PWM-and-Tachometer
 [ADC]: ./ADC
 [GPIO]: ./GPIOs-and-pinmux
 

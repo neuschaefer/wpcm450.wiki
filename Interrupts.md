@@ -10,11 +10,11 @@ The SoC has 32 interrupt lines:
   5  | [GPIO 3](./GPIOs-and-pinmux)    |  21 | USB 1.1 device controller
   6  | PECI                            |  22 | VCD
   7  | [UART0](./UARTs)                |  23 | I2C 3
-  8  | [UART1](./UARTs)                |  24 | tachometer 0
-  9  | KCS                             |  25 | tachometer 1
+  8  | [UART1](./UARTs)                |  24 | [tachometer 0](./PWM-and-Tachometer)
+  9  | KCS                             |  25 | [tachometer 1](./PWM-and-Tachometer)
  10  | FIU                             |  26 | I2C 0/1/2
  11  | SHM                             |  27 | I2C 4
- 12  | [timer 0](./Timers)             |  28 | PWM
+ 12  | [timer 0](./Timers)             |  28 | [PWM](./PWM-and-Tachometer)
  13  | [timer 1](./Timers)             |  29 | I2C 5
  14  | [timer 2/3/4](./Timers)         |  30 | reserved
  15  | [Ethernet MAC 1 RX](./Ethernet) |  31 | [ADC](./ADC)

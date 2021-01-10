@@ -18,15 +18,15 @@
   `0xb8001000`      |  TIMER | [Timers](./Timers)
   `0xb8002000`      |  AIC   | [Interrupt controller](./Interrupts)
   `0xb8003000`      |  GPIO  | [GPIOs](./GPIOs-and-pinmux)
-  `0xb8004000`      |  TACH0 | tachometer 0
-  `0xb8005000`      |  TACH1 | tachometer 1
+  `0xb8004000`      |  TACH0 | [tachometer 0](./PWM-and-Tachometer)
+  `0xb8005000`      |  TACH1 | [tachometer 1](./PWM-and-Tachometer)
   `0xb8006000`      |  I2C0  | I2C controllers
   `0xb8006100`      |  I2C1  |
   `0xb8006200`      |  I2C2  |
   `0xb8006300`      |  I2C3  |
   `0xb8006400`      |  I2C4  |
   `0xb8006500`      |  I2C5  |
-  `0xb8007000`      |  PWM   |
+  `0xb8007000`      |  PWM   | [Pulse-width modulation](./PWM-and-Tachometer)
   `0xb8008000`      |  KCS   |
   `0xb8009000`      |  ADC   | [Analog-digital converter](./ADC)
   `0xb800b000`      |  AES   |

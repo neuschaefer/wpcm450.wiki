@@ -5,6 +5,9 @@ device              | [MMIO]     | [IRQ]
 USB 2.0 controller  | 0xb0005000 | 20
 USB 1.1 controller  | 0xb0006000 | 21
 
+[MMIO]: ./Memory-map
+[IRQ]: ./Interrupts
+
 
 ## References
 

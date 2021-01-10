@@ -28,7 +28,7 @@
   `0xb8006500`      |  I2C5  |
   `0xb8007000`      |  PWM   |
   `0xb8008000`      |  KCS   |
-  `0xb8009000`      |  ADC   |
+  `0xb8009000`      |  ADC   | [Analog-digital converter](./ADC)
   `0xb800b000`      |  AES   |
   `0xc0000000`      |        | memory-mapped SPI flash
   `0xc6000000`      |        | internal RAM, 0x400 bytes

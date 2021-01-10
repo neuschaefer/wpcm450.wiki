@@ -37,7 +37,7 @@ features.
  PECI                  |      |     | ✓    |  ✓   |           |          |
  [GPIO]                |      |     | ✓    |  ✓   |           |          |
  Fan tachometer        |      |     | ✓    |  ✓   |           |          |
- ADC                   |      |     | ✓    |  ✓   |           |          |
+ [ADC]                 |      |     | ✓    |  ✓   |           |          |
  GFXI                  |      |     |      |      |           |          |
  VCD                   |      |     |      |  ✓   |           |          |
 
@@ -52,6 +52,7 @@ features.
 [SPI/FIU]: ./SPI
 [Ethernet]: ./Ethernet
 [I2C]: ./I2C
+[ADC]: ./ADC
 [GPIO]: ./GPIOs-and-pinmux
 
 ## References

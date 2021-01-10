@@ -17,7 +17,7 @@ The SoC has 32 interrupt lines:
  12  | [timer 0](./Timers)             |  28 | PWM
  13  | [timer 1](./Timers)             |  29 | I2C 5
  14  | [timer 2/3/4](./Timers)         |  30 | reserved
- 15  | [Ethernet MAC 1 RX](./Ethernet) |  31 | ADC
+ 15  | [Ethernet MAC 1 RX](./Ethernet) |  31 | [ADC](./ADC)
 
 
 ## Interrupt controller

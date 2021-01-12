@@ -3,10 +3,9 @@ Overview:
 - [[Memory map]]
 
 Basics:
-- [[Interrupts]]
+- [[Interrupts]], [[Timers]]
 - [[Clocks and resets]]
 - [[Global control registers]]
-- [[Timers]]
 
 Peripherals:
 - [[UARTs]], [[SPI]], [[I2C]]

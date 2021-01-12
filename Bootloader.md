@@ -48,6 +48,19 @@ bootloader > e 0x00010000
 Once you're done inputting values, press the ESC key.
 
 
+## DEL - delete an image
+
+**WARNING**: Do not invoke `DEL` without any parameters, it will erase image 0 (BOOT INFO)!
+
+```
+bootloader > DEL -h
+Usage: DEL [ImageNo.] [b{blockNo.}] [-all]
+       [ImageNo.]       Delete the image
+       [b{blockNo.}]    Delete the block
+       -all             Delete all blocks
+```
+
+
 ## Flash partition format
 
 The bootloader keeps track of flash partitions through their footers.

@@ -1,5 +1,8 @@
 The ATEN firmware for WPCM450 on Supermicro boards comes with a custom bootloader that has some interactive commands.
 
+**WARNING**: When the bootloader is running (and showing its prompt) while the host booting, the bootloader may hang for unknown reasons.
+Make sure not to have a flash command (e.g. FT or ATTRIB) in progress at that moment, because it may be difficult to recover from.
+
 ```
 bootloader > h
 

@@ -17,4 +17,4 @@ Peripherals:
 
 Board specifics:
 - [[Bootloader]]
-- [[Supermicro-platforms]]
+- [[Supermicro platforms]]

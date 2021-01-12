@@ -147,6 +147,9 @@ bootloader >
 Things to note:
 - If you delete or overwrite image 4 (2ndFS), the ATEN symbol is also deleted. Without the bootloader enters a recovery mode instead of booting the kernel. You can, however, move the ATEN symbol into another image (for example, the kernel).
 - Make sure that you configure your TFTP client to use binary mode. Netascii mode causes all `0a` bytes to be replaced by `0d 0a`!
+- If the FT command detects that the image that you're trying to overwrite currently exists, it will offer to erase it first.
+- If the FT command encounters a unerased block, it will fail to write the image, because it assumes that there can't be unerased space outside of an image.
+  This creates a problem when an image footer has been erased/corrupted, because FT won't try to erase the image, but also won't be able to reprogram it.
 
 
 ## Installing custom code

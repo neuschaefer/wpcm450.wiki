@@ -8,7 +8,7 @@ Basics:
 - [[Global control registers]]
 
 Peripherals:
-- [[UARTs]], [[SPI]], [[I2C]]
+- [UART](./UARTs), [[SPI]], [[I2C]]
 - [[GPIOs and pinmux]]
 - [[Ethernet]]
 - [[USB]]

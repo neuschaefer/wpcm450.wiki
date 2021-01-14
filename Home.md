@@ -58,6 +58,13 @@ features.
 [ADC]: ./ADC
 [GPIO]: ./GPIOs-and-pinmux
 
+## License
+
+All content in this wiki is published under the [CC-BY-4.0] license.
+
+[CC-BY-4.0]: https://creativecommons.org/licenses/by/4.0/legalcode
+
+
 ## References
 
 - [Supermicro SCI-LN4F notes](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))

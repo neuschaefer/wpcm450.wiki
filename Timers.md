@@ -19,25 +19,25 @@ TODO: check TISR w.r.t. different timers
 
 ## Registers
 
-offset | name  | description
--------|-------|--------------------------------------------------------
- `00`  | TCSR0 | Timer control and status register 0
- `04`  | TCSR1 | Timer control and status register 1
- `08`  | TICR0 | Timer initial control register 0
- `0c`  | TICR1 | Timer initial control register 1
- `10`  | TDR0  | Timer data register 0
- `14`  | TDR1  | Timer data register 1
- `18`  | TISR  | Timer interrupt status register
- `1c`  | WTCR  | Watchdog timer control register
- `20`  | TCSR2 | Timer control and status register 2
- `24`  | TCSR3 | Timer control and status register 3
- `28`  | TICR2 | Timer initial control register 2
- `2c`  | TICR3 | Timer initial control register 3
- `30`  | TDR2  | Timer data register 2
- `34`  | TDR3  | Timer data register 3
- `40`  | TCSR4 | Timer control and status register 4
- `48`  | TICR4 | Timer initial control register 4
- `50`  | TDR4  | Timer data register 4
+ name  | offset | description
+-------|--------|--------------
+ TCSR  | --     | Timer control and status register
+ TICR  | --     | Timer initial control register
+ TDR   | --     | Timer data register
+ TISR  | 0x18   | Timer interrupt status register
+ WTCR  | 0x1c   | Watchdog timer control register
+
+TCSR, TISC, TDR are replicated for each of the five general timers.
+TISR and WTCR exist only once.
+
+
+ timer | TCSR  | TICR  | TDR
+-------|-------|-------|------
+  0    | 0x00  | 0x08  | 0x10
+  1    | 0x04  | 0x0c  | 0x14
+  2    | 0x20  | 0x28  | 0x30
+  3    | 0x24  | 0x2c  | 0x34
+  4    | 0x40  | 0x48  | 0x50
 
 
 ## Watchdog Timer

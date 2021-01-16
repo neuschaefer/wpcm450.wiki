@@ -31,13 +31,13 @@ TCSR, TISC, TDR are replicated for each of the five general timers.
 TISR and WTCR exist only once.
 
 
- timer | TCSR  | TICR  | TDR
--------|-------|-------|------
-  0    | 0x00  | 0x08  | 0x10
-  1    | 0x04  | 0x0c  | 0x14
-  2    | 0x20  | 0x28  | 0x30
-  3    | 0x24  | 0x2c  | 0x34
-  4    | 0x40  | 0x48  | 0x50
+ timer | TCSR  | TICR  | TDR   | [IRQ]
+-------|-------|-------|-------|----------------------------------------
+  0    | 0x00  | 0x08  | 0x10  | 12
+  1    | 0x04  | 0x0c  | 0x14  | 13
+  2    | 0x20  | 0x28  | 0x30  | 14
+  3    | 0x24  | 0x2c  | 0x34  | 14
+  4    | 0x40  | 0x48  | 0x50  | 14
 
 
 ## Watchdog Timer

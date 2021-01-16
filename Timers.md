@@ -1,6 +1,12 @@
 Timers in the WPCM450 are split between five _general timers_ and
-one _watchdog timer_. Both are controlled by a block of registers
-at `0xb8001000`.
+one _watchdog timer_.
+
+ device    | [MMIO]     | [IRQ]          | comments
+-----------|------------|----------------|------------------------------
+ timers    | 0xb8001000 | 1, 12, 13, 14  | general timers and watchdog are controlled by the same register block
+
+[MMIO]: ./Memory-map
+[IRQ]: ./Interrupts
 
 The timer controller is very similar to the one found in the Winbond W90N745.
 The main difference is that the WPCM450 has five timers, whereas the W90N745

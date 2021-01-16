@@ -42,7 +42,7 @@ TISR and WTCR exist only once.
 
 ## Watchdog Timer
 
-- To reset the system, write 0x82 to 0xb800101c.
+- To reset the system, write 0x82 to WTCR (0xb800101c).
 
 ## References
 

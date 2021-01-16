@@ -19,13 +19,13 @@ TODO: check TISR w.r.t. different timers
 
 ## Registers
 
- name  | offset | description
--------|--------|--------------
- TCSR  | --     | Timer control and status register
- TICR  | --     | Timer initial control register
- TDR   | --     | Timer data register
- TISR  | 0x18   | Timer interrupt status register
- WTCR  | 0x1c   | Watchdog timer control register
+ name  | offset     | description
+-------|------------|--------------
+ TCSR  | per timer  | Timer control and status register
+ TICR  | per timer  | Timer initial control register
+ TDR   | per timer  | Timer data register
+ TISR  | 0x18       | Timer interrupt status register
+ WTCR  | 0x1c       | Watchdog timer control register
 
 TCSR, TISC, TDR are replicated for each of the five general timers.
 TISR and WTCR exist only once.

@@ -20,6 +20,9 @@ wait for the BMC to become ready.
 - The host (x86) side can perform a shutdown without cooperation from the BMC.
   Afterwards, it stays off until it's powered on by the BMC or the power button.
 - GPIO 11 (input) indicates whether the power supply is good (1=good, 0=power failure)
+- GPIO 12 (output) serves as a virtual power button, by which the BMC can turn
+  the host on and off.
+- GPIO 1 (output) resets the host
 
 
 ## Graphics
@@ -36,8 +39,10 @@ wait for the BMC to become ready.
 ## UID LED (LE5) and button (SW1)
 
 - [GPIO](./GPIOs-and-pinmux) 14 (input) indicates the immediate UID button state (1=pressed)
-- GPIO 27 (input) indicates the UID LED state (1=on). Hardware external to the
+- GPIO 23 (input) indicates the UID LED state (1=on). Hardware external to the
   BMC toggles it automatically when the UID button is pressed
+- GPIO 23 can also be switched to output mode. In this case, GPIO 23 controls
+  the UID LED directly (1=on, 0=off), and the UID button does not toggle the state
 
 
 ## Status LEDs
@@ -45,9 +50,9 @@ wait for the BMC to become ready.
 Besides the UID LED, there are a few other status LEDs on a Supermicro board.
 X9SCi/X9SCA has the following, for example:
 
- LED    | GPIO   | function
---------|--------|------------------------------------------------------
- LE2    | ?      | system on indicator (usually off?)
- LE3    | ?      | unsupported memory indicator
- LE4    | ?      | standby power on indicator (always(?) on)
- LE7    | ?      | BMC heartbeat (green blinking)
+ LED    | GPIO           | function
+--------|----------------|------------------------------------------------------
+ LE2    | ?              | system on indicator (usually off?)
+ LE3    | ?              | unsupported memory indicator
+ LE4    | ?              | standby power on indicator (always(?) on)
+ LE7    | 20, active low | BMC heartbeat (green blinking)

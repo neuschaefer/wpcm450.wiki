@@ -7,15 +7,19 @@ function, using the MFSEL registers.
 
 In GPIO mode, the following port-specific registers are used:
 
-- *CFG0*: data direction
-- *CFG1*: open drain configuration
-- *CFG2*: power source configuration
-- *DATAOUT*: data output
-- *DATAIN*: data input
-- *GPIOPnPE*: power source configuration; This register is in the [GCR](./Global-control-registers) block
+ register | access | description
+----------|--------|------------------------------------------------
+ CFG0     |   rw   | data direction
+ CFG1     |        | open drain configuration
+ CFG2     |        | power source configuration
+ DATAOUT  |   rw   | data output
+ DATAIN   |   r    | data input
+ GPIOPnPE |        | power source configuration
 
 The registers are in the [MMIO window](./Memory-map) at `0xb8003000`, except
-for GPIOPnPE.
+for GPIOPnPE, which is in the [GCR] block.
+
+[GCR]: ./Global-control-registers
 
 
  port  | CFG0   | CFG1   | CFG2  | DATAOUT | DATAIN | GPIOPnPE

@@ -22,7 +22,7 @@ TODO: check TISR w.r.t. different timers
  name  | offset     | description
 -------|------------|--------------
  TCSR  | per timer  | Timer control and status register
- TICR  | per timer  | Timer initial control register
+ TICR  | per timer  | Timer initial control register (24 bits)
  TDR   | per timer  | Timer data register
  TISR  | 0x18       | Timer interrupt status register
  WTCR  | 0x1c       | Watchdog timer control register

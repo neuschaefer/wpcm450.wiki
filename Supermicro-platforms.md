@@ -20,8 +20,8 @@ wait for the BMC to become ready.
 - The host (x86) side can perform a shutdown without cooperation from the BMC.
   Afterwards, it stays off until it's powered on by the BMC or the power button.
 - GPIO 11 (input) indicates whether the power supply is good (1=good, 0=power failure)
-- GPIO 12 (output) serves as a virtual power button, by which the BMC can turn
-  the host on and off.
+- GPIO 12 (output, active low) serves as a virtual power button, by which the
+  BMC can turn the host on and off.
 - GPIO 1 (output) resets the host
 
 

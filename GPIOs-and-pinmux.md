@@ -5,16 +5,27 @@ function, using the MFSEL registers.
 
 ## GPIO
 
-In GPIO mode, the following port-specific registers are used:
+The GPIO controller has the following registers:
+
+ offset |  name    | description
+--------|----------|------------------------------------------------------
+  0x00  |[GPEVTYPE]| event type
+  0x04  |[GPEVPOL] | event polarity
+  0x08  |[GPEVDBNC]| event debounce
+  0x0c  |[GPEVEN]  | event enable
+  0x10  |[GPEVST]  | event status
+
+
+Some registers are duplicated per port:
 
  register | access | description
 ----------|--------|------------------------------------------------
- CFG0     |   rw   | data direction
- CFG1     |        | open drain configuration
- CFG2     |        | power source configuration
- DATAOUT  |   rw   | data output
- DATAIN   |   r    | data input
- GPIOPnPE |        | power source configuration
+[CFG0]    |   rw   | data direction
+[CFG1]    |        | open drain configuration
+[CFG2]    |        | power source configuration
+[DATAOUT] |   rw   | data output
+[DATAIN]  |   r    | data input
+[GPIOPnPE]|        | power source configuration
 
 The registers are in the [MMIO window](./Memory-map) at `0xb8003000`, except
 for GPIOPnPE, which is in the [GCR] block.
@@ -22,27 +33,102 @@ for GPIOPnPE, which is in the [GCR] block.
 [GCR]: ./Global-control-registers
 
 
- port  | CFG0   | CFG1   | CFG2  | DATAOUT | DATAIN | GPIOPnPE
--------|--------|--------|-------|---------|--------|------------------------
-  0    | 0x14   | 0x18   |  --   |  0x1c   |  0x20  |  --
-  1    | 0x24   | 0x28   | 0x2c  |  0x34   |  0x38  | GCR+0x1c
-  2    | 0x3c   | 0x40   | 0x44  |  0x48   |  0x4c  | GCR+0x20
-  3    | 0x50   | 0x54   | 0x58  |  0x5c   |  0x60  | GCR+0x24
-  4    | 0x64   | 0x68   | 0x6c  |  0x70   |  0x74  |  --
-  5    | 0x78   | 0x7c   | 0x80  |  0x84   |  0x88  | GCR+0x2c
-  6    |  --    |  --    |  --   |   --    |  0x8c  | GCR+0x30
-  7    | 0x90   | 0x94   | 0x98  |  0x9c   |  0xa0  | GCR+0x34
+ port  |[CFG0]  |[CFG1]  |[CFG2] |[BLINK]|[DATAOUT]|[DATAIN]|[GPIOPnPE]
+-------|--------|--------|-------|-------|---------|--------|------------------------
+  0    | 0x14   | 0x18   |  --   |  --   |  0x1c   |  0x20  |  --
+  1    | 0x24   | 0x28   | 0x2c  | 0x30  |  0x34   |  0x38  | GCR+0x1c
+  2    | 0x3c   | 0x40   | 0x44  |  --   |  0x48   |  0x4c  | GCR+0x20
+  3    | 0x50   | 0x54   | 0x58  |  --   |  0x5c   |  0x60  | GCR+0x24
+  4    | 0x64   | 0x68   | 0x6c  |  --   |  0x70   |  0x74  |  --
+  5    | 0x78   | 0x7c   | 0x80  |  --   |  0x84   |  0x88  | GCR+0x2c
+  6    |  --    |  --    |  --   |  --   |   --    |  0x8c  | GCR+0x30
+  7    | 0x90   | 0x94   | 0x98  |  --   |  0x9c   |  0xa0  | GCR+0x34
+
+[GPEVTYPE]: #gpevtype---gpio-event-type
+[GPEVPOL]:  #gpevpol---gpio-event-polarity
+[GPEVDBNC]: #gpevdbnc---gpio-event-debounce
+[GPEVEN]:   #gpeven---gpio-event-enable
+[GPEVST]:   #gpevst---gpio-event-status
+[CFG0]:     #cfg0---data-direction-configuration
+[CFG1]:     #cfg1---open-drain-configuration
+[CFG2]:     #cfg2-and-gpiopnpe---power-source-configuration
+[BLINK]:    #blink---blinking-control
+[DATAOUT]:  #dataout---data-output
+[DATAIN]:   #datain---data-input
+[GPIOPnPE]: #cfg2-and-gpiopnpe---power-source-configuration
 
 
-Additional registers:
+<!---### GPEVTYPE - GPIO event type-->
+<!---### GPEVPOL - GPIO event polarity-->
+<!---### GPEVDBNC - GPIO event debounce-->
+<!---### GPEVEN - GPIO event enable-->
+<!---### GPEVST - GPIO event status-->
 
- offset |  name    | description
---------|----------|------------------------------------------------------
-  0x00  | GPEVTYPE | event type
-  0x04  | GPEVPOL  | event polarity
-  0x08  | GPEVDBNC | event debounce
-  0x0c  | GPEVEN   | event enable
-  0x10  | GPEVST   | event status
+### CFG0 - data direction configuration
+
+This port-specific register determines whether for each pin in a port, whether
+it is an input or an output.
+
+ bit  | description
+------|-----------------------------------------------------------------
+  0   | direction of pin 0 of the port (0=input, 1=output)
+  1   | direction of pin 1 of the port (0=input, 1=output)
+ ...  | ...
+
+
+<!---### CFG1 - open drain configuration-->
+<!---### CFG2 and GPIOPnPE - power source configuration-->
+
+### BLINK - blinking control
+
+This port-specific register controls automatic blinking. It exists only for port 1.
+
+ bit  | description
+------|-----------------------------------------------------------------
+ 0:2  | blinking mode of pin 0
+   3  | reserved (0)
+ 4:6  | blinking mode of pin 1
+   7  | reserved (0)
+ ...  | ...
+
+
+The following modes exist:
+
+ mode | description
+------|-----------------------------------------------------------------
+   0  | off - use value in [DATAOUT]
+   1  | TODO
+ ...  | ...
+
+
+
+### DATAOUT - data output
+
+This port-specific register determines whether for each pin in a port, whether
+it is driver low or high when it is in output mode (see [CFG0]).
+
+ bit  | description
+------|-----------------------------------------------------------------
+  0   | output level of pin 0 of the port (0=low, 1=high)
+  1   | output level of pin 1 of the port (0=low, 1=high)
+ ...  | ...
+
+Bits in DATAOUT can be configured before switching the corresponding pins to
+output mode. This can be done to avoid glitches.
+
+
+### DATAIN - data input
+
+This port-specific register contains the logic level detected at each pin
+within a port.
+
+ bit  | description
+------|-----------------------------------------------------------------
+  0   | status of pin 0 of the port (0=low, 1=high)
+  1   | status of pin 1 of the port (0=low, 1=high)
+ ...  | ...
+
+DATAIN reflects the status of a pin even when it is configured as output in [CFG0].
 
 
 ## Pinmux

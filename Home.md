@@ -30,6 +30,7 @@ features.
  [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           |          |
  BIOS flash access     |      |     |      |  ✓   |           |          |
  [GPIO]                |      |     | ✓    |  ✓   |           |          |
+ [pinmux]              |      |     | ✓    |  ✓   |           |          |
  [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
  Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
  [I2C]                 |      |     | ✓    |  ✓   |           |          | compatible with NPCM750
@@ -57,6 +58,7 @@ features.
 [USB]: ./USB
 [ADC]: ./ADC
 [GPIO]: ./GPIOs-and-pinmux
+[pinmux]: ./GPIOs-and-pinmux
 
 ## License
 

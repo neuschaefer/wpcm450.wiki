@@ -5,7 +5,8 @@ function, using the MFSEL registers.
 
 ## GPIO
 
-The GPIO controller has the following registers:
+The GPIO controller has the following registers in the
+[MMIO window](./Memory-map) at `0xb8003000`:
 
  offset |  name    | description
 --------|----------|------------------------------------------------------
@@ -16,9 +17,7 @@ The GPIO controller has the following registers:
   0x10  |[GPEVST]  | event status
 
 
-Some registers are duplicated per port, as shown in the following table.
-The registers are in the [MMIO window](./Memory-map) at `0xb8003000`, except
-for GPIOPnPE, which is in the [GCR] block.
+Some registers are duplicated per port. Note that GPIOPnPE is in the [GCR] block.
 
 [GCR]: ./Global-control-registers
 

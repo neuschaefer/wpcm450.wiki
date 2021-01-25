@@ -130,76 +130,42 @@ DATAIN reflects the status of a pin even when it is configured as output in [CFG
 
 Pin multiplexing is configured through the multifunction selection registers
 [MFSEL1](./Global-control-registers) and [MFSEL2](./Global-control-registers).
+See [below](#table-of-pins) to see which functions affect which pins.
 
-### MFSEL1
-
- bits  | name      | description
--------|-----------|---------------------------------------
-  0    | SMB3SEL   |
-  1    | SMB4SEL   |
-  2    | SMB5SEL   |
-  3    | SCS1SEL   | enable SPI chip select 1
-  4    | SCS2SEL   | enable SPI chip select 2
-  5    | SCS3SEL   | enable SPI chip select 3
-  6    | SMB0SEL   |
-  7    | SMB1SEL   |
-  8    | SMB2SEL   |
-  9    | BSPSEL    | serial port...
- 10    | HSP1SEL   | serial port pins 1
- 11    | HSP2SEL   | serial port pins 2
- 12    | R1ERRSEL  | [Ethernet](./Ethernet)...
- 13    | R1MDSEL   | Ethernet MAC 1 MDIO
- 14    | RMII2SEL  | Ethernet...
- 15    | R2ERRSEL  | Ethernet...
- 16    | R2MDSEL   | Ethernet...
- 17    | KBCCSEL   |
- 18:20 | DVOSEL    |
- 21    | CLKOSEL   |
- 22    | SMISEL    |
- 23    | UINCSEL   | something related to USB
- 24    | GSPISEL   |
- 26    | MBEN      |
- 28    | XCS2SEL   |
- 29    | XCS1SEL   |
- 30    | SDIOSEL   |
- 31    | SSPISEL   |
-
-### MFSEL2
-
- bits  | name      | description
--------|-----------|---------------------------------------
-  0    | FI0SEL    |
-  1    | FI1SEL    |
-  2    | FI2SEL    |
-  3    | FI3SEL    |
-  4    | FI4SEL    |
-  5    | FI5SEL    |
-  6    | FI6SEL    |
-  7    | FI7SEL    |
-  8    | FI8SEL    |
-  9    | FI9SEL    |
- 10    | FI10SEL   |
- 11    | FI11SEL   |
- 12    | FI12SEL   |
- 13    | FI13SEL   |
- 14    | FI14SEL   |
- 15    | FI15SEL   |
- 16    | PWM0SEL   |
- 17    | PWM1SEL   |
- 18    | PWM2SEL   |
- 19    | PWM3SEL   |
- 20    | PWM4SEL   |
- 21    | PWM5SEL   |
- 22    | PWM6SEL   |
- 23    | PWM7SEL   |
- 24    | HG0SEL    |
- 25    | HG1SEL    |
- 26    | HG2SEL    |
- 27    | HG3SEL    |
- 28    | HG4SEL    |
- 29    | HG5SEL    |
- 30    | HG6SEL    |
- 31    | HG7SEL    |
+ bit | MFSEL1    | description                 | MFSEL2    | description
+-----|-----------|-----------------------------|-----------|---------------------------
+  0  | SMB3SEL   |                             | FI0SEL    |
+  1  | SMB4SEL   |                             | FI1SEL    |
+  2  | SMB5SEL   |                             | FI2SEL    |
+  3  | SCS1SEL   | enable SPI chip select 1    | FI3SEL    |
+  4  | SCS2SEL   | enable SPI chip select 2    | FI4SEL    |
+  5  | SCS3SEL   | enable SPI chip select 3    | FI5SEL    |
+  6  | SMB0SEL   |                             | FI6SEL    |
+  7  | SMB1SEL   |                             | FI7SEL    |
+  8  | SMB2SEL   |                             | FI8SEL    |
+  9  | BSPSEL    | serial port...              | FI9SEL    |
+ 10  | HSP1SEL   | serial port pins 1          | FI10SEL   |
+ 11  | HSP2SEL   | serial port pins 2          | FI11SEL   |
+ 12  | R1ERRSEL  | [Ethernet](./Ethernet)...   | FI12SEL   |
+ 13  | R1MDSEL   | Ethernet MAC 1 MDIO         | FI13SEL   |
+ 14  | RMII2SEL  | Ethernet...                 | FI14SEL   |
+ 15  | R2ERRSEL  | Ethernet...                 | FI15SEL   |
+ 16  | R2MDSEL   | Ethernet...                 | PWM0SEL   |
+ 17  | KBCCSEL   |                             | PWM1SEL   |
+ 18  | DVOSEL[0] |                             | PWM2SEL   |
+ 19  | DVOSEL[1] |                             | PWM3SEL   |
+ 20  | DVOSEL[2] |                             | PWM4SEL   |
+ 21  | CLKOSEL   |                             | PWM5SEL   |
+ 22  | SMISEL    |                             | PWM6SEL   |
+ 23  | UINCSEL   | something related to USB    | PWM7SEL   |
+ 24  | GSPISEL   |                             | HG0SEL    |
+ 25  |           |                             | HG1SEL    |
+ 26  | MBEN      |                             | HG2SEL    |
+ 27  |           |                             | HG3SEL    |
+ 28  | XCS2SEL   |                             | HG4SEL    |
+ 29  | XCS1SEL   |                             | HG5SEL    |
+ 30  | SDIOSEL   |                             | HG6SEL    |
+ 31  | SSPISEL   |                             | HG7SEL    |
 
 
 ## Table of pins

@@ -46,7 +46,7 @@ Some registers are duplicated per port. Note that GPIOPnPE is in the [GCR] block
 [CFG0]:     #cfg0---data-direction-configuration
 [CFG1]:     #cfg1---open-drain-configuration
 [CFG2]:     #cfg2-and-gpiopnpe---power-source-configuration
-[BLINK]:    #blink---blinking-control
+[BLINK]:    #blink---blink-control
 [DATAOUT]:  #dataout---data-output
 [DATAIN]:   #datain---data-input
 [GPIOPnPE]: #cfg2-and-gpiopnpe---power-source-configuration
@@ -134,7 +134,7 @@ it is an input or an output.
 <!---### CFG1 - open drain configuration-->
 <!---### CFG2 and GPIOPnPE - power source configuration-->
 
-### BLINK - blinking control
+### BLINK - blink control
 
 This port-specific register controls automatic blinking. It exists only for port 1.
 

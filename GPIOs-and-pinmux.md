@@ -100,6 +100,10 @@ The following modes exist:
    1  | TODO
  ...  | ...
 
+The blinking patterns of different pins do not run synchronously with each
+other. When blinking is enabled for a pin, it starts immediate, and at a
+defined point in the cycle. Thus, by timing register writes carefully, two
+blinking patterns can be made to run in- or out-of-phase with each other.
 
 
 ### DATAOUT - data output

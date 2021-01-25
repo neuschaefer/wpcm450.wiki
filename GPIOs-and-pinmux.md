@@ -2,6 +2,11 @@ GPIO _pins_ (numbered 0-127) are organized into eight _ports_ (numbered 0-7).
 Each pin can be configured to operate as a GPIO or to perform a special
 function, using the MFSEL registers.
 
+Level- and egde-triggered interrupts ("events") are available for GPIOs 0-15
+and 24-25.
+
+TODO: interrupt routing.
+
 
 ## GPIO
 
@@ -47,11 +52,72 @@ Some registers are duplicated per port. Note that GPIOPnPE is in the [GCR] block
 [GPIOPnPE]: #cfg2-and-gpiopnpe---power-source-configuration
 
 
-<!---### GPEVTYPE - GPIO event type-->
-<!---### GPEVPOL - GPIO event polarity-->
-<!---### GPEVDBNC - GPIO event debounce-->
-<!---### GPEVEN - GPIO event enable-->
-<!---### GPEVST - GPIO event status-->
+### GPEVTYPE - GPIO event type
+
+GPEVTYPE determines for each interrupt-capable GPIO, whether it is
+edge-triggered or level-triggered.
+
+ bit  | description
+------|-----------------------------------------------------------------
+  0   | event type of GPIO 0
+  1   | event type of GPIO 1
+ ...  | ...
+ 15   | event type of GPIO 15
+ 16   | event type of GPIO 24
+ 17   | event type of GPIO 25
+
+The following types exist:
+
+ type | description
+------|-----------------------------------------------------------------
+  0   | edge-triggered
+  1   | level-triggered
+
+
+### GPEVPOL - GPIO event polarity
+
+GPEVPOL determines for each interrupt-capable GPIO, whether it is
+triggered on rising edges / high levels, or falling edges / low levels.
+It has the same layout as [GPEVTYPE].
+
+ polarity | description
+----------|-------------------------------------------------------------
+  0       | falling edge or low level
+  1       | rising edge or high level
+
+
+### GPEVDBNC - GPIO event debounce
+
+GPEVDBNC enables/disables debouncing for each interrupt-capable GPIO.
+It has the same layout as [GPEVTYPE].
+
+ debounce | description
+----------|-------------------------------------------------------------
+  0       | debounce disabled
+  1       | debounce enabled
+
+
+### GPEVEN - GPIO event enable
+
+GPEVEN controls for each interrupt-capable GPIO, whether interrupts are
+generated. It has the same layout as [GPEVTYPE].
+
+ enable   | description
+----------|-------------------------------------------------------------
+  0       | events disabled
+  1       | events enabled
+
+
+### GPEVST - GPIO event status
+
+GPEVST tracks the interrupt status of each interrupt-capable GPIO.
+It has the same layout as [GPEVTYPE].
+
+ status   | read                        | write
+----------|-----------------------------|-------------------------------
+  0       | interrupt has not fired     | no action
+  1       | interrupt has fired         | clear interrupt status
+
 
 ### CFG0 - data direction configuration
 

@@ -16,17 +16,7 @@ The GPIO controller has the following registers:
   0x10  |[GPEVST]  | event status
 
 
-Some registers are duplicated per port:
-
- register | access | description
-----------|--------|------------------------------------------------
-[CFG0]    |   rw   | data direction
-[CFG1]    |        | open drain configuration
-[CFG2]    |        | power source configuration
-[DATAOUT] |   rw   | data output
-[DATAIN]  |   r    | data input
-[GPIOPnPE]|        | power source configuration
-
+Some registers are duplicated per port, as shown in the following table.
 The registers are in the [MMIO window](./Memory-map) at `0xb8003000`, except
 for GPIOPnPE, which is in the [GCR] block.
 
@@ -90,6 +80,8 @@ This port-specific register controls automatic blinking. It exists only for port
  4:6  | blinking mode of pin 1
    7  | reserved (0)
  ...  | ...
+28:30 | blinking mode of pin 7
+   31 | reserved (0)
 
 
 The following modes exist:

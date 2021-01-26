@@ -33,7 +33,9 @@ wait for the BMC to become ready.
 ## UARTs
 
 - [UART](./UARTs) 0 is the debug console
-- UART 1 appears to be used for SOL
+- UART 1 is used for SOL (connected to host ttyS2).
+  [SPSWC.SPMOD](./Global-control-registers#spswc) must be set to 2.
+- The host's ttyS0 is connected directly to the RS232 port, bypassing the BMC
 
 
 ## UID LED (LE5) and button (SW1)

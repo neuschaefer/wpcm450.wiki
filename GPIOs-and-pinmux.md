@@ -7,6 +7,13 @@ and 24-25.
 
 TODO: interrupt routing.
 
+## Comparison with NPCM7xx
+
+The Nuvoton NPCM7xx SoCs fundamentally use the same mechanism for pinmuxing
+(MFSEL registers in [GCR]), but the GPIO registers have been redesigned, and
+are now organized in banks. Some pin assignments are the same between WPCM450
+and NPCM7xx.
+
 
 ## GPIO
 
@@ -384,3 +391,4 @@ In the following table:
 
 - [OpenBMC pinctrl/GPIO driver for NPCM7xx](https://github.com/openbmc/linux/blob/dev-5.8/drivers/pinctrl/nuvoton/pinctrl-npcm7xx.c)
 - [Dell GPIO driver](https://github.com/neuschaefer/linux/blob/vendor/dell-idrac6-1.70/drivers/dell/gpio/gpio_driver/aess_gpiodrv.c) ([definitions](https://github.com/neuschaefer/linux/blob/vendor/dell-idrac6-1.70/drivers/dell/gpio/gpio_driver/aess_gpiodrv.h))
+- [Upstream Linux GPIO/pinctrl driver for NPCM750](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/pinctrl/nuvoton/pinctrl-npcm7xx.c)

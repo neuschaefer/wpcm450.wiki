@@ -8,7 +8,7 @@ and 24-25.
 ## Interrupt routing
 
 The GPIO controller has four interrupt lines. The interrupt-capable GPIOs
-correspond to the interrupt lines in the following way:
+correspond to the interrupt lines as follows:
 
  [IRQ]   | GPIOs
 ---------|--------------------------------------------------------------

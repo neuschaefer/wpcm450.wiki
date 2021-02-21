@@ -5,7 +5,20 @@ function, using the MFSEL registers.
 Level- and egde-triggered interrupts ("events") are available for GPIOs 0-15
 and 24-25.
 
-TODO: interrupt routing.
+## Interrupt routing
+
+The GPIO controller has four interrupt lines. The interrupt-capable GPIOs
+correspond to the interrupt lines in the following way:
+
+ [IRQ]   | GPIOs
+---------|--------------------------------------------------------------
+  2      | GPIO 0-3
+  3      | GPIO 4-11
+  4      | GPIO 12-15
+  5      | GPIO 24-25
+
+[IRQ]: ./Interrupts
+
 
 ## Comparison with NPCM7xx
 
@@ -111,8 +124,11 @@ generated. It has the same layout as [GPEVTYPE].
 
  enable   | description
 ----------|-------------------------------------------------------------
-  0       | events disabled
-  1       | events enabled
+  0       | event does not generate interrupts
+  1       | event generates interrupt
+
+How the 18 events map to the four interrupt lines is
+[described above](#interrupt-routing).
 
 
 ### GPEVST - GPIO event status
@@ -122,8 +138,12 @@ It has the same layout as [GPEVTYPE].
 
  status   | read                        | write
 ----------|-----------------------------|-------------------------------
-  0       | interrupt has not fired     | no action
-  1       | interrupt has fired         | clear interrupt status
+  0       | event has not occurred      | no action
+  1       | event has occurred          | clear event status
+
+GPEVST bits are set regardless of GPEVEN.
+
+GPEVST are never cleared automatically, even in [level-triggered mode](#gpevtype---gpio-event-type).
 
 
 ### CFG0 - data direction configuration

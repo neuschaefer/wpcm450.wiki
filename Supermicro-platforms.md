@@ -58,3 +58,8 @@ X9SCi/X9SCA has the following, for example:
  LE3    | ?              | unsupported memory indicator
  LE4    | ?              | standby power on indicator (always(?) on)
  LE7    | 20, active low | BMC heartbeat (green blinking)
+
+
+## Other GPIOs
+
+- GPIO 12 and 13 fluctuate semi-randomly, especially when the host is powered on

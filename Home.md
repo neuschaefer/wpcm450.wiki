@@ -29,8 +29,8 @@ features.
  [Clock tree]          |      |     |      |      |           |          | Configured in bootloader
  [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           |          |
  BIOS flash access     |      |     |      |  ✓   |           |          |
- [GPIO]                |      |     | ✓    |  ✓   |           |          |
- [pinmux]              |      |     | ✓    |  ✓   |           |          |
+ [GPIO]                |      |     | ✓    |  ✓   |  ✓        |          |
+ [pinmux]              |      |     | ✓    |  ✓   |  ✓        |          |
  [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
  Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
  [I2C]                 |      |     | ✓    |  ✓   |           |          | compatible with NPCM750

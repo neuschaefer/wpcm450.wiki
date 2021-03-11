@@ -23,6 +23,7 @@ wait for the BMC to become ready.
 - GPIO 12 (output, active low) serves as a virtual power button, by which the
   BMC can turn the host on and off.
 - GPIO 1 (output) resets the host
+- GPIO 79 (input) indicates the host power status (1=on, 0=off)
 
 
 ## Graphics

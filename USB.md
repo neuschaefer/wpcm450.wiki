@@ -27,8 +27,8 @@ Late during initialization:
 - set bits 14:13 of [INTCR]
 
 
-[MFSEL1]: ./Global-control-registers.md
-[INTCR]: ./Global-control-registers.md
+[MFSEL1]: ./Global-control-registers
+[INTCR]: ./Global-control-registers
 
 ## References
 

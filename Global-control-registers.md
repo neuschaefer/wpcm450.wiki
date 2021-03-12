@@ -52,6 +52,13 @@ chip down to the revision. The following versions are known:
   3      | reserved
 
 
+## INTCR
+
+  bit  | description
+-------|----------------------------------------------------------------
+  6    | `VGAIOEN`
+ 13:14 | something related to [USB](./USB)
+
 
 ## References
 

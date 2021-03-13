@@ -36,7 +36,7 @@ features.
  [I2C]                 |      |     | ✓    |  ✓   |           |          | compatible with NPCM750
  [PWM]                 |      |     | ✓    |  ✓   |           |          |
  [Fan tachometer]      |      |     | ✓    |  ✓   |           |          |
- [USB]                 |      |     | ✓    |  ✓   |           |          |
+ [USB]                 |  ✓   |     | ✓    |  ✓   |           |          |
  PECI                  |      |     | ✓    |  ✓   |           |          |
  [ADC]                 |      |     | ✓    |  ✓   |           |          |
  GFXI                  |      |     |      |      |           |          |

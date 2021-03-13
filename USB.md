@@ -27,6 +27,10 @@ Late during initialization:
 - set bits 14:13 of [INTCR]
 
 
+For the High Speed USB controller:
+
+- SBUSCFG is set to 2
+
 [MFSEL1]: ./Global-control-registers
 [INTCR]: ./Global-control-registers
 

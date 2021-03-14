@@ -54,6 +54,9 @@ The [ATEN kernel](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/
 `0xb8000000`|`0xf0030000`|`0x00010000` (64k) | APB, more I/O devices
 `0x06400000`|`0xf0100000`|`0x02000000` (32M) | VCD memory, part of RAM
 
+Note that the VCDMEM mapping is longer than it should be: 0x06400000 + 0x02000000 = 0x08400000.
+As a result, the first 4 MiB of RAM are also accessible to all userspace.
+
 
 ## References
 

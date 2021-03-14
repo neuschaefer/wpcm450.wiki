@@ -10,11 +10,11 @@
   `0xb0005000`      |  USB2  | [USB 2.0 device controller](./USB)
   `0xb0006000`      |  USB1  | [USB 1.1 device controller](./USB)
   `0xb0007000`      |  SDHC  | SD Card host controller
-  `0xb0018000`      |  VCD   |
+  `0xb0018000`      |  VCD   | [video capture device](./Graphics)
   `0xb8000000`      |  UART0 | [UART0](./UARTs)
   `0xb8000100`      |  UART1 | [UART1](./UARTs)
   `0xb8000200`      |  PECI  | [PECI](https://en.wikipedia.org/wiki/Platform_Environment_Control_Interface) controller
-  `0xb8000300`      |  GFXI  |
+  `0xb8000300`      |  GFXI  | [graphics interface](./Graphics)
   `0xb8001000`      |  TIMER | [Timers](./Timers)
   `0xb8002000`      |  AIC   | [Interrupt controller](./Interrupts)
   `0xb8003000`      |  GPIO  | [GPIOs](./GPIOs-and-pinmux)

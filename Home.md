@@ -39,8 +39,8 @@ features.
  [USB]                 |  ✓   |     | ✓    |  ✓   |           |          |
  PECI                  |      |     | ✓    |  ✓   |           |          |
  [ADC]                 |      |     | ✓    |  ✓   |           |          |
- GFXI                  |      |     |      |      |           |          |
- VCD                   |      |     |      |  ✓   |           |          |
+ [GFXI]                |      |     |      |  ✓   |           |          |
+ [VCD]                 |      |     |      |  ✓   |           |          |
 
 
 
@@ -59,6 +59,8 @@ features.
 [ADC]: ./ADC
 [GPIO]: ./GPIOs-and-pinmux
 [pinmux]: ./GPIOs-and-pinmux
+[GFXI]: ./Graphics
+[VCD]: ./Graphics
 
 ## License
 

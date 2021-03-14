@@ -14,6 +14,7 @@ Peripherals:
 - [[USB]]
 - [[PWM and Tachometer]]
 - [[ADC]]
+- [[Graphics]]
 
 Board specifics:
 - [[Bootloader]]

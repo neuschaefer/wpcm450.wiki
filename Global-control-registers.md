@@ -15,6 +15,7 @@ There are a few registers of miscellaneous purpose at `0xb0000000`, called the _
  `0xb0000034` | GPIOP7PE | GPIO port 7 power source configuration register
  `0xb0000038` | SPSWC    | serial port switch control register
  `0xb000003c` | INTCR    |
+ `0xb0000040` | ?        | Related to [GFXI](./Graphics)
  `0xb000004c` | XBCR     |
  `0xb0000050` | HIFCR    |
  `0xb0000060` | INTCR2   |

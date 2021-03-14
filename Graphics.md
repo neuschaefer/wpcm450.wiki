@@ -60,4 +60,4 @@ MMIO registers at `0xb8000300`:
 ## References
 
 - In the ATEN firmware, `vcddev.ko` and `ikvmserver` handle video capture
-  together. Both have direct access to the VCD and GFXI hardware.
+  together. Both have direct access to VCD and GFXI hardware.

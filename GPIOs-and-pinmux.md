@@ -254,7 +254,7 @@ See [below](#table-of-pins) to see which functions affect which pins.
  24  | GSPISEL   |                             | HG0SEL    |
  25  |           |                             | HG1SEL    |
  26  | MBEN      |                             | HG2SEL    |
- 27  |           |                             | HG3SEL    |
+ 27  |           | related to VCD              | HG3SEL    |
  28  | XCS2SEL   |                             | HG4SEL    |
  29  | XCS1SEL   |                             | HG5SEL    |
  30  | SDIOSEL   |                             | HG6SEL    |

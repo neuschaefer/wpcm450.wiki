@@ -42,6 +42,19 @@
   indicates that AHB starts at 0xb0000000 and APB starts at
   0xb8000000.
 
+
+## ATEN kernel
+
+The [ATEN kernel](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/arch/arm/mach-wpcm450/cpu.c#L71) installs the following mappings, to be used from the kernel and from userspace:
+
+  physical  |  virtual   | size              | description
+------------|------------|-------------------|-------------------
+`0xb0000000`|`0xf0010000`|`0x00010000` (64k) | I/O devices
+`0xb0010000`|`0xf0020000`|`0x00010000` (64k) | VCD
+`0xb8000000`|`0xf0030000`|`0x00010000` (64k) | more I/O devices
+`0x06400000`|`0xf0100000`|`0x02000000` (32M) | VCD memory, part of RAM
+
+
 ## References
 
 - Memory map: [AMI](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwmap.h#L32),

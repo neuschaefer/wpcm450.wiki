@@ -1,7 +1,9 @@
  Physical address   |  name  | description
 --------------------|--------|------------------------------------------
   `0x00000000`      |        | DRAM
-  `0x40000000`      |        | memory-mapped SPI flash
+  `0x40000000`      |        | [memory-mapped SPI flash](./SPI)
+  `0x50000000`      |        | mystery space (32-bit reads return the address(?))
+  `0x80000000`      |        | DRAM alias
   `0xb0000000`      |  GCR   | [System Global Control Registers](./Global-control-registers)
   `0xb0000200`      |  CLK   | [Clock Registers](./Clocks-and-resets)
   `0xb0001000`      |  MC    | [Memory controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L95)
@@ -30,9 +32,9 @@
   `0xb8008000`      |  KCS   |
   `0xb8009000`      |  ADC   | [Analog-digital converter](./ADC)
   `0xb800b000`      |  AES   |
-  `0xc0000000`      |        | memory-mapped SPI flash
+  `0xc0000000`      |        | [memory-mapped SPI flash](./SPI)
   `0xc6000000`      |        | internal RAM, 0x400 bytes
-  `0xc8000000`      |  FIU   | [boot SPI flash controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/drivers/mtd/spichips/hermon_spi.c#L32)
+  `0xc8000000`      |  FIU   | [boot SPI flash controller](./SPI)
   `0xc8001000`      |  SHM   | Shared memory(?)
 
 

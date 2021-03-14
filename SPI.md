@@ -2,6 +2,12 @@ SPI and SPI-flash access are implemented in the Flash Interface Unit (FIU).
 
 Although NPCM750's SPI controller is also called FIU, it uses an incompatible register layout.
 
+ physical address | description
+------------------|-----------------------------------------------------
+  `0x40000000`    | SPI flash access window
+  `0xc0000000`    | SPI flash access window (alias)
+  `0xc8000000`    | SPI controller registers
+
 
 ## Registers
 
@@ -9,16 +15,16 @@ FIU has the following registers at `0xc8000000`:
 
  offset | type | name         | description
 --------|------|--------------|-------------------------------------------
-  0x00  | u8   | `FIU_CFG`    | FIU configuration
-  0x01  | u8   | `BURST_CFG`  | Burst configuration
+  0x00  | u8   | `FIU_CFG`    | [FIU configuration](#fiu_cfg---fiu-configuration)
+  0x01  | u8   | `BURST_CFG`  | [Burst configuration](#burst_cfg---burst-configuration)
   0x02  | u8   | `RESP_CFG`   | FIU response configuration
   0x03  | u8   | `CFBB_PROT`  | Core firmware boot block protection
-  0x04  | u16  | `FWIN1_LOW`  | Flash Access Windows 1, low limit
-  0x06  | u16  | `FWIN1_HIGH` | Flash Access Windows 1, high limit
-  0x08  | u16  | `FWIN2_LOW`  | Flash Access Windows 2, low limit
-  0x0a  | u16  | `FWIN2_HIGH` | Flash Access Windows 2, high limit
-  0x0c  | u16  | `FWIN3_LOW`  | Flash Access Windows 3, low limit
-  0x0e  | u16  | `FWIN3_HIGH` | Flash Access Windows 3, high limit
+  0x04  | u16  | `FWIN1_LOW`  | [Flash Access Window 1, low limit](#fwin---flash-access-window-configuration)
+  0x06  | u16  | `FWIN1_HIGH` | Flash Access Window 1, high limit
+  0x08  | u16  | `FWIN2_LOW`  | Flash Access Window 2, low limit
+  0x0a  | u16  | `FWIN2_HIGH` | Flash Access Window 2, high limit
+  0x0c  | u16  | `FWIN3_LOW`  | Flash Access Window 3, low limit
+  0x0e  | u16  | `FWIN3_HIGH` | Flash Access Window 3, high limit
   0x10  | u8   | `PROT_LOCK`  | Protection lock
   0x11  | u8   | `PROT_CLEAR` | Protection and lock clear
   0x14  | u8   | `SPI_FL_CFG` | SPI flash configuration
@@ -30,13 +36,16 @@ FIU has the following registers at `0xc8000000`:
   0x1b  | u8   | `UMA_DB1`    | UMA Data Byte 1
   0x1c  | u8   | `UMA_DB2`    | UMA Data Byte 2
   0x1d  | u8   | `UMA_DB3`    | UMA Data Byte 3
-  0x1e  | u8   | `UMA_CTS`    | UMA control and status
-  0x1f  | u8   | `UMA_ECTS`   | UMA extended control and status
+  0x1e  | u8   | `UMA_CTS`    | [UMA control and status](#uma_cts---uma-control-and-status)
+  0x1f  | u8   | `UMA_ECTS`   | [UMA extended control and status](#uma_ects---uma-extended-control-and-status)
 
 
 ### FIU_CFG - FIU configuration
 
 This 8-bit field contains the size of the flash (in units of 512KiB).
+
+Beyond the configured size, reads to the MMIO windows at 0x40000000 or
+0xc0000000 will return `0xff`.
 
 
 ### BURST_CFG - Burst configuration
@@ -57,16 +66,35 @@ This 8-bit field contains the size of the flash (in units of 512KiB).
 
 ### FWIN\* - Flash Access Window configuration
 
-Three windows into the flash can be configured:
-
- window | MMIO address
---------|---------------------------------------------------------------
-  1     | ?
-  2     | ?
-  3     | ?
-
 The flash access windows are configured through `FWINx_LOW` and `FWINx_HIGH`,
-in units of 4096 bytes.
+in units of 4096 bytes, but their purpose is unknown: Read accesss through
+`0x40000000` is still available after setting all windows to 0:0.
+
+NOTE: Writes to the window registers must be 16-bit or 32-bit writes. 8-bit
+writes are apparently discarded.
+
+
+### UMA_CTS - UMA control and status
+
+
+ bits   | mask  | description
+--------|-------|-------------------------------------------------------
+  7     | 0x80  | write 1: trigger command execution; read 1: busy
+  6:5   | 0x60  | chip select number (0-3)
+  4     | 0x10  | SPI direction: read (0) or write (1); exact function to be confirmed.
+  3     | 0x08  | use address field
+  2:0   | 0x07  | number of data bytes (0-4)
+
+
+
+### UMA_ECTS - UMA extended control and status
+
+ bits   | description
+--------|---------------------------------------------------------------
+ 3      | chip select 3 (0=assert, 1=deassert)
+ 2      | chip select 2 (0=assert, 1=deassert)
+ 1      | chip select 1 (0=assert, 1=deassert)
+ 0      | chip select 0 (0=assert, 1=deassert)
 
 
 ## References

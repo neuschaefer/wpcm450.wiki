@@ -11,3 +11,4 @@ The following channels are known:
 ## References
 
 - [Dell driver](https://github.com/neuschaefer/linux/blob/vendor/dell-idrac6-1.70/drivers/dell/adc/adc_driver/aess_adcsensordrv.c) ([header](https://github.com/neuschaefer/linux/blob/vendor/dell-idrac6-1.70/drivers/dell/adc/adc_driver/aess_adcsensordrv.h))
+- [Mainline driver for NPCM750](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/tree/drivers/iio/adc/npcm_adc.c)

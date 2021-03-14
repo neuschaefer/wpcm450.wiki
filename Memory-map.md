@@ -49,9 +49,9 @@ The [ATEN kernel](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/
 
   physical  |  virtual   | size              | description
 ------------|------------|-------------------|-------------------
-`0xb0000000`|`0xf0010000`|`0x00010000` (64k) | I/O devices
+`0xb0000000`|`0xf0010000`|`0x00010000` (64k) | AHB, I/O devices
 `0xb0010000`|`0xf0020000`|`0x00010000` (64k) | VCD
-`0xb8000000`|`0xf0030000`|`0x00010000` (64k) | more I/O devices
+`0xb8000000`|`0xf0030000`|`0x00010000` (64k) | APB, more I/O devices
 `0x06400000`|`0xf0100000`|`0x02000000` (32M) | VCD memory, part of RAM
 
 

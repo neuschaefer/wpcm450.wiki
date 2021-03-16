@@ -29,7 +29,7 @@
   `0xb8006400`      |  I2C4  |
   `0xb8006500`      |  I2C5  |
   `0xb8007000`      |  PWM   | [Pulse-width modulation](./PWM-and-Tachometer)
-  `0xb8008000`      |  KCS   |
+  `0xb8008000`      |  KCS   | [IPMI KCS and POST code monitor](./LPC)
   `0xb8009000`      |  ADC   | [Analog-digital converter](./ADC)
   `0xb800b000`      |  AES   |
   `0xc0000000`      |        | [memory-mapped SPI flash](./SPI)

@@ -41,6 +41,7 @@ features.
  [ADC]                 |      |     | ✓    |  ✓   |           |          |
  [GFXI]                |      |     |      |  ✓   |           |          |
  [VCD]                 |      |     |      |  ✓   |           |          |
+ [LPC]                 |      |     | ✓    |  ✓   |           |          | IPMI KCS and BIOS POST codes
 
 
 
@@ -61,6 +62,7 @@ features.
 [pinmux]: ./GPIOs-and-pinmux
 [GFXI]: ./Graphics
 [VCD]: ./Graphics
+[LPC]: ./LPC
 
 ## License
 

@@ -11,7 +11,7 @@ Peripherals:
 - [UART](./UARTs), [[SPI]], [[I2C]]
 - [[GPIOs and pinmux]]
 - [[Ethernet]]
-- [[USB]]
+- [[USB]], [[LPC]]
 - [[PWM and Tachometer]]
 - [[ADC]]
 - [[Graphics]]

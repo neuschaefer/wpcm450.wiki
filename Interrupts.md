@@ -11,7 +11,7 @@ The SoC has 32 interrupt lines:
   6  | PECI                            |  22 | [VCD](./Graphics)
   7  | [UART0](./UARTs)                |  23 | [I2C 3](./I2C)
   8  | [UART1](./UARTs)                |  24 | [tachometer 0](./PWM-and-Tachometer)
-  9  | KCS                             |  25 | [tachometer 1](./PWM-and-Tachometer)
+  9  | [KCS](./LPC)                    |  25 | [tachometer 1](./PWM-and-Tachometer)
  10  | [FIU](./SPI)                    |  26 | [I2C 0/1/2](./I2C)
  11  | SHM                             |  27 | [I2C 4](./I2C)
  12  | [timer 0](./Timers)             |  28 | [PWM](./PWM-and-Tachometer)

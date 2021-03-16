@@ -1,5 +1,5 @@
 The WPCM450 has a [PECI](https://en.wikipedia.org/wiki/Platform_Environment_Control_Interface)
-controller, that allows it to interface with Intel southbridges directly, in
+controller, that allows it to interface with Intel chipsets directly, in
 order to read sensor values.
 
  device |  [MMIO]    | [IRQ] | description

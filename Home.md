@@ -37,7 +37,7 @@ features.
  [PWM]                 |      |     | ✓    |  ✓   |           |          |
  [Fan tachometer]      |      |     | ✓    |  ✓   |           |          |
  [USB]                 |  ✓   |     | ✓    |  ✓   |           |          |
- PECI                  |      |     | ✓    |  ✓   |           |          |
+ [PECI]                |      |     | ✓    |  ✓   |           |          |
  [ADC]                 |      |     | ✓    |  ✓   |           |          |
  [GFXI]                |      |     |      |  ✓   |           |          |
  [VCD]                 |      |     |      |  ✓   |           |          |
@@ -57,6 +57,7 @@ features.
 [PWM]: ./PWM-and-Tachometer
 [Fan tachometer]: ./PWM-and-Tachometer
 [USB]: ./USB
+[PECI]: ./PECI
 [ADC]: ./ADC
 [GPIO]: ./GPIOs-and-pinmux
 [pinmux]: ./GPIOs-and-pinmux

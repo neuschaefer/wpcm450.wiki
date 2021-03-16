@@ -15,7 +15,7 @@
   `0xb0018000`      |  VCD   | [video capture device](./Graphics)
   `0xb8000000`      |  UART0 | [UART0](./UARTs)
   `0xb8000100`      |  UART1 | [UART1](./UARTs)
-  `0xb8000200`      |  PECI  | [PECI](https://en.wikipedia.org/wiki/Platform_Environment_Control_Interface) controller
+  `0xb8000200`      |  PECI  | [PECI controller](./PECI)
   `0xb8000300`      |  GFXI  | [graphics interface](./Graphics)
   `0xb8001000`      |  TIMER | [Timers](./Timers)
   `0xb8002000`      |  AIC   | [Interrupt controller](./Interrupts)

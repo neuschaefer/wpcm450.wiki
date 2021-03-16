@@ -8,7 +8,7 @@ interface to the host, with two purposes:
 
  device |  [MMIO]    | [IRQ] | description
 --------|------------|-------|------------------------
-   KCS  | 0xb8008000 |  9    | _keyboard controller style_ interface
+   KCS  | 0xb8008000 |  9    | LPC related functions
 
 [MMIO]: ./Memory-map
 [IRQ]: ./Interrupts

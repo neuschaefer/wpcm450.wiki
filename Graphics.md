@@ -1,12 +1,15 @@
 Graphics in the WPCM450 involves two devices:
 
-- VCD captures video frames from the host into memory
+- The GPU (Matrox G200) is controlled by the host. It uses a piece of DRAM to
+  store the framebuffer. This memory carve-out is configured in the memory
+  controller. By default, the ARM9 CPU can't write to GPU memory.
 - GFXI contains information such as the current video mode and resolution
+- VCD captures video frames from the host into memory
 
  device |  [MMIO]    | [IRQ] | description
 --------|------------|-------|------------------------
    VCD  | 0xb0018000 | 22    | presumably _Video Capture Device_
-   GFXI | 0xb8000300 | --    | presumably _Graphics Interface_
+   GFXI | 0xb8000300 | --    | presumably _Graphics Information_
 
 [MMIO]: ./Memory-map
 [IRQ]: ./Interrupts
@@ -20,6 +23,8 @@ MMIO registers at `0xb0018000`:
 ---------|-------|------------------------------------------------------
  0x00    | u32   | address of destination buffer
  0x0c    | u32   | video resolution
+
+Accesses to VCD registers must be 32 bits wide.
 
 
 ### 0x0c - video resolution

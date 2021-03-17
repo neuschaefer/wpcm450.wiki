@@ -3,6 +3,7 @@
   `0x00000000`      |        | DRAM
   `0x40000000`      |        | [memory-mapped SPI flash](./SPI)
   `0x50000000`      |        | mystery space (32-bit reads return the address(?))
+  `0x7fff0000`      |        | [Boot ROM](./Boot-ROM)
   `0x80000000`      |        | DRAM alias
   `0xb0000000`      |  GCR   | [System Global Control Registers](./Global-control-registers)
   `0xb0000200`      |  CLK   | [Clock Registers](./Clocks-and-resets)
@@ -36,6 +37,7 @@
   `0xc6000000`      |        | internal RAM, 0x400 bytes
   `0xc8000000`      |  FIU   | [boot SPI flash controller](./SPI)
   `0xc8001000`      |  SHM   | Shared memory(?)
+  `0xffff0000`      |        | [Boot ROM](./Boot-ROM)
 
 
 ## Buses

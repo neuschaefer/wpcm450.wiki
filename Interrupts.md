@@ -33,8 +33,8 @@ A very similar interrupt controller is found in the Winbond W90N745 SoC.
  `0004`  |  u32  | SCR1  | Source control register 1
   ...    |  ...  | ...   |
  `007c`  |  u32  | SCR31 | Source control register 31
- `0084`  |  u32  | GEN   |
- `0088`  |  u32  | GRSR  |
+ `0084`  |  u32  | GEN   | Interrupt group enable control register
+ `0088`  |  u32  | GRSR  | Interrupt group raw status register
  `0100`  |  u32  | IRSR  | Interrupt raw status register
  `0104`  |  u32  | IASR  | Interrupt active status register
  `0108`  |  u32  | ISR   | Interrupt status register

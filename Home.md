@@ -16,16 +16,16 @@ features.
 - _5.x patch_ means that I have a patch for modern Linux, adding driver
   and/or devicetree tree support
 - _mainline_ means that the feature is supported on [mainline](https://kernel.org/)
-  drivers and devicetrees for WPCM450
+  drivers and devicetrees for WPCM450, and since when
 
 
  Feature               | ATEN | AMI | DELL | blob | 5.x patch | mainline | comments
 -----------------------|------|-----|------|------|-----------|----------|-------------------
- CPU: [ARM926EJ-S]     |  ✓   | ✓   | ✓    |      |  ✓        |          | very common CPU
- [Interrupt controller]|  ✓   | ✓   | ✓    |      |  ✓        |          |
- [Timer]               |  ✓   | ✓   | ✓    |      |  ✓        |          | same as in NPCM750
- [Watchdog]            |      |     | ✓    |      |  ✓        |          | same as in NPCM750
- [UART]                |  ✓   | ✓   | ✓    |      |  ✓        |          | same as in NPCM750
+ CPU: [ARM926EJ-S]     |  ✓   | ✓   | ✓    |      |  ✓        | -next    | very common CPU
+ [Interrupt controller]|  ✓   | ✓   | ✓    |      |  ✓        | -next    |
+ [Timer]               |  ✓   | ✓   | ✓    |      |  ✓        | -next    | same as in NPCM750
+ [Watchdog]            |      |     | ✓    |      |  ✓        | -next    | same as in NPCM750
+ [UART]                |  ✓   | ✓   | ✓    |      |  ✓        | -next    | same as in NPCM750
  [Clock tree]          |      |     |      |      |           |          | Configured in bootloader
  [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           |          |
  BIOS flash access     |      |     |      |  ✓   |           |          |

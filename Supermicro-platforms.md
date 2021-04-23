@@ -3,7 +3,7 @@ Supermicro boards are identified by a 16-bit number, the board ID.
 
  board ID | hex | board
 ----------|-----|------------------------------------------------------------
-  1585    | 631 | X9SCi-LN4F
+  1585    | 631 | [X9SCi-LN4F](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
 
 
 ## Boot process

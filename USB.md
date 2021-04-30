@@ -31,8 +31,8 @@ For the High Speed USB controller:
 
 - SBUSCFG is set to 2
 
-[MFSEL1]: ./Global-control-registers
-[INTCR]: ./Global-control-registers
+[MFSEL1]: ./GPIOs-and-pinmux#Pinmux
+[INTCR]: ./Global-control-registers#intcr
 
 ## References
 

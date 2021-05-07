@@ -3,7 +3,7 @@ this project have.
 
  mainboard                        | firmware | discussion | owner/tester                 | comments
 ----------------------------------|----------|------------|------------------------------|---------------------
- Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | 
+ Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | broken BMC firmware on [@slavonnet]'s board
  Supermicro X8DTT-HF+             | AMI      | [#1]       | [@ssbarnea]                  | 
  Supermicro X8DTT-HIBQF+          | AMI      | [#1]       | [@neuschaefer]               | Can't test host functionality (only BMC things)
  Supermicro X9DRT-F               | ?        | --         | [@slavonnet]                 | 

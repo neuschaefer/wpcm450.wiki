@@ -1,0 +1,18 @@
+This is an incomplete list of mainboards with a WPCM450 BMC, that people in
+this project have.
+
+ mainboard                        | firmware | discussion | owner/tester                 | comments
+----------------------------------|----------|------------|------------------------------|---------------------
+ Supermicro X9SCi-LN4F            | ATEN     | --         | [@neuschaefer]               | 
+ Supermicro X8DTT-HF+             | AMI      | [!1]       | [@ssbarnea]                  | 
+ Supermicro X8DTT-HIBQF+          | AMI      | [!1]       | [@neuschaefer]               | Can't test host functionality (only BMC things)
+ Supermicro X9DRT-F               | ?        | --         | [@slavonnet]                 | 
+ Supermicro X9DRT-F/IBFF          | ?        | --         | [@slavonnet]                 | 
+ Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | 
+
+
+[@ssbarnea]: https://github.com/ssbarnea
+[@neuschaefer]: https://github.com/neuschaefer
+[@slavonnet]: https://github.com/slavonnet
+ 
+[!1]: https://github.com/neuschaefer/wpcm450/issues/1

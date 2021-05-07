@@ -17,5 +17,6 @@ Peripherals:
 - [[Graphics]]
 
 Board specifics:
+- [[List of mainboards]]
 - [[Bootloader]]
 - [[Supermicro platforms]]

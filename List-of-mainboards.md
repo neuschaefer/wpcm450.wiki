@@ -3,12 +3,12 @@ this project have.
 
  mainboard                        | firmware | discussion | owner/tester                 | comments
 ----------------------------------|----------|------------|------------------------------|---------------------
- Supermicro X9SCi-LN4F            | ATEN     | --         | [@neuschaefer]               | 
+ Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | 
  Supermicro X8DTT-HF+             | AMI      | [!1]       | [@ssbarnea]                  | 
  Supermicro X8DTT-HIBQF+          | AMI      | [!1]       | [@neuschaefer]               | Can't test host functionality (only BMC things)
  Supermicro X9DRT-F               | ?        | --         | [@slavonnet]                 | 
  Supermicro X9DRT-F/IBFF          | ?        | --         | [@slavonnet]                 | 
- Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | 
+ Supermicro X9SCi-LN4F            | ATEN     | --         | [@neuschaefer]               | 
 
 
 [@ssbarnea]: https://github.com/ssbarnea

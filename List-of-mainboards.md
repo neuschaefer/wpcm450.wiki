@@ -3,13 +3,14 @@ this project have.
 
  mainboard                        | firmware | discussion | owner/tester                 | comments
 ----------------------------------|----------|------------|------------------------------|---------------------
+ Dell PowerEdge T110              | iDRAC6   | --         | [@neuschaefer]               | debug-friendly board design
+ Intel S2600GZ                    | ?        | --         | [@slavonnet]                 | 
  Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | broken BMC firmware on [@slavonnet]'s board
  Supermicro X8DTT-HF+             | AMI      | [#1]       | [@ssbarnea]                  | 
  Supermicro X8DTT-HIBQF+          | AMI      | [#1]       | [@neuschaefer]               | Can't test host functionality (only BMC things)
  Supermicro X9DRT-F               | ?        | --         | [@slavonnet]                 | 
  Supermicro X9DRT-F/IBFF          | ?        | --         | [@slavonnet]                 | 
  Supermicro X9SCi-LN4F            | ATEN     | --         | [@neuschaefer]               | 
- Intel S2600GZ                    | ?        | --         | [@slavonnet]                 | 
 
 
 [@ssbarnea]: https://github.com/ssbarnea

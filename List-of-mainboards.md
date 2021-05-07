@@ -9,6 +9,7 @@ this project have.
  Supermicro X9DRT-F               | ?        | --         | [@slavonnet]                 | 
  Supermicro X9DRT-F/IBFF          | ?        | --         | [@slavonnet]                 | 
  Supermicro X9SCi-LN4F            | ATEN     | --         | [@neuschaefer]               | 
+ Intel S2600GZ                    | ?        | --         | [@slavonnet]                 | 
 
 
 [@ssbarnea]: https://github.com/ssbarnea

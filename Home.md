@@ -21,11 +21,11 @@ features.
 
  Feature               | ATEN | AMI | DELL | blob | 5.x patch | mainline | comments
 -----------------------|------|-----|------|------|-----------|----------|-------------------
- CPU: [ARM926EJ-S]     |  ✓   | ✓   | ✓    |      |  ✓        | -next    | very common CPU
- [Interrupt controller]|  ✓   | ✓   | ✓    |      |  ✓        | -next    |
- [Timer]               |  ✓   | ✓   | ✓    |      |  ✓        | -next    | same as in NPCM750
- [Watchdog]            |      |     | ✓    |      |  ✓        | -next    | same as in NPCM750
- [UART]                |  ✓   | ✓   | ✓    |      |  ✓        | -next    | same as in NPCM750
+ CPU: [ARM926EJ-S]     |  ✓   | ✓   | ✓    |      |  ✓        | 5.13-rc1 | very common CPU
+ [Interrupt controller]|  ✓   | ✓   | ✓    |      |  ✓        | 5.13-rc1 |
+ [Timer]               |  ✓   | ✓   | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
+ [Watchdog]            |      |     | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
+ [UART]                |  ✓   | ✓   | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
  [Clock tree]          |      |     |      |      |           |          | Configured in bootloader
  [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           |          |
  BIOS flash access     |      |     |      |  ✓   |           |          |

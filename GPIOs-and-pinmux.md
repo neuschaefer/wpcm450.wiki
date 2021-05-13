@@ -2,7 +2,7 @@ GPIO _pins_ (numbered 0-127) are organized into eight _ports_ (numbered 0-7).
 Each pin can be configured to operate as a GPIO or to perform a special
 function, using the MFSEL registers.
 
-Level- and egde-triggered interrupts ("events") are available for GPIOs 0-15
+Level- and edge-triggered interrupts ("events") are available for GPIOs 0-15
 and 24-25.
 
 ## Interrupt routing
@@ -265,7 +265,7 @@ See [below](#table-of-pins) to see which functions affect which pins.
 
 In the following table:
 - *GPIO#* is the GPIO pin number (0-127)
-- *port* is the port number (0-7) as extraced from the Dell driver
+- *port* is the port number (0-7) as extracted from the Dell driver
 - *index* is the pin number within a port. It is also used as a bit index in
   port-specific registers
 - *MFSEL (Z1)* indicates the MFSEL register and bit used to configure this pin

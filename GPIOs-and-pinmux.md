@@ -109,7 +109,14 @@ It has the same layout as [GPEVTYPE].
 ### GPEVDBNC - GPIO event debounce
 
 GPEVDBNC enables/disables debouncing for each interrupt-capable GPIO.
-It has the same layout as [GPEVTYPE].
+Debouncing can only be enabled for GPIO 0-15.
+
+ bit  | description
+------|-----------------------------------------------------------------
+  0   | event type of GPIO 0
+  1   | event type of GPIO 1
+ ...  | ...
+ 15   | event type of GPIO 15
 
  debounce | description
 ----------|-------------------------------------------------------------

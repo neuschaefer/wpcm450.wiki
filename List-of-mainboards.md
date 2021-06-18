@@ -7,10 +7,10 @@ this project have.
  Intel S2600GZ                    | ?        | --         | [@slavonnet]                 | 
  Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | broken BMC firmware on [@slavonnet]'s board
  Supermicro X8DTT-HF+             | AMI      | [#1]       | [@ssbarnea]                  | 
- Supermicro X8DTT-HIBQF+          | AMI      | [#1]       | [@neuschaefer]               | Can't test host functionality (only BMC things)
+ Supermicro X8DTT-HIBQF+          | AMI      | [#1]       | [@neuschaefer]               | Can't test host functionality (only BMC things); [board photos](https://github.com/neuschaefer/linux/wiki/Supermicro-X8DTT-family)
  Supermicro X9DRT-F               | ?        | --         | [@slavonnet]                 | 
  Supermicro X9DRT-F/IBFF          | ?        | --         | [@slavonnet]                 | 
- Supermicro X9SCi-LN4F            | ATEN     | --         | [@neuschaefer]               | 
+ Supermicro X9SCi-LN4F            | ATEN     | --         | [@neuschaefer]               | [board photos](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
 
 
 [@ssbarnea]: https://github.com/ssbarnea

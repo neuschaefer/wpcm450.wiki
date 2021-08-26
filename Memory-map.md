@@ -1,6 +1,6 @@
  Physical address   |  name  | description
 --------------------|--------|------------------------------------------
-  `0x00000000`      |        | internal RAM (0x2000) bytes
+  `0x00000000`      |        | internal RAM (0x2000 bytes)
   `0x00002000`      |        | DRAM (repeats to fill address space until 0x20000000)
   `0x40000000`      |        | [memory-mapped SPI flash](./SPI)
   `0x50000000`      |        | mystery space (32-bit reads return the address(?))

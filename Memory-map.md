@@ -4,8 +4,8 @@
   `0x00002000`      |        | DRAM (repeats to fill address space until 0x20000000)
   `0x40000000`      |        | [memory-mapped SPI flash](./SPI)
   `0x50000000`      |        | mystery space (32-bit reads return the address(?))
-  `0x7fff0000`      |        | [Boot ROM](./Boot-ROM)
-  `0x80000000`      |        | DRAM alias
+  `0x7fff0000`      |        | [Boot ROM](./Boot-ROM) alias
+  `0x80000000`      |        | Internal RAM and DRAM alias (like 0x00000000-0x1fffffff)
   `0xb0000000`      |  GCR   | [System Global Control Registers](./Global-control-registers)
   `0xb0000200`      |  CLK   | [Clock Registers](./Clocks-and-resets)
   `0xb0001000`      |  MC    | [Memory controller](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/include/asm-arm/soc-wpcm450/hwreg.h#L95)

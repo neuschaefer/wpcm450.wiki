@@ -8,6 +8,7 @@ Basics:
 - [[Global control registers]]
 
 Peripherals:
+- [[Memory controller]]
 - [UART](./UARTs), [[SPI]], [[I2C]]
 - [[GPIOs and pinmux]]
 - [[Ethernet]]

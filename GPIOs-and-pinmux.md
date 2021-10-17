@@ -113,10 +113,10 @@ Debouncing can only be enabled for GPIO 0-15.
 
  bit  | description
 ------|-----------------------------------------------------------------
-  0   | event type of GPIO 0
-  1   | event type of GPIO 1
+  0   | debounce GPIO 0
+  1   | debounce GPIO 1
  ...  | ...
- 15   | event type of GPIO 15
+ 15   | debounce GPIO 15
 
  debounce | description
 ----------|-------------------------------------------------------------

@@ -9,7 +9,7 @@ Basics:
 
 Peripherals:
 - [[Memory controller]]
-- [UART](./UARTs), [[SPI]], [[I2C]]
+- [UART](./UARTs), [[SPI]]/[SSPI](./Secondary-SPI), [[I2C]]
 - [[GPIOs and pinmux]]
 - [[Ethernet]]
 - [[USB]], [[LPC]], [[PECI]]

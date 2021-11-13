@@ -8,6 +8,9 @@ Although NPCM750's SPI controller is also called FIU, it uses an incompatible re
   `0xc0000000`    | SPI flash access window (alias)
   `0xc8000000`    | SPI controller registers
 
+An unrelated [secondary SPI controller](./Secondary-SPI) also exists, but isn't
+described here.
+
 
 ## Registers
 

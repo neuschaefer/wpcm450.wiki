@@ -16,6 +16,7 @@ Peripherals:
 - [[PWM and Tachometer]]
 - [[ADC]]
 - [[Graphics]]
+- [[XBUS]], [[Dell CPLD]]
 
 Board specifics:
 - [[List of mainboards]]

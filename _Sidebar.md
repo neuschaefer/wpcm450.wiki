@@ -12,13 +12,12 @@ Peripherals:
 - [UART](./UARTs), [[SPI]]/[SSPI](./Secondary-SPI), [[I2C]]
 - [[GPIOs and pinmux]]
 - [[Ethernet]]
-- [[USB]], [[LPC]], [[PECI]]
-- [[PWM and Tachometer]]
-- [[ADC]]
+- [[USB]], [[LPC]], [[PECI]], [[XBUS]]
+- [[PWM and Tachometer]], [[ADC]]
 - [[Graphics]]
-- [[XBUS]], [[Dell CPLD]]
 
 Board specifics:
 - [[List of mainboards]]
 - [[Bootloader]]
 - [[Supermicro platforms]]
+- [[Dell CPLD]]

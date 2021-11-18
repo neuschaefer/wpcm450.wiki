@@ -1,5 +1,8 @@
 Dell boards have a CPLD attached to [XBUS0](./XBUS).
 
- offset | description
---------|-------------------------------------------------------
- 0x22   |
+Only bits 0-3 are used.
+
+ offset | bits | R/W | description
+--------|------|-----|-----------------------------------------
+ 0x23   |  0   | RW  | Front panel system fault LED state (orange)
+ 0x23   |  1   | RW  | Front panel system fault LED state (blue)

@@ -3,7 +3,7 @@ this project have.
 
  mainboard                        | firmware | discussion | owner/tester                 | comments
 ----------------------------------|----------|------------|------------------------------|---------------------
- Dell PowerEdge T110              | iDRAC6   | --         | [@neuschaefer]               | debug-friendly board design
+ Dell PowerEdge T110              | iDRAC6   | --         | [@neuschaefer]               | debug-friendly board design, terribly complex firmware
  Intel S2600GZ                    | ?        | --         | [@slavonnet]                 | 
  Supermicro X8DTN+-F              | ?        | --         | [@slavonnet]                 | broken BMC firmware on [@slavonnet]'s board
  Supermicro X8DTT-HF+             | AMI      | [#1]       | [@ssbarnea]                  | 

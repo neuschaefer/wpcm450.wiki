@@ -20,4 +20,4 @@ Board specifics:
 - [[List of mainboards]]
 - [[Bootloader]]
 - [[Supermicro platforms]]
-- [[Dell CPLD]]
+- [[Dell platforms]], [CPLD](./Dell-CPLD)

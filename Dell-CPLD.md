@@ -6,3 +6,4 @@ Only bits 0-3 are used.
 --------|------|-----|-----------------------------------------
  0x23   |  0   | RW  | Front panel system fault LED state (orange)
  0x23   |  1   | RW  | Front panel system fault LED state (blue)
+ 0x27   |  1   |     | Disable power actions (TODO: check)

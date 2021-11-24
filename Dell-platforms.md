@@ -25,10 +25,10 @@ network port) are hardware constraints.
 
 ## GPIOs
 
- port | offset | description
-------|--------|--------------------------------------------------------
-  1   |  9     | host power is on, input, active high
-  2   |  5     | virtual power button, output, active low
+ port | offset | I/O    | active | description
+------|--------|--------|--------|-----------------------------------------
+  1   |  9     | input  | high   | host power is on
+  2   |  5     | output | low    | virtual power button
 
 
 ## Fans and voltages

@@ -3,13 +3,36 @@ Dell PowerEdge T110.
 
 A tracing tool can be found at [src/dellfw](https://github.com/neuschaefer/wpcm450/tree/master/src/dellfw).
 
-Peripherals:
+There are different kinds of remote management firmware for Dell boards:
+
+- **BMC**, offering only the most basic functionality such as IPMI
+- **iDRAC6 Express**, which adds features such as a web interface
+- **iDRAC6 Enterprise**, with some more features
+
+According to [_Introduction to iDRAC6_], the _100 Series_ (including T110) only
+supports _BMC_ firmware. Some of the resulting limitations (such as the lack of
+a web interface) are purely firmware-based, others (the lack of a dedicated
+network port) are hardware constraints.
+
+
+[_Introduction to iDRAC6_]: https://i.dell.com/sites/content/business/solutions/whitepapers/en/Documents/introduction-to-idrac6.pdf
+
+## Peripherals
+
 - [Dell system CPLD](./Dell-CPLD)
-- [iDRAC LCD](./Dell-LCD)
+- [iDRAC LCD](./Dell-LCD), part of the control panel on some servers
 
 
 ## GPIOs
 
  port | offset | description
 ------|--------|--------------------------------------------------------
+  1   |  9     | host power is on, input, active high
   2   |  5     | virtual power button, output, active low
+
+
+## Fans and voltages
+
+- ADC channel 0 monitors the battery
+- PWM channel 1 controls fan speed. Higher duty cycle results in lower speed.
+- Fan tachometer channel 1 monitors fan speed

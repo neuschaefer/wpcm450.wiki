@@ -21,3 +21,7 @@ configuration menus. It is attached to the [secondary SPI](./Secondary-SPI) port
 - The display is organized in rows of 8 pixels in height by 128 pixels in width
 - A command of the form `46 b0 00 10` selects the display row (b0 = row 0, b1 = row 1, etc.)
 - pixels are stored LSB up: The uppermost pixel in a row is the least significant bit in pixel data, etc.
+
+
+
+![animated GIF of LCD content](./dell-lcd.gif)

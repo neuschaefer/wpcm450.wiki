@@ -17,7 +17,8 @@ configuration menus. It is attached to the [secondary SPI](./Secondary-SPI) port
 
 ## Observations
 
-- Configuration commands use chip select 0, pixel data uses chip select 1.
+- GPIO1.5 (21) is used to distinuish commands and data.
+  When transmitting commands, the GPIO is low, during pixel data it is high.
 - The display is organized in rows of 8 pixels in height by 128 pixels in width
 - A command of the form `46 b0 00 10` selects the display row (b0 = row 0, b1 = row 1, etc.)
 - pixels are stored LSB up: The uppermost pixel in a row is the least significant bit in pixel data, etc.

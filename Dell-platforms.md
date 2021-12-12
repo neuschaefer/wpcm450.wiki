@@ -14,6 +14,8 @@ supports _BMC_ firmware. Some of the resulting limitations (such as the lack of
 a web interface) are purely firmware-based, others (the lack of a dedicated
 network port) are hardware constraints.
 
+The firmware variant is selected by the presence of [iDRAC cards](./Dell-iDRAC)
+
 
 [_Introduction to iDRAC6_]: https://i.dell.com/sites/content/business/solutions/whitepapers/en/Documents/introduction-to-idrac6.pdf
 
@@ -23,7 +25,7 @@ network port) are hardware constraints.
 - [iDRAC LCD](./Dell-LCD), part of the control panel on some servers
 
 
-## GPIOs
+## Power GPIOs
 
  port | offset | I/O    | active | description
 ------|--------|--------|--------|-----------------------------------------

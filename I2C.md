@@ -12,6 +12,11 @@ The WPCM450 has six I2C controllers.
 [MMIO]: ./Memory-map
 [IRQ]: ./Interrupts
 
+The reference clock is the [APB clock](./Clocks-and-resets).
+
+
+## Registers
+
  offset | type  | name   | description
 --------|-------|--------|------------------------------------------------------
   0x00  |  u8   | SDA    | serial data register

@@ -30,6 +30,78 @@ The clock tree of the WPCM450 consists of:
 - [Clock dividers](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L151) for different parts of the chip
 
 
+### PLLs (PLLCONx)
+
+```
+ reference  +---------+             +---------------+       +---------+  output
+ ---------->| input   |------------>|               |---.-->| output  |------->
+ (48 MHz)   | divider |             |  comparator   |   |   | divider |
+            +---------+             |    and        |   |   +---------+
+                        feedback    |  oscillator   |   |
+                       .----------->|               |   |
+                       |            +---------------+   |
+                       |                                |
+                       |              +----------+      |
+                       '--------------| feedback |<-----'
+                                      | divider  |
+                                      +----------+
+
+```
+
+The two PLLs are each controlled by a 32-bit register containing multiple fields:
+
+ bits  | name  | description
+-------|-------|---------------------------------------------
+ 0:5   | INDV  | input divider
+ 8:10  | OTDV  | output divider
+ 12    | PWDEN | powerdown enable
+ 13    | PRST  | PLL reset mode
+ 16:24 | FBDV  | feedback divider
+
+
+The output frequency is calculated as:
+
+   Fout  =  Fref  / (INDV+1)  * (FBDV+1)  / (OTDV+1)
+
+
+### Clock enables (CLKEN)
+
+(Information currently based on [AMI source code](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L104))
+
+ bit | name   | description
+-----|--------|-------------------------------
+  0  | FIU    | [SPI flash controller](./SPI)
+  1  | XBUS   | [XBUS](./XBUS)
+  2  | KCS    |
+  3  | GDMA   |
+  4  | SHM    |
+  5  | RNG    |
+  6  | EMC0   | [Ethernet MAC 0](./Ethernet)
+  7  | EMC1   | [Ethernet MAC 1](./Ethernet)
+  8  | USB0   |
+  9  | USB1   |
+ 10  | AES    |
+ 11  | UART0  |
+ 12  | UART1  |
+ 13  | SMB2   |
+ 14  | SMB3   |
+ 15  | SMB4   |
+ 16  | SMB5   |
+ 17  | HUART  |
+ 18  | PWM    |
+ 19  | TIMER0 |
+ 20  | TIMER1 |
+ 21  | TIMER2 |
+ 22  | TIMER3 |
+ 23  | TIMER4 |
+ 24  | MFT0   |
+ 25  | MFT1   |
+ 26  | WDT    |
+ 27  | ADC    |
+ 30  | SMB0   |
+ 31  | SMB1   |
+
+
 ## Resets
 
 In addition, the clock controller controls the [reset lines](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L189) of different parts of the chip.

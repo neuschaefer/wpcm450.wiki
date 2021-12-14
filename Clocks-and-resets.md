@@ -1,6 +1,6 @@
   [MMIO]    | description
 ------------|------------------------
- 0xb8000200 | clock and reset controller
+ 0xb0000200 | clock and reset controller
 
 [MMIO]: ./Memory-map
 

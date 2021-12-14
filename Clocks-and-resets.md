@@ -68,38 +68,24 @@ The output frequency is calculated as:
 
 (Information currently based on [AMI source code](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L104))
 
- bit | name   | description
------|--------|-------------------------------
-  0  | FIU    | [SPI flash controller](./SPI)
-  1  | XBUS   | [XBUS](./XBUS)
-  2  | KCS    |
-  3  | GDMA   |
-  4  | SHM    |
-  5  | RNG    |
-  6  | EMC0   | [Ethernet MAC 0](./Ethernet)
-  7  | EMC1   | [Ethernet MAC 1](./Ethernet)
-  8  | USB0   |
-  9  | USB1   |
- 10  | AES    |
- 11  | UART0  |
- 12  | UART1  |
- 13  | SMB2   |
- 14  | SMB3   |
- 15  | SMB4   |
- 16  | SMB5   |
- 17  | HUART  |
- 18  | PWM    |
- 19  | TIMER0 |
- 20  | TIMER1 |
- 21  | TIMER2 |
- 22  | TIMER3 |
- 23  | TIMER4 |
- 24  | MFT0   |
- 25  | MFT1   |
- 26  | WDT    |
- 27  | ADC    |
- 30  | SMB0   |
- 31  | SMB1   |
+ bit | name   | description                              | bit | name   | description
+-----|--------|------------------------------------------|-----|--------|----------------------
+  0  | FIU    | [SPI flash controller](./SPI)            | 16  | SMB5   |
+  1  | XBUS   | [XBUS](./XBUS)                           | 17  | HUART  |
+  2  | KCS    |                                          | 18  | PWM    |
+  3  | GDMA   |                                          | 19  | TIMER0 |
+  4  | SHM    |                                          | 20  | TIMER1 |
+  5  | RNG    |                                          | 21  | TIMER2 |
+  6  | EMC0   | [Ethernet MAC 0](./Ethernet)             | 22  | TIMER3 |
+  7  | EMC1   | [Ethernet MAC 1](./Ethernet)             | 23  | TIMER4 |
+  8  | USB0   |                                          | 24  | MFT0   |
+  9  | USB1   |                                          | 25  | MFT1   |
+ 10  | AES    |                                          | 26  | WDT    |
+ 11  | UART0  |                                          | 27  | ADC    |
+ 12  | UART1  |                                          | 28  | --     |
+ 13  | SMB2   |                                          | 29  | --     |
+ 14  | SMB3   |                                          | 30  | SMB0   |
+ 15  | SMB4   |                                          | 31  | SMB1   |
 
 
 ## Resets

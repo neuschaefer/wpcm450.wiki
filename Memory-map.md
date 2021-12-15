@@ -18,7 +18,7 @@ that the first alias is for cached access, and the second is for uncached access
  --         |`0xb8000100`|  UART1 | [UART1](./UARTs)
  --         |`0xb8000200`|  PECI  | [PECI controller](./PECI)
  --         |`0xb8000300`|  GFXI  | [graphics interface](./Graphics)
- --         |`0xb8000400`|  SSPI  | [secondary SPI controller](./Secondary SPI)
+ --         |`0xb8000400`|  SSPI  | [secondary SPI controller](./Secondary-SPI)
  --         |`0xb8001000`|  TIMER | [Timers](./Timers)
  --         |`0xb8002000`|  AIC   | [Interrupt controller](./Interrupts)
  --         |`0xb8003000`|  GPIO  | [GPIOs](./GPIOs-and-pinmux)

@@ -42,6 +42,7 @@ features.
  [GFXI]                |      |     |      |  ✓   |           |          |
  [VCD]                 |      |     |      |  ✓   |           |          |
  [LPC]                 |      |     | ✓    |  ✓   |           |          | IPMI KCS and BIOS POST codes
+ [SD/MMC]              |      |     | ✓    |      |           |          |
 
 
 
@@ -64,6 +65,7 @@ features.
 [GFXI]: ./Graphics
 [VCD]: ./Graphics
 [LPC]: ./LPC
+[SD/MMC]: ./SD
 
 ## License
 

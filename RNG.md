@@ -13,6 +13,7 @@ number generator, and generate somewhat random numbers.
 [reset]: ./Clocks-and-resets
 
 <details>
+
 ```
 > wb b800a000 1
 > rw b800a000 0x400
@@ -38,7 +39,9 @@ b800a010: 19 1b 1b 1b 78 00 00 00 02 02 02 02 02 02 02 02
 b800a020: 1b 1b 1b 1b 1e 00 00 00 02 02 02 02 02 02 02 02
 b800a030: 1b 1b 1b 1b 8f 00 00 00 02 02 02 02 02 02 02 02
 ```
+
 </details>
+
 
 ## Registers and address decoding
 

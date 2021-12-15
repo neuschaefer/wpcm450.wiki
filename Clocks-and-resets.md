@@ -17,6 +17,7 @@
  0x18   | u32   | IRQWAKECON | IRQ wake-up control
  0x1c   | u32   | IRQWAKEFLAG| IRQ wake-up flags
  0x20   | u32   | IPSRST     | reset lines
+ 0x24   | u32   | ???        | undocumented PLL
 
 
 ## Clocks
@@ -64,28 +65,87 @@ The output frequency is calculated as:
    Fout  =  Fref  / (INDV+1)  * (FBDV+1)  / (OTDV+1)
 
 
-### Clock enables (CLKEN)
+### Intermediate clocks (CLKSEL and CLKDIV)
 
-(Information currently based on [AMI source code](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L104))
+Between the 48 MHz reference oscillator and the PLLs on one side, and
+peripherals on the other side, there are intermediate clocks, that allow
+selecting their parent clock (CLKSEL) or setting a divider (CLKDIV).
 
- bit | name   | description                              | bit | name   | description
------|--------|------------------------------------------|-----|--------|----------------------
-  0  | FIU    | [SPI flash controller](./SPI)            | 16  | SMB5   |
-  1  | XBUS   | [XBUS](./XBUS)                           | 17  | HUART  |
-  2  | KCS    |                                          | 18  | PWM    |
-  3  | GDMA   |                                          | 19  | TIMER0 |
-  4  | SHM    |                                          | 20  | TIMER1 |
-  5  | RNG    |                                          | 21  | TIMER2 |
-  6  | EMC0   | [Ethernet MAC 0](./Ethernet)             | 22  | TIMER3 |
-  7  | EMC1   | [Ethernet MAC 1](./Ethernet)             | 23  | TIMER4 |
-  8  | USB0   |                                          | 24  | MFT0   |
-  9  | USB1   |                                          | 25  | MFT1   |
- 10  | AES    |                                          | 26  | WDT    |
- 11  | UART0  |                                          | 27  | ADC    |
- 12  | UART1  |                                          | 28  | --     |
- 13  | SMB2   |                                          | 29  | --     |
- 14  | SMB3   |                                          | 30  | SMB0   |
- 15  | SMB4   |                                          | 31  | SMB1   |
+Most of these clocks correspond to memory buses in the SoC.
+
+ clock  | parent(s)       | CLKSEL | divider | CLKDIV | description
+--------|-----------------|--------|---------|--------|-------------------------
+ CPU    | PLL0, PLL1, REF | 0:1    | 2       | --     | CPU clock
+ AHB    | CPU             | --     | 1,2     | 24:25  |
+ AHB1,2 | AHB             | --     | 1       | --     |
+ AHB3   | AHB             | --     | 1,2,4,8 | 8:9    |
+ APB    | AHB             | --     | 1,2,4,8 | 26:27  |
+ ADC    | REF             | --     | 1,2,4,8 | 28:29  |
+ USB1   | PLL0, PLL1, REF | 6:7    | 1       | --     | USB 1.1 PHY clock, should be 60 MHz
+
+
+Unless otherwise noted, two-bit fields can take the following values:
+
+ value  | CLKDIV            | CLKSEL
+--------|-------------------|---------------------------------------------------
+  0     | divide by 1       | PLL0
+  1     | divide by 2       | PLL1
+  2     | divide by 4       | REF (48 MHz)
+  3     | divide by 8       | REF or reserved
+
+
+
+### Clock gates (CLKEN), resets (IPSRST)
+
+Resets (in IPSRST) use the same bit positions as clock enables (in CLKEN).
+
+ bit | name   | parent clk | reset | description
+-----|--------|------------|-------|-------------------------------
+  0  | FIU    | AHB3       |       | [SPI flash controller](./SPI)
+  1  | XBUS  ?| AHB3       |       | [XBUS](./XBUS)
+  2  | KCS   ?|            |       | [KCS interface](./LPC)
+  3  | GDMA  ?|            |       |
+  4  | SHM   ?|            |       |
+  5  | RNG   ?|            |       |
+  6  | EMC0   | AHB1       | yes   | [Ethernet MAC 0](./Ethernet)
+  7  | EMC1   | AHB1       | yes   | [Ethernet MAC 1](./Ethernet)
+  8  | USB0   | AHB1       | yes   | [USB 2.0 controller](./USB)
+  9  | USB1   | AHB1       | yes   | [USB 1.1 controller](./USB)
+ 10  | AES   ?|            |       |
+ 11  | UART0 ?|            |       |
+ 12  | UART1 ?|            |       |
+ 13  | SMB2  ?|            |       |
+ 14  | SMB3  ?|            |       |
+ 15  | SMB4  ?|            |       |
+ 16  | SMB5  ?|            |       |
+ 17  | HUART ?|            |       |
+ 18  | PWM   ?|            |       |
+ 19  | TIMER0?|            |       |
+ 20  | TIMER1?|            |       |
+ 21  | TIMER2?|            |       |
+ 22  | TIMER3?|            |       |
+ 23  | TIMER4?|            |       |
+ 24  | MFT0  ?|            |       |
+ 25  | MFT1  ?|            |       |
+ 26  | WDT   ?|            |       |
+ 27  | ADC   ?|            |       |
+ 28  | --     |            |       |
+ 29  | --     |            |       |
+ 30  | SMB0  ?|            |       |
+ 31  | SMB1  ?|            |       |
+
+
+### Observations
+
+- When FIU is clock-gated, its register and flash windows read 0. After
+  ungating, the old state is restored.
+- When FIU is reset, its register and flash windows read ff. When it is
+  released from reset, the registers have their initial values.
+- Ethernet
+  - reset: read 0, release: read 0 (initial values)
+  - gate: read 0, ungate: read values
+- When the USB controllers are clock-gated, reads from all offsets return
+  `0042fa05` (the ID register's value)
 
 
 ## Resets
@@ -97,3 +157,4 @@ In addition, the clock controller controls the [reset lines](https://github.com/
 ## References
 
 - [Registers (ATEN)](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/include/asm-arm/arch-wpcm450/regs-clock.h#L31)
+- Clock enable bits ([AMI](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L104), [Dell](https://github.com/neuschaefer/u-boot/blob/vendor/dell-idrac6-1.70/board/wpcm450/wpcm450_clk_regs.h#L21))

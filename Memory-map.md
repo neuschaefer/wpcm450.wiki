@@ -10,6 +10,7 @@ that the first alias is for cached access, and the second is for uncached access
  --         |`0xb0001000`|  MC    | [Memory controller](./Memory-controller)
  --         |`0xb0002000`|  MAC1  | [Ethernet MAC 1](./Ethernet)
  --         |`0xb0003000`|  MAC2  | [Ethernet MAC 2](./Ethernet)
+ --         |`0xb0004000`|  GDMA  | [DMA engine (?)](./GDMA)
  --         |`0xb0005000`|  USB2  | [USB 2.0 device controller](./USB)
  --         |`0xb0006000`|  USB1  | [USB 1.1 device controller](./USB)
  --         |`0xb0007000`|  SDHC  | [SD Card host controller](./SD)
@@ -28,12 +29,13 @@ that the first alias is for cached access, and the second is for uncached access
  --         |`0xb8007000`|  PWM   | [Pulse-width modulation](./PWM-and-Tachometer)
  --         |`0xb8008000`|  KCS   | [IPMI KCS and POST code monitor](./LPC)
  --         |`0xb8009000`|  ADC   | [Analog-digital converter](./ADC)
- --         |`0xb800b000`|  AES   |
+ --         |`0xb800a000`|  RNG   | [Random number generator](./RNG)
+ --         |`0xb800b000`|  AES   | [AES engine](./AES)
 `0x40000000`|`0xc0000000`|        | [memory-mapped SPI flash](./SPI)
 `0x44000000`|`0xc4000000`|  XBUS  | [external bus (XBUS)](./XBUS)
 `0x46000000`|`0xc6000000`|        | internal RAM, 0x400 bytes
  --         |`0xc8000000`|  FIU   | [boot SPI flash controller](./SPI)
- --         |`0xc8001000`|  SHM   | Shared memory(?)
+ --         |`0xc8001000`|  SHM   | [Shared memory controller](./Shared-Memory)
 `0x7fff0000`|`0xffff0000`|        | [Boot ROM](./Boot-ROM)
 
 

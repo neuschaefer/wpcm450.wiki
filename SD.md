@@ -3,9 +3,12 @@ Dell boards to implement certain [iDRAC](./Dell-iDRAC) features.
 
 The controller follows the SDHCI specification.
 
- MMIO       | IRQ        | description
-------------|------------|----------------------------------------
- 0xb0007000 | via GPIO 7 | SD/MMC controller
+ device | [MMIO]     | [IRQ]      | description
+--------|------------|------------|----------------------------------------
+ SDHCI  | 0xb0007000 | via GPIO 7 | SD/MMC controller
+
+[MMIO]: ./Memory-map
+[IRQ]: ./Interrupts
 
 
 ## References

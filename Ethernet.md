@@ -1,7 +1,7 @@
 The WPCM450 contains two instances of Winbond's own Ethernet MAC controller
 (_EMC_). It has also been used in other Winbond/Nuvoton SoCs.
 
- Instance | MMIO       | RX IRQ | TX IRQ
+ Instance | [MMIO]     | RX IRQ | TX IRQ
 ----------|------------|--------|--------------------------------------------
   1       | 0xb0002000 |  15    |  16
   2       | 0xb0003000 |  17    |  18

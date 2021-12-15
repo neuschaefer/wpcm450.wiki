@@ -95,44 +95,83 @@ Unless otherwise noted, two-bit fields can take the following values:
 
 
 
-### Clock gates (CLKEN), resets (IPSRST)
+### Clock gates (CLKEN)
 
-Resets (in IPSRST) use the same bit positions as clock enables (in CLKEN).
+ bit | name   | parent clk | description
+-----|--------|------------|-------------------------------
+  0  | FIU    | AHB3       | [SPI flash controller](./SPI)
+  1  | XBUS  ?| AHB3       | [XBUS](./XBUS)
+  2  | KCS   ?|            |
+  3  | GDMA   |            | [DMA engine (?)](./GDMA)
+  4  | SHM   ?|            |
+  5  | USB1   |            | [USB 1.1 controller](./USB)
+  6  | EMC0   | AHB1       | [Ethernet MAC 0](./Ethernet)
+  7  | EMC1   | AHB1       | [Ethernet MAC 1](./Ethernet)
+  8  | USB0   | AHB1       | [USB 2.0 controller](./USB)
+  9  | PECI  ?|            |
+ 10  | AES   ?|            |
+ 11  | UART0  |            | [UART 0](./UARTs)
+ 12  | UART1  |            | [UART 1](./UARTs)
+ 13  | SMB2  ?|            | [I2C/SMBus 2](./I2C)
+ 14  | SMB3  ?|            | [I2C/SMBus 3](./I2C)
+ 15  | SMB4  ?|            | [I2C/SMBus 4](./I2C)
+ 16  | SMB5  ?|            | [I2C/SMBus 5](./I2C)
+ 17  | HUART ?|            |
+ 18  | PWM   ?|            | [PWM](./PWM-and-Tachometer)
+ 19  | TIMER0?|            |
+ 20  | TIMER1?|            |
+ 21  | TIMER2?|            |
+ 22  | TIMER3?|            |
+ 23  | TIMER4?|            |
+ 24  | MFT0  ?|            | [Multi-function timer 0](./PWM-and-Tachometer)
+ 25  | MFT1  ?|            | [Multi-function timer 1](./PWM-and-Tachometer)
+ 26  | WDT   ?|            |
+ 27  | ADC   ?|            |
+ 28  | SDIO  ?|            |
+ 29  | SSPI  ?|            |
+ 30  | SMB0  ?|            | [I2C/SMBus 0](./I2C)
+ 31  | SMB1  ?|            | [I2C/SMBus 1](./I2C)
 
- bit | name   | parent clk | reset | description
------|--------|------------|-------|-------------------------------
-  0  | FIU    | AHB3       |       | [SPI flash controller](./SPI)
-  1  | XBUS  ?| AHB3       |       | [XBUS](./XBUS)
-  2  | KCS   ?|            |       | [KCS interface](./LPC)
-  3  | GDMA  ?|            |       |
-  4  | SHM   ?|            |       |
-  5  | RNG   ?|            |       |
-  6  | EMC0   | AHB1       | yes   | [Ethernet MAC 0](./Ethernet)
-  7  | EMC1   | AHB1       | yes   | [Ethernet MAC 1](./Ethernet)
-  8  | USB0   | AHB1       | yes   | [USB 2.0 controller](./USB)
-  9  | USB1   | AHB1       | yes   | [USB 1.1 controller](./USB)
- 10  | AES   ?|            |       |
- 11  | UART0 ?|            |       |
- 12  | UART1 ?|            |       |
- 13  | SMB2  ?|            |       |
- 14  | SMB3  ?|            |       |
- 15  | SMB4  ?|            |       |
- 16  | SMB5  ?|            |       |
- 17  | HUART ?|            |       |
- 18  | PWM   ?|            |       |
- 19  | TIMER0?|            |       |
- 20  | TIMER1?|            |       |
- 21  | TIMER2?|            |       |
- 22  | TIMER3?|            |       |
- 23  | TIMER4?|            |       |
- 24  | MFT0  ?|            |       |
- 25  | MFT1  ?|            |       |
- 26  | WDT   ?|            |       |
- 27  | ADC   ?|            |       |
- 28  | --     |            |       |
- 29  | --     |            |       |
- 30  | SMB0  ?|            |       |
- 31  | SMB1  ?|            |       |
+
+## Resets (IPSRST)
+
+In addition, the clock controller controls the [reset lines](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L189) of different parts of the chip.
+
+ bit | name   | description
+-----|--------|-------------------------------
+  0  | FIU    | [SPI flash controller](./SPI)
+  1  | --     |
+  2  | --     |
+  3  | GDMA   | [DMA engine (?)](./GDMA)
+  4  | --     |
+  5  | RNG    | [Random number generator](./RNG)
+  6  | EMC0   | [Ethernet MAC 0](./Ethernet)
+  7  | EMC1   | [Ethernet MAC 1](./Ethernet)
+  8  | USB0   | [USB 2.0 controller](./USB)
+  9  | USB1   | [USB 1.1 controller](./USB)
+ 10  |AES/PECI| [AES engine](./AES) and [PECI controller](./PECI)
+ 11  | UART   | [both UARTs](./UARTs)
+ 12  | MC     | [Memory controller](./Memory-controller)
+ 13  | SMB2  ?| [I2C/SMBus 2](./I2C)
+ 14  | SMB3  ?| [I2C/SMBus 3](./I2C)
+ 15  | SMB4  ?| [I2C/SMBus 4](./I2C)
+ 16  | SMB5  ?| [I2C/SMBus 5](./I2C)
+ 17  | --     |
+ 18  | PWM    | [PWM](./PWM-and-Tachometer)
+ 19  | TIMER ?| [Timers](./Timers)
+ 20  | --     |
+ 21  | --     |
+ 22  | --     |
+ 23  | --     |
+ 24  | --     |
+ 25  | --     |
+ 26  | --     |
+ 27  | ADC   ?| [ADC](./ADC)
+ 28  | SDIO  ?| [SDIO controller](./SD)
+ 29  | SSPI  ?| [Secondary SPI controller](./Secondary-SPI)
+ 30  | SMB0  ?| [I2C/SMBus 0](./I2C)
+ 31  | SMB1  ?| [I2C/SMBus 1](./I2C)
+
 
 
 ### Observations
@@ -144,14 +183,8 @@ Resets (in IPSRST) use the same bit positions as clock enables (in CLKEN).
 - Ethernet
   - reset: read 0, release: read 0 (initial values)
   - gate: read 0, ungate: read values
-- When the USB controllers are clock-gated, reads from all offsets return
-  `0042fa05` (the ID register's value)
-
-
-## Resets
-
-In addition, the clock controller controls the [reset lines](https://github.com/neuschaefer/u-boot/blob/vendor/wpcm450-ami/include/wpcm450/hwdef.h#L189) of different parts of the chip.
-
+- Some register spaces, such as the one of the AES engine, do not read all-0
+  when held in reset
 
 
 ## References

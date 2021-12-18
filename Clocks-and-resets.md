@@ -62,7 +62,7 @@ The two PLLs are each controlled by a 32-bit register containing multiple fields
 
 The output frequency is calculated as:
 
-   Fout  =  Fref  / (INDV+1)  * (FBDV+1)  / (OTDV+1)
+     Fout  =  Fref  / (INDV+1)  * (FBDV+1)  / (OTDV+1)
 
 
 ### Intermediate clocks (CLKSEL and CLKDIV)

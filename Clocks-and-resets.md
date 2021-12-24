@@ -76,12 +76,15 @@ Most of these clocks correspond to memory buses in the SoC.
  clock  | parent(s)       | CLKSEL | divider | CLKDIV | description
 --------|-----------------|--------|---------|--------|-------------------------
  CPU    | PLL0, PLL1, REF | 0:1    | 2       | --     | CPU clock
+ CLKOUT | PLL0, PLL1, REF | 2:3    | 1       | --     | clock output
+ USBPHY | PLL0, PLL1, REF | 6:7    | 1       | --     | USB 1.1 PHY clock, should be 60 MHz
+ UART   | PLL0, PLL1, REF | 8:9    | DIV+1   | 16:19  | UART reference clock
+ HUART  | REF, REF/2      | 10     | 1       | --     | Host UART reference clock
  AHB    | CPU             | --     | 1,2     | 24:25  |
- AHB1,2 | AHB             | --     | 1       | --     |
  AHB3   | AHB             | --     | 1,2,4,8 | 8:9    |
+ AHB1,2 | AHB             | --     | 1       | --     |
  APB    | AHB             | --     | 1,2,4,8 | 26:27  |
  ADC    | REF             | --     | 1,2,4,8 | 28:29  |
- USB1   | PLL0, PLL1, REF | 6:7    | 1       | --     | USB 1.1 PHY clock, should be 60 MHz
 
 
 Unless otherwise noted, two-bit fields can take the following values:
@@ -100,37 +103,37 @@ Unless otherwise noted, two-bit fields can take the following values:
  bit | name   | parent clk | description
 -----|--------|------------|-------------------------------
   0  | FIU    | AHB3       | [SPI flash controller](./SPI)
-  1  | XBUS  ?| AHB3       | [XBUS](./XBUS)
-  2  | KCS   ?|            |
-  3  | GDMA   |            | [DMA engine (?)](./GDMA)
-  4  | SHM   ?|            |
-  5  | USB1   |            | [USB 1.1 controller](./USB)
+  1  | XBUS   | AHB3       | [XBUS](./XBUS)
+  2  | KCS    | APB?       |
+  3  | GDMA   |            | [DMA engine (?)](./GDMA) (reserved)
+  4  | SHM    | AHB3?      |
+  5  | USB1   | AHB1?      | [USB 1.1 controller](./USB)
   6  | EMC0   | AHB1       | [Ethernet MAC 0](./Ethernet)
   7  | EMC1   | AHB1       | [Ethernet MAC 1](./Ethernet)
   8  | USB0   | AHB1       | [USB 2.0 controller](./USB)
-  9  | PECI  ?|            |
- 10  | AES   ?|            |
- 11  | UART0  |            | [UART 0](./UARTs)
- 12  | UART1  |            | [UART 1](./UARTs)
- 13  | SMB2  ?|            | [I2C/SMBus 2](./I2C)
- 14  | SMB3  ?|            | [I2C/SMBus 3](./I2C)
- 15  | SMB4  ?|            | [I2C/SMBus 4](./I2C)
- 16  | SMB5  ?|            | [I2C/SMBus 5](./I2C)
- 17  | HUART ?|            |
- 18  | PWM   ?|            | [PWM](./PWM-and-Tachometer)
- 19  | TIMER0?|            |
- 20  | TIMER1?|            |
- 21  | TIMER2?|            |
- 22  | TIMER3?|            |
- 23  | TIMER4?|            |
- 24  | MFT0  ?|            | [Multi-function timer 0](./PWM-and-Tachometer)
- 25  | MFT1  ?|            | [Multi-function timer 1](./PWM-and-Tachometer)
- 26  | WDT   ?|            |
- 27  | ADC   ?|            |
- 28  | SDIO  ?|            |
- 29  | SSPI  ?|            |
- 30  | SMB0  ?|            | [I2C/SMBus 0](./I2C)
- 31  | SMB1  ?|            | [I2C/SMBus 1](./I2C)
+  9  | PECI   | APB?       |
+ 10  | AES    | APB?       |
+ 11  | UART0  | UART?      | [UART 0](./UARTs)
+ 12  | UART1  | UART?      | [UART 1](./UARTs)
+ 13  | SMB2   | APB?       | [I2C/SMBus 2](./I2C)
+ 14  | SMB3   | APB?       | [I2C/SMBus 3](./I2C)
+ 15  | SMB4   | APB?       | [I2C/SMBus 4](./I2C)
+ 16  | SMB5   | APB?       | [I2C/SMBus 5](./I2C)
+ 17  | HUART  | HUART?     |
+ 18  | PWM    | APB?       | [PWM](./PWM-and-Tachometer)
+ 19  | TIMER0 | APB?       |
+ 20  | TIMER1 | APB?       |
+ 21  | TIMER2 | APB?       |
+ 22  | TIMER3 | APB?       |
+ 23  | TIMER4 | APB?       |
+ 24  | MFT0   | APB?       | [Multi-function timer 0](./PWM-and-Tachometer)
+ 25  | MFT1   | APB?       | [Multi-function timer 1](./PWM-and-Tachometer)
+ 26  | WDT    | APB?       |
+ 27  | ADC    | ADC?       |
+ 28  | SDIO   | AHB1?      | [SD card interface](./SD) — note that the SDIO clock speed is based on 48 MHz
+ 29  | SSPI   | APB?       |
+ 30  | SMB0   | APB?       | [I2C/SMBus 0](./I2C)
+ 31  | SMB1   | APB?       | [I2C/SMBus 1](./I2C)
 
 
 ## Resets (IPSRST)
@@ -142,9 +145,9 @@ In addition, the clock controller controls the [reset lines](https://github.com/
   0  | FIU    | [SPI flash controller](./SPI)
   1  | --     |
   2  | --     |
-  3  | GDMA   | [DMA engine (?)](./GDMA)
+  3  | GDMA   | [DMA engine (?)](./GDMA) (reserved)
   4  | --     |
-  5  | RNG    | [Random number generator](./RNG)
+  5  | RNG    | [Random number generator](./RNG) (reserved)
   6  | EMC0   | [Ethernet MAC 0](./Ethernet)
   7  | EMC1   | [Ethernet MAC 1](./Ethernet)
   8  | USB0   | [USB 2.0 controller](./USB)

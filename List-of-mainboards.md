@@ -4,7 +4,7 @@ this project have.
  mainboard                        | firmware | SoC type/rev.| discussion | owner/tester                 | comments
 ----------------------------------|----------|--------------|------------|------------------------------|---------------------
  Dell PowerEdge T110              | iDRAC6   | WPCM450-D    | --         | [@neuschaefer]               | debug-friendly board design, terribly complex firmware
- Dell PowerEdge T310              | iDRAC6   | WPCM450-D    | --         | [@neuschaefer]               | non-standard power supply; SD Card slots
+ Dell PowerEdge T310              | iDRAC6   | WPCM450-D    | --         | [@neuschaefer]               | [non-standard power supply](https://github.com/neuschaefer/linux/wiki/Dell-PowerEdge-T310); SD Card slots
  Intel S2600GZ                    | ?        | ?            | --         | [@slavonnet]                 | 
  Supermicro X8DTN+-F              | ?        | ?            | --         | [@slavonnet]                 | broken BMC firmware on [@slavonnet]'s board
  Supermicro X8DTT-HF+             | AMI      | ?            | [#1]       | [@ssbarnea]                  | 

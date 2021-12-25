@@ -121,14 +121,14 @@ Unless otherwise noted, two-bit fields can take the following values:
  16  | SMB5   | APB?       | [I2C/SMBus 5](./I2C)
  17  | HUART  | HUART?     |
  18  | PWM    | APB?       | [PWM](./PWM-and-Tachometer)
- 19  | TIMER0 | APB?       |
- 20  | TIMER1 | APB?       |
- 21  | TIMER2 | APB?       |
- 22  | TIMER3 | APB?       |
- 23  | TIMER4 | APB?       |
+ 19  | TIMER0 | REF/2      |
+ 20  | TIMER1 | REF/2      |
+ 21  | TIMER2 | REF/2      |
+ 22  | TIMER3 | REF/2      |
+ 23  | TIMER4 | REF/2      |
  24  | MFT0   | APB?       | [Multi-function timer 0](./PWM-and-Tachometer)
  25  | MFT1   | APB?       | [Multi-function timer 1](./PWM-and-Tachometer)
- 26  | WDT    | APB?       |
+ 26  | WDT    | REF/2      |
  27  | ADC    | ADC?       |
  28  | SDIO   | AHB1?      | [SD card interface](./SD) — note that the SDIO clock speed is based on 48 MHz
  29  | SSPI   | APB?       |

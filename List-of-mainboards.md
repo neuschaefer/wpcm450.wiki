@@ -11,7 +11,7 @@ this project have.
  Supermicro X8DTT-HIBQF+          | AMI      | ?            | [#1]       | [@neuschaefer]               | Can't test host functionality (only BMC things); [board photos](https://github.com/neuschaefer/linux/wiki/Supermicro-X8DTT-family)
  Supermicro X9DRT-F               | ?        | ?            | --         | [@slavonnet]                 | 
  Supermicro X9DRT-F/IBFF          | ?        | ?            | --         | [@slavonnet]                 | 
- Supermicro X9SCL+-F              | ?        | WPCM450-R    | --         | [@neuschaefer]               | broken board (host can't be used), but still useful for BMC things
+ Supermicro X9SCL+-F              | ?        | WPCM450-R    | --         | [@neuschaefer]               | broken board (host can't be used), but still useful for BMC things; [board photo](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCL--F)
  Supermicro X9SCi-LN4F            | ATEN     | WPCM450-R A3 | --         | [@neuschaefer]               | [board photos](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
 
 

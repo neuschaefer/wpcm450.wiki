@@ -1,16 +1,22 @@
 The WPCM450 contains two instances of Winbond's own Ethernet MAC controller
 (_EMC_). It has also been used in other Winbond/Nuvoton SoCs.
 
- Instance | [MMIO]     | RX IRQ | TX IRQ
-----------|------------|--------|--------------------------------------------
-  1       | 0xb0002000 |  15    |  16
-  2       | 0xb0003000 |  17    |  18
+ Instance | [MMIO]     |[RX IRQ]|[TX IRQ] | [reset] |[clock enable]
+----------|------------|--------|---------|---------|------------------------
+  1       | 0xb0002000 |  15    |  16     | 6       |  6
+  2       | 0xb0003000 |  17    |  18     | 7       |  7
 
 Although the register layout and theory of operation appears to the the same
 for _EMC_ instances in different SoCs (W90N745, WPCM450, NPCM750), there are
 differences in SoC integration ([reset](./Clocks-and-resets.md) lines,
 [interrupt](./Interrupts) lines, [clocks](./Clocks-and-resets.md),
 [MMIO](./Memory-map) addresses).
+
+[MMIO]: ./Memory-map
+[RX IRC]: ./Interrupts
+[TX IRC]: ./Interrupts
+[reset]: ./Clocks-and-resets
+[clock enable]: ./Clocks-and-resets
 
 
 ## References

@@ -13,8 +13,8 @@ differences in SoC integration ([reset](./Clocks-and-resets.md) lines,
 [MMIO](./Memory-map) addresses).
 
 [MMIO]: ./Memory-map
-[RX IRC]: ./Interrupts
-[TX IRC]: ./Interrupts
+[RX IRQ]: ./Interrupts
+[TX IRQ]: ./Interrupts
 [reset]: ./Clocks-and-resets
 [clock enable]: ./Clocks-and-resets
 

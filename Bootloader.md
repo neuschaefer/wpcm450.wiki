@@ -64,6 +64,22 @@ Usage: DEL [ImageNo.] [b{blockNo.}] [-all]
 ```
 
 
+## ATTRIB - change image attributes
+
+The `ATTRIB` command lets you change the attributes of an image. See
+[below](#attributes) for a list of attributes.
+
+```
+bootloader > ATTRIB 3 -cxza
+Image attribution changed successfully.
+
+```
+
+It can be quite useful to add/remove the _active_ attribute (`-a`) to/from
+different images to influence which one is the first active image and will thus
+be booted.
+
+
 ## Flash partition format
 
 The bootloader keeps track of flash partitions through their footers.

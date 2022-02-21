@@ -1,6 +1,8 @@
-The Nuvoton WPCM450, codenamed _Hermon_ is a BMC which was used in server
-mainboards from multiple vendors. It is closely related to the earlier Winbond
-W90 and Nuvoton NUC900 chip families, and to the later Nuvoton NPCM7xx BMCs.
+The Nuvoton WPCM450, codenamed _Hermon_ is a BMC which was used in
+server mainboards from multiple vendors. It is closely related to the
+Nuvoton NPCM7xx BMCs (Poleg) and NPCM8xx (Arbel) BMC family.
+There is also some similarity to the earlier Winbond W90 and Nuvoton NUC900
+chip families.
 
 - various Supermicro X7/X8/X9 boards, e.g. [Supermicro X9SCI-LN4F](https://github.com/neuschaefer/linux/wiki/Supermicro-X9SCI-LN4F-(BMC-side))
 - [Dell PowerEdge R210 II](https://downloads.dell.com/manuals/all-products/esuprt_ser_stor_net/esuprt_poweredge/poweredge-r210-2_setup%20guide_zh-cn.pdf) and others
@@ -82,3 +84,4 @@ All content in this wiki is published under the [CC-BY-4.0] license.
 - [DELL's port of Linux 2.6.23.1](https://github.com/neuschaefer/linux/tree/vendor/dell-idrac6-1.70)
 - [My own WIP Linux branch](https://github.com/neuschaefer/linux/tree/wpcm)
 - [Winbond W90N745 datasheet](https://www.keil.com/dd/docs/datashts/winbond/w90n745_ds.pdf)
+- [Nuvoton's kernel tree for NPCM7xx and NPCM8xx BMCs](https://github.com/Nuvoton-Israel/linux/tree/NPCM-5.10-OpenBMC)

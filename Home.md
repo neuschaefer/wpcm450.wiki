@@ -34,7 +34,7 @@ features.
  [GPIO]                |      |     | ✓    |  ✓   |  ✓        | -next    |
  [pinmux]              |      |     | ✓    |  ✓   |  ✓        | -next    |
  [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
- Ethernet NC/SI        |      | ✓   |      |  ✓   |  ✓        |          |
+ Ethernet NC/SI        |      | ✓   |      |  ✓   |  ✓        |          | generally broken in mainline
  [I2C]                 |      |     | ✓    |  ✓   |           |          | compatible with NPCM750
  [PWM]                 |      |     | ✓    |  ✓   |           |          |
  [Fan tachometer]      |      |     | ✓    |  ✓   |           |          |

@@ -28,13 +28,13 @@ features.
  [Timer]               |  ✓   | ✓   | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
  [Watchdog]            |      |     | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
  [UART]                |  ✓   | ✓   | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
- [Clock tree]          |      |     |      |      |           |          | Configured in bootloader
+ [Clock tree]          |      |     |      |      |  ✓        |          | Configured in bootloader
  [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           |          |
  BIOS flash access     |      |     |      |  ✓   |           |          |
  [GPIO]                |      |     | ✓    |  ✓   |  ✓        | -next    |
  [pinmux]              |      |     | ✓    |  ✓   |  ✓        | -next    |
  [Ethernet]            |      | ✓   |      |  ✓   |  ✓        |          | OpenBMC has driver for NPCM750
- Ethernet NC/SI        |      | ✓   |      |  ✓   |           |          |
+ Ethernet NC/SI        |      | ✓   |      |  ✓   |  ✓        |          |
  [I2C]                 |      |     | ✓    |  ✓   |           |          | compatible with NPCM750
  [PWM]                 |      |     | ✓    |  ✓   |           |          |
  [Fan tachometer]      |      |     | ✓    |  ✓   |           |          |

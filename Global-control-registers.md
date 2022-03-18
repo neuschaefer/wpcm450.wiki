@@ -58,7 +58,7 @@ chip down to the revision. The following versions are known:
   bit  | description
 -------|----------------------------------------------------------------
   6    | `VGAIOEN`
- 13:14 | something related to [USB](./USB)
+ 13:14 | UINC, [USB](./USB) 1.1 insertion control. (0x = high imp., 10 = drive 0, 11 = drive 1)
 
 
 ## References

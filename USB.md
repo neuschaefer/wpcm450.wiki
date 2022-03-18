@@ -17,14 +17,14 @@ during Full Speed initialization:
 Early during initialization:
 
 - select PLL1 through CLKSEL (bits 7:6 = 0x1)
-- set bit 23 of [MFSEL1]
-- clear bits 14:13 of [INTCR]
+- set bit 23 of [MFSEL1], UINCSEL (USB 1.1 insertion control)
+- clear bits 14:13 of [INTCR], put UINC into high-impedance mode
 
 
 Late during initialization:
 
-- set bit 23 of [MFSEL1]
-- set bits 14:13 of [INTCR]
+- set bit 23 of [MFSEL1], UINCSEL
+- set bits 14:13 of [INTCR], drive 1 on UINC
 
 
 For the High Speed USB controller:

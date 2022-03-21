@@ -96,6 +96,37 @@ Unless otherwise noted, two-bit fields can take the following values:
   2     | divide by 4       | REF (48 MHz)
   3     | divide by 8       | REF or reserved
 
+#### Caveats
+
+##### Clock domain crossing
+
+When reconfiguring the CPU clock, you must ensure that the bus clocks don't run
+slower then the connected peripherals. For example, in a fairly standard
+configuration, we have these values:
+
+- PLL0 = 400 MHz
+- CPU = 200 MHz (PLL0/2)
+- AHB = 100 MHz (CPU/2)
+- APB = 50 MHz (AHB/2)
+- UART = 24 MHz (REF/2)
+
+Switching the CPU clock to 100 MHz works, because the APB clock (25 MHz)
+runs slightly faster than the UART clock (24 MHz). Switching the CPU clock to
+66.6 MHz induces malfunction in the UART peripheral, probably at the interface
+between the APB bus and the UART peripheral.
+
+```
+Unknnoowwn coommmmand  wwbb0000000
+>
+```
+
+Thus, when switching the CPU to a clock slower than 96 MHz, the AHB and APB
+clock dividers should be adjusted before using the UART.
+
+##### Memory controller
+
+When you set the CPU clock rate to 24 MHz (REF/2), the external DRAM is no
+longer able to hold data. Every byte reads back as 0x00.
 
 
 ### Clock gates (CLKEN)

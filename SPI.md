@@ -53,10 +53,16 @@ Beyond the configured size, reads to the MMIO windows at 0x40000000 or
 
 ### BURST_CFG - Burst configuration
 
- bits   | description
---------|---------------------------------------------------------------
- 5:4    | write burst
- 3:2    | read burst
+ bits   | description   | values
+--------|---------------|-----------------------------------------------
+ 5:4    | write burst   |
+ 3:2    | read burst    | 0 = 1 byte,  3 = 16 bytes
+
+#### Read burst
+
+When the read burst size is set to 1, SPI reads read only one byte at a time.
+When it is set to 16, then longer transactions are possible, but 1/2/4 byte
+fetches will still only read that many bytes from the SPI flash.
 
 
 ### RESP_CFG - FIU response configuration
@@ -98,6 +104,56 @@ writes are apparently discarded.
  2      | chip select 2 (0=assert, 1=deassert)
  1      | chip select 1 (0=assert, 1=deassert)
  0      | chip select 0 (0=assert, 1=deassert)
+
+This register is used to assert the chip select lines manually.
+
+
+## Automatic dummy byte insertion (for fast reads)
+
+In UMA transfers, the controller automatically inserts a dummy byte into the
+SPI transfer, if all of the following conditions are met:
+
+- `UMA_CODE` is set to `0x0b` (fast read)
+- `UMA_CTS.RD_WR` is set to `0` (read)
+- `UMA_CTS.A_SIZE` is set to `1` (use 3 address bytes)
+- `UMA_CTS.D_SIZE` is set to `1`-`4` (use 1-4 data bytes)
+
+ code | R/W | A | D | dummy byte inserted?
+------|-----|---|---|----------------------------------
+ 0x0b |  R  | 3 |1-4| yes
+ 0x0b |  W  | * | * | no
+ 0x0b |  *  | 0 | * | no
+ 0x0b |  *  | * | 0 | no
+other |  *  | * | * | no
+
+
+## Four byte addressing
+
+The FIU was not designed with 4-byte addressing in mind, but we can work around
+this fact.
+
+### READ 4B:
+
+```
+Flash view:  [ C  A  A  A   A     D  D  D  D]
+bytes:        13 aa bb cc  dd -> 5a a5 f0 0f
+FIU's view:  [ C  A  A  A][ C     D  D  D  D]
+FIU mode:    [ read/write][      read       ]
+```
+
+Even if the last address byte is 0x0b, a dummy byte will not be inserted
+because the second transfer (from FIU's point of view) doesn't have address
+bytes.
+
+
+### FAST READ 4B:
+
+```
+Flash view:  [ C  A  A  A  A  Du     D  D  D  D]
+bytes:        0c aa bb cc dd  00 -> 5a a5 f0 0f
+FIU's view:  [ C  A  A  A  D][ C     D  D  D  D]
+FIU mode:    [    write     ][      read       ]
+```
 
 
 ## References

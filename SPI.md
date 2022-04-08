@@ -132,7 +132,7 @@ other |  *  | * | * | no
 ### Four byte addressing
 
 The FIU was not designed with 4-byte addressing in mind, but we can work around
-this fact.
+this fact, by chaining multiple transfers together (see `UMA_ECTS`).
 
 #### READ 4B:
 

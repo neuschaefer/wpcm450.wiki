@@ -127,12 +127,14 @@ SPI transfer, if all of the following conditions are met:
 other |  *  | * | * | no
 
 
-## Four byte addressing
+## Limitations
+
+### Four byte addressing
 
 The FIU was not designed with 4-byte addressing in mind, but we can work around
 this fact.
 
-### READ 4B:
+#### READ 4B:
 
 ```
 Flash view:  [ C  A  A  A   A     D  D  D  D]
@@ -146,13 +148,41 @@ because the second transfer (from FIU's point of view) doesn't have address
 bytes.
 
 
-### FAST READ 4B:
+#### FAST READ 4B:
 
 ```
 Flash view:  [ C  A  A  A  A  Du     D  D  D  D]
 bytes:        0c aa bb cc dd  00 -> 5a a5 f0 0f
 FIU's view:  [ C  A  A  A  D][ C     D  D  D  D]
 FIU mode:    [    write     ][      read       ]
+```
+
+### Long reads
+
+Due to the structure of a command as represented in FIU, only up to four bytes
+can be read at most. This presents a challenge in a few cases.
+
+
+#### RDID (read identification)
+
+Although most flash memories can be identified by the first 3 bytes returned by
+the RDID command (0x9f), Linux [reads](https://elixir.bootlin.com/linux/latest/source/drivers/mtd/spi-nor/core.c#L1866)
+[6 bytes](https://elixir.bootlin.com/linux/latest/source/drivers/mtd/spi-nor/core.h#L12).
+
+FIU does not allow gapless reading of more than four bytes at once. However,
+because the device ID is constant, we can read it twice and stitch the bytes
+together.
+
+```
+Flash view:  [ C     I  I  I ]
+bytes:        9f -> aa bb cc ]
+FIU's view:  [ C     D  D  D ]
+FIU mode:    [       read    ]
+
+Flash view:  [ C     I  I  I  I  I  I ]
+bytes:        9f -> xx xx xx dd ee ff ]
+FIU's view:  [ C     A  A  A  I  I  I ]
+FIU mode:    [          read          ]
 ```
 
 

@@ -125,8 +125,41 @@ clock dividers should be adjusted before using the UART.
 
 ##### Memory controller
 
-When you set the CPU clock rate to 24 MHz (REF/2), the external DRAM is no
-longer able to hold data. Every byte reads back as 0x00.
+When you set the CPU clock rate to 24 MHz (REF/2), a few different malfunctions
+can happen:
+
+###### Zeroes
+
+The external DRAM is no longer able to hold data properly: Every byte reads
+back as 0x00.
+
+###### Weird reordering
+
+```
+> ww 3000 1 2 3 4
+> rw 3000 4
+00003000: 00000002 00000001 00000004 00000003
+```
+
+There are additional random errors, though:
+
+```
+>>> l.write32(0x2000, [x for x in range(0x100)])
+>>> l.read32(0x2000, 0x100) == [x^1 for x in range(0x100)]
+False
+>>> l.read32(0x2000, 0x100) == [x^1 for x in range(0x100)]
+True
+>>> l.read32(0x2000, 0x100) == [x^1 for x in range(0x100)]
+True
+>>> l.read32(0x2000, 0x100) == [x^1 for x in range(0x100)]
+False
+>>> a = l.read32(0x2000, 0x100); b = [x^1 for x in range(0x100)]; print(a==b); [(i, a[i] ^ b[i]) for i in range(0x100) if a[i]!=b[i]]
+False
+[(124, 21), (204, 4)]
+>>> a = l.read32(0x2000, 0x100); b = [x^1 for x in range(0x100)]; print(a==b); [(i, a[i] ^ b[i]) for i in range(0x100) if a[i]!=b[i]]
+False
+[(7, 4)]
+```
 
 
 ### Clock gates (CLKEN)

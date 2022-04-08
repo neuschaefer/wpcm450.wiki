@@ -181,7 +181,7 @@ FIU mode:    [       read    ]
 
 Flash view:  [ C     I  I  I  I  I  I ]
 bytes:        9f -> xx xx xx dd ee ff ]
-FIU's view:  [ C     A  A  A  I  I  I ]
+FIU's view:  [ C     A  A  A  D  D  D ]
 FIU mode:    [          read          ]
 ```
 

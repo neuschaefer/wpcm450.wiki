@@ -32,9 +32,9 @@ FIU has the following registers at `0xc8000000`:
   0x11  | u8   | `PROT_CLEAR` | Protection and lock clear
   0x14  | u8   | `SPI_FL_CFG` | SPI flash configuration
   0x16  | u8   | `UMA_CODE`   | UMA code byte
-  0x17  | u8   | `UMA_AB0`    | UMA Address Byte 0
-  0x18  | u8   | `UMA_AB1`    | UMA Address Byte 1
-  0x19  | u8   | `UMA_AB2`    | UMA Address Byte 2
+  0x17  | u8   | `UMA_AB0`    | UMA Address Byte 0, LSB, transmitted last
+  0x18  | u8   | `UMA_AB1`    | UMA Address Byte 1, transmitted second
+  0x19  | u8   | `UMA_AB2`    | UMA Address Byte 2, MSB, transmitted first
   0x1a  | u8   | `UMA_DB0`    | UMA Data Byte 0
   0x1b  | u8   | `UMA_DB1`    | UMA Data Byte 1
   0x1c  | u8   | `UMA_DB2`    | UMA Data Byte 2

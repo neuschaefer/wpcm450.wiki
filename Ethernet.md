@@ -12,6 +12,17 @@ differences in SoC integration ([reset](./Clocks-and-resets.md) lines,
 [interrupt](./Interrupts) lines, [clocks](./Clocks-and-resets.md),
 [MMIO](./Memory-map) addresses).
 
+
+## DMA address space
+
+ start      | end        | description
+------------|------------|---------------------
+ 0x00000000 | 0x20000000 | RAM
+ 0x80000000 | 0xa0000000 | RAM mirror
+
+MMIO registers or internal SRAMs are not visible from the EMC.
+
+
 [MMIO]: ./Memory-map
 [RX IRQ]: ./Interrupts
 [TX IRQ]: ./Interrupts

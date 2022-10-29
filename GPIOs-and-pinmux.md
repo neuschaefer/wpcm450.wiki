@@ -232,40 +232,43 @@ Pin multiplexing is configured through the multifunction selection registers
 [MFSEL1](./Global-control-registers) and [MFSEL2](./Global-control-registers).
 See [below](#table-of-pins) to see which functions affect which pins.
 
- bit | MFSEL1    | description                 | MFSEL2    | description
------|-----------|-----------------------------|-----------|-------------------
-  0  | SMB3SEL   |                             | FI0SEL    | fan input 0
-  1  | SMB4SEL   |                             | FI1SEL    | fan input 1
-  2  | SMB5SEL   |                             | FI2SEL    | fan input 2
-  3  | SCS1SEL   | enable SPI chip select 1    | FI3SEL    | fan input 3
-  4  | SCS2SEL   | enable SPI chip select 2    | FI4SEL    | fan input 4
-  5  | SCS3SEL   | enable SPI chip select 3    | FI5SEL    | fan input 5
-  6  | SMB0SEL   |                             | FI6SEL    | fan input 6
-  7  | SMB1SEL   |                             | FI7SEL    | fan input 7
-  8  | SMB2SEL   |                             | FI8SEL    | fan input 8
-  9  | BSPSEL    | serial port...              | FI9SEL    | fan input 9
- 10  | HSP1SEL   | serial port pins 1          | FI10SEL   | fan input 10
- 11  | HSP2SEL   | serial port pins 2          | FI11SEL   | fan input 11
- 12  | R1ERRSEL  | [Ethernet](./Ethernet)...   | FI12SEL   | fan input 12
- 13  | R1MDSEL   | Ethernet MAC 1 MDIO         | FI13SEL   | fan input 13
- 14  | RMII2SEL  | Ethernet...                 | FI14SEL   | fan input 14
- 15  | R2ERRSEL  | Ethernet...                 | FI15SEL   | fan input 15
- 16  | R2MDSEL   | Ethernet...                 | PWM0SEL   | PWM output 0
- 17  | KBCCSEL   |                             | PWM1SEL   | PWM output 1
- 18  | DVOSEL[0] |                             | PWM2SEL   | PWM output 2
- 19  | DVOSEL[1] |                             | PWM3SEL   | PWM output 3
- 20  | DVOSEL[2] |                             | PWM4SEL   | PWM output 4
- 21  | CLKOSEL   |                             | PWM5SEL   | PWM output 5
- 22  | SMISEL    |                             | PWM6SEL   | PWM output 6
- 23  | UINCSEL   | something related to USB    | PWM7SEL   | PWM output 7
- 24  | GSPISEL   |                             | HG0SEL    |
- 25  |           |                             | HG1SEL    |
- 26  | MBEN      |                             | HG2SEL    |
- 27  |           | related to VCD              | HG3SEL    |
- 28  | XCS2SEL   |                             | HG4SEL    |
- 29  | XCS1SEL   |                             | HG5SEL    |
- 30  | SDIOSEL   |                             | HG6SEL    |
- 31  | SSPISEL   |                             | HG7SEL    |
+Note that for most MFSEL bits, `0` selects the GPIO function and `1` selects the special function.
+Exceptions to this rule are marked in the columns labeled _inv._.
+
+ bit | MFSEL1    |inv.| description                 | MFSEL2    |inv.| description
+-----|-----------|----|-----------------------------|-----------|----|-------------------
+  0  | SMB3SEL   |    |                             | FI0SEL    |    | fan input 0
+  1  | SMB4SEL   |    |                             | FI1SEL    |    | fan input 1
+  2  | SMB5SEL   |    |                             | FI2SEL    |    | fan input 2
+  3  | SCS1SEL   |    | enable SPI chip select 1    | FI3SEL    |    | fan input 3
+  4  | SCS2SEL   |    | enable SPI chip select 2    | FI4SEL    |    | fan input 4
+  5  | SCS3SEL   | x  | enable SPI chip select 3    | FI5SEL    |    | fan input 5
+  6  | SMB0SEL   |    |                             | FI6SEL    |    | fan input 6
+  7  | SMB1SEL   |    |                             | FI7SEL    |    | fan input 7
+  8  | SMB2SEL   |    |                             | FI8SEL    |    | fan input 8
+  9  | BSPSEL    |    | serial port...              | FI9SEL    |    | fan input 9
+ 10  | HSP1SEL   |    | serial port pins 1          | FI10SEL   |    | fan input 10
+ 11  | HSP2SEL   |    | serial port pins 2          | FI11SEL   |    | fan input 11
+ 12  | R1ERRSEL  |    | [Ethernet](./Ethernet)...   | FI12SEL   |    | fan input 12
+ 13  | R1MDSEL   |    | Ethernet MAC 1 MDIO         | FI13SEL   |    | fan input 13
+ 14  | RMII2SEL  |    | Ethernet...                 | FI14SEL   |    | fan input 14
+ 15  | R2ERRSEL  |    | Ethernet...                 | FI15SEL   |    | fan input 15
+ 16  | R2MDSEL   |    | Ethernet...                 | PWM0SEL   |    | PWM output 0
+ 17  | KBCCSEL   | x  |                             | PWM1SEL   |    | PWM output 1
+ 18  | DVOSEL[0] |    |                             | PWM2SEL   |    | PWM output 2
+ 19  | DVOSEL[1] |    |                             | PWM3SEL   |    | PWM output 3
+ 20  | DVOSEL[2] |    |                             | PWM4SEL   |    | PWM output 4
+ 21  | CLKOSEL   |    |                             | PWM5SEL   |    | PWM output 5
+ 22  | SMISEL    |    |                             | PWM6SEL   |    | PWM output 6
+ 23  | UINCSEL   |    | something related to USB    | PWM7SEL   |    | PWM output 7
+ 24  | GSPISEL   |    |                             | HG0SEL    |    |
+ 25  |           |    |                             | HG1SEL    |    |
+ 26  | MBEN      |    |                             | HG2SEL    |    |
+ 27  |           |    | related to VCD              | HG3SEL    |    |
+ 28  | XCS2SEL   |    |                             | HG4SEL    |    |
+ 29  | XCS1SEL   |    |                             | HG5SEL    |    |
+ 30  | SDIOSEL   |    |                             | HG6SEL    |    |
+ 31  | SSPISEL   |    |                             | HG7SEL    |    |
 
 
 ## Table of pins

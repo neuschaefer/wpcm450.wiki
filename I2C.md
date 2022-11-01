@@ -27,6 +27,19 @@ The reference clock is the [APB clock](./Clocks-and-resets).
   0x0a  |  u8   | CTL2   | control register 2
   0x0c  |  u8   | ADDR2  | own address 2
   0x0e  |  u8   | CTL3   | control register 3
+  0x0f  |  u8   |        | alias of CTL3
+
+The NPCM7xx I2C block supports bank switching. This is not the case on WPCM450.
+
+
+### 0x0e: CTL3
+
+ bit  | description
+------|-----------------------------------------------------------------
+ 1:0  | bits 8:7 of frequency divider
+ 2    | enable match of SMBus "ARP" address
+ 3    | unknown
+ 7:4  | always zero
 
 
 

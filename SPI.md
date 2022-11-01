@@ -191,3 +191,4 @@ FIU mode:    [          read          ]
 - Drivers: [ATEN](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-aten/drivers/spi/spi_wpcm450.c),
   [AMI](https://github.com/neuschaefer/linux/blob/vendor/wpcm450-ami/drivers/mtd/spichips/hermon_spi.c),
   [Dell](https://github.com/neuschaefer/linux/blob/vendor/dell-idrac6-1.70/drivers/dell/mtd/mtd_driver/aess_mtddrv_spinor.c) ([header](https://github.com/neuschaefer/linux/blob/vendor/dell-idrac6-1.70/drivers/dell/mtd/mtd_driver/aess_mtddrv_spinor.h))
+- The [Thomas Krenn wiki](https://www.thomas-krenn.com/de/wiki/Supermicro_BIOS_Update_via_IPMI) notes that BIOS updates via BMC are supported on Supermicro X9 dual socket boards and all X10 boards

@@ -22,7 +22,7 @@ wait for the BMC to become ready.
 - GPIO 11 (input) indicates whether the power supply is good (1=good, 0=power failure)
 - GPIO 12 (output, active low) serves as a virtual power button, by which the
   BMC can turn the host on and off.
-- GPIO 1 (output) resets the host
+- GPIO 1 (output, active on falling edge) resets the host
 - GPIO 79 (input) indicates the host power status (1=on, 0=off)
 
 
@@ -64,3 +64,13 @@ X9SCi/X9SCA has the following, for example:
 ## Other GPIOs
 
 - GPIO 12 and 13 fluctuate semi-randomly, especially when the host is powered on
+
+
+## BIOS flash access (for updates)
+
+The procedure performed by ATEN vendor firmware is roughly the following:
+
+- something about the chassis power state
+- put Intel ME into recovery mode via I²C/IPMB
+- something about GPIO 64
+- access flash with chip select 3

@@ -1,7 +1,7 @@
 This page collects information about Dell boards with WPCM450, especially
 Dell PowerEdge T110.
 
-A tracing tool can be found at [src/dellfw](https://github.com/neuschaefer/wpcm450/tree/master/src/dellfw).
+A tracing tool can be found at [src/dellfw](https://github.com/neuschaefer/wpcm450/tree/main/src/dellfw).
 
 There are different kinds of remote management firmware for Dell boards:
 

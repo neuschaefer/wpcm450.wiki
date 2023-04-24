@@ -30,4 +30,5 @@ in addition to being a devboard.
 - reset button
 - maybe: supporting the UART1 flash programming protocol. this needs:
   - UART 1 exposed (with or without a USB bridge)
-  - a button or switch on STRAP12
+  - a button or switch on STRAP12 (STRAP12=0: boot via UART1, STRAP12=1: boot via SPI flash)
+  - STRAP8=1, to route UART1 to external pins (rather than the integrated host UART), when the flash programming protocol is used

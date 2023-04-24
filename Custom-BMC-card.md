@@ -22,4 +22,5 @@ rather than a devboard.
   - WAKE# control
 - Status LED(s)
 - GPIO(s) for free use
+- Secondary SPI for free use
 - Fan connectors

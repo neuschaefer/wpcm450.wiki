@@ -17,7 +17,7 @@ in addition to being a devboard.
   - A pin header to allow connecting the card to a mainboard's power button port,
     and ideally also the original power button (so that power can be controlled
     manually and by BMC software)
-  - some way to detect if the host is on (3.3V connected to a GPIO?)
+  - some way to detect if the host is on (PCIe 3.3V connected to a GPIO?)
   - WAKE# control
 - Status LED(s)
 - GPIO(s) for free use

@@ -1,4 +1,4 @@
-[@EasyNetDev] is designing a custom PCIe card to ease debugging and development.
+[@EasyNetDev](https://github.com/EasyNetDev) is designing a custom PCIe card to ease debugging and development.
 WPCM450 chips are thankfully available on Aliexpress for 10-20 USD/EUR apiece.
 
 This card might even turn out to be useful as an actual BMC card for PCs,
@@ -19,6 +19,7 @@ rather than a devboard.
     and ideally also the original power button (so that power can be controlled
     manually and by BMC software)
   - some way to detect if the host is on (3.3V connected to a GPIO?)
+  - WAKE# control
 - Status LED(s)
 - GPIO(s) for free use
 - Fan connectors

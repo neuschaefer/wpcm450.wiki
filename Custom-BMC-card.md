@@ -1,5 +1,5 @@
 [@EasyNetDev](https://github.com/EasyNetDev) is designing a custom PCIe card to ease debugging and development.
-WPCM450 chips are thankfully available on Aliexpress for 10-20 USD/EUR apiece.
+WPCM450 chips are thankfully available on Aliexpress for 10-15 USD/EUR apiece.
 
 This card might even turn out to be useful as an actual BMC card for PCs,
 in addition to being a devboard.

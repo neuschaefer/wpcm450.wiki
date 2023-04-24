@@ -14,7 +14,6 @@ in addition to being a devboard.
 - Ethernet
 - SD Card slot (if the WPCM450-D chip variant is used)
 - Host power control and sensing
-  - running off 3.3Vaux (the standby power rail in PCIe)
   - A pin header to allow connecting the card to a mainboard's power button port,
     and ideally also the original power button (so that power can be controlled
     manually and by BMC software)
@@ -25,3 +24,6 @@ in addition to being a devboard.
 - Secondary SPI for free use
   - and/or Graphics ROM SPI (DIP-8 flash socket?)
 - Fan connectors (PWM and tachometer)
+- power supply options
+  - running off 3.3Vaux (the standby power rail in PCIe)
+  - running off USB power (convenient if you don't have a whole mainboard at hand)

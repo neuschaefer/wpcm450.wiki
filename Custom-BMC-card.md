@@ -27,3 +27,7 @@ in addition to being a devboard.
 - power supply options
   - running off 3.3Vaux (the standby power rail in PCIe)
   - running off USB power (convenient if you don't have a whole mainboard at hand)
+- reset button
+- maybe: supporting the UART1 flash programming protocol. this needs:
+  - UART 1 exposed (with or without a USB bridge)
+  - a button or switch on STRAP12

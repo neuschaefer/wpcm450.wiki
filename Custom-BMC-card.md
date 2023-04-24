@@ -24,4 +24,4 @@ in addition to being a devboard.
 - GPIO(s) for free use
 - Secondary SPI for free use
   - and/or Graphics ROM SPI (DIP-8 flash socket?)
-- Fan connectors
+- Fan connectors (PWM and tachometer)

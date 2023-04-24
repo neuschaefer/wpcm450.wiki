@@ -1,0 +1,21 @@
+@EasyNetDev is designing a custom PCIe card to ease debugging and development.
+WPCM450 chips are thankfully available on Aliexpress for 10-20 USD/EUR apiece.
+
+This card might even turn out to be useful as an actual BMC card for PCs,
+rather than a devboard.
+
+## Feature wishlist
+
+- PCIe connection to host
+- LPC connection to host (via PCIe-ISA-LPC bridge?)
+- UART and JTAG exposed via USB (FT2232H)
+- USB port for keyboard/mouse and virtual media emulation
+- VGA out
+- Ethernet
+- SD Card slot
+- A pin header to allow connecting the card to a mainboard's power button port,
+  and ideally also the original power button (so that power can be controlled
+  manually and by BMC software)
+- Status LED(s)
+- GPIO(s) for free use
+- Fan connectors

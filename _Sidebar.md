@@ -21,3 +21,4 @@ Board specifics:
 - [[Bootloader]]
 - [[Supermicro platforms]]
 - [[Dell platforms]], [CPLD](./Dell-CPLD), [LCD](./Dell-LCD), [iDRAC](./Dell-iDRAC)
+- [[Custom BMC card]]

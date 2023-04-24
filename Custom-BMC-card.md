@@ -12,7 +12,7 @@ rather than a devboard.
 - USB port for keyboard/mouse and virtual media emulation
 - VGA out
 - Ethernet
-- SD Card slot
+- SD Card slot (if the WPCM450-D chip variant is used)
 - Host power control and sensing
   - running off 3.3Vaux (the standby power rail in PCIe)
   - A pin header to allow connecting the card to a mainboard's power button port,

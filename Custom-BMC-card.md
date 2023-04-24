@@ -2,7 +2,7 @@
 WPCM450 chips are thankfully available on Aliexpress for 10-20 USD/EUR apiece.
 
 This card might even turn out to be useful as an actual BMC card for PCs,
-rather than a devboard.
+in addition to being a devboard.
 
 ## Feature wishlist
 

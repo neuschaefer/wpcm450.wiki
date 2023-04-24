@@ -23,4 +23,5 @@ rather than a devboard.
 - Status LED(s)
 - GPIO(s) for free use
 - Secondary SPI for free use
+  - and/or Graphics ROM SPI (DIP-8 flash socket?)
 - Fan connectors

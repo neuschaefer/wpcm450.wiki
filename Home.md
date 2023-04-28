@@ -85,4 +85,4 @@ All content in this wiki is published under the [CC-BY-4.0] license.
 - [My own WIP Linux branch](https://github.com/neuschaefer/linux/tree/wpcm)
 - [Winbond W90N745 datasheet](https://www.keil.com/dd/docs/datashts/winbond/w90n745_ds.pdf)
 - [Nuvoton's kernel tree for NPCM7xx and NPCM8xx BMCs](https://github.com/Nuvoton-Israel/linux/tree/NPCM-5.10-OpenBMC)
-- Mirrors of this wiki: [GitHub](https://github.com/neuschaefer/wpcm450/wiki), [GitLab](https://gitlab.com/neuschaefer/wpcm450/-/wikis/home)
+- Mirrors of this wiki: [GitHub](https://github.com/neuschaefer/wpcm450/wiki), [GitLab](https://gitlab.com/neuschaefer/wpcm450/-/wikis/home), [Codeberg](https://codeberg.org/neuschaefer/wpcm450/wiki)

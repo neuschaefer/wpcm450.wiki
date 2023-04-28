@@ -29,7 +29,7 @@ features.
  [Watchdog]            |      |     | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
  [UART]                |  ✓   | ✓   | ✓    |      |  ✓        | 5.13-rc1 | same as in NPCM750
  [Clock tree]          |      |     |      |      |  ✓        |          | Configured in bootloader
- [SPI/FIU]             |  ✓   | ✓   | ✓    |      |           | 6.2-rc1  |
+ [SPI/FIU]             |  ✓   | ✓   | ✓    |      |  ✓        | 6.2-rc1  |
  BIOS flash access     |      |     |      |  ✓   |           |          |
  [GPIO]                |      |     | ✓    |  ✓   |  ✓        | 5.18-rc1 |
  [pinmux]              |      |     | ✓    |  ✓   |  ✓        | 5.18-rc1 |

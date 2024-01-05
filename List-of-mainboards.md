@@ -5,6 +5,7 @@ this project have.
 ----------------------------------|----------|--------------|------------|------------------------------|---------------------
  Dell PowerEdge T110              | iDRAC6   | WPCM450-D    | --         | [@neuschaefer]               | debug-friendly board design, terribly complex firmware
  Dell PowerEdge T310              | iDRAC6   | WPCM450-D    | --         | [@neuschaefer]               | [non-standard power supply](https://github.com/neuschaefer/linux/wiki/Dell-PowerEdge-T310); SD Card slots
+ Dell PowerEdge R610              | iDRAC6   | WPCM450-D    | [#26]      | [@StidOfficial]              |
  Intel S2600GZ                    | ?        | ?            | --         | [@slavonnet]                 | 
  Supermicro X8DTN+-F              | ?        | ?            | --         | [@slavonnet]                 | broken BMC firmware on [@slavonnet]'s board
  Supermicro X8DTT-HF+             | AMI      | ?            | [#1]       | [@ssbarnea]                  | 
@@ -18,5 +19,7 @@ this project have.
 [@ssbarnea]: https://github.com/ssbarnea
 [@neuschaefer]: https://github.com/neuschaefer
 [@slavonnet]: https://github.com/slavonnet
- 
+[@StidOfficial]: https://github.com/StidOfficial
+
 [#1]: https://github.com/neuschaefer/wpcm450/issues/1
+[#26]: https://github.com/neuschaefer/wpcm450/issues/26

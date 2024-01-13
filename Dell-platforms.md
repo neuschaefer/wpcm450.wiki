@@ -38,3 +38,26 @@ The firmware variant is selected by the presence of [iDRAC cards](./Dell-iDRAC)
 - ADC channel 0 monitors the battery
 - PWM channel 1 controls fan speed. Higher duty cycle results in lower speed.
 - Fan tachometer channel 1 monitors fan speed
+
+
+## Debug connectors
+
+### `BMC_JTAG`
+
+This is a 20-pin layout with the following layout:
+
+```
+(2)(4)...(20)
+[1](3)...(19)
+```
+
+The even numbered pins are all GND.
+
+ Pin  | function
+------|--------------------
+  1   | unknown
+  5   | TDI
+  7   | TMS
+  9   | TCK
+ 11   | unknown
+ 13   | TDO

@@ -61,3 +61,4 @@ The even numbered pins are all GND.
   9   | TCK
  11   | unknown
  13   | TDO
+ 15   | TRST

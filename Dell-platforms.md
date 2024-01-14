@@ -44,21 +44,6 @@ The firmware variant is selected by the presence of [iDRAC cards](./Dell-iDRAC)
 
 ### `BMC_JTAG`
 
-This is a 20-pin layout with the following layout:
+This connector appears to be a standard [ARM 20-pin JTAG].
 
-```
-(2)(4)...(20)
-[1](3)...(19)
-```
-
-The even numbered pins are all GND.
-
- Pin  | function
-------|--------------------
-  1   | unknown
-  5   | TDI
-  7   | TMS
-  9   | TCK
- 11   | unknown
- 13   | TDO
- 15   | TRST
+[ARM 20-pin JTAG]: https://developer.arm.com/documentation/dui0499/k/arm-dstream-target-interface-connections/the-arm-jtag-20-connector-pinouts-and-interface-signals/arm-jtag-20-pinouts?lang=en

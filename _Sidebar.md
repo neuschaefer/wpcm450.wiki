@@ -6,6 +6,7 @@ Basics:
 - [[Interrupts]], [[Timers]]
 - [[Clocks and resets]]
 - [[Global control registers]]
+- [[JTAG]]
 
 Peripherals:
 - [[Memory controller]]

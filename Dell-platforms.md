@@ -47,3 +47,17 @@ The firmware variant is selected by the presence of [iDRAC cards](./Dell-iDRAC)
 This connector appears to be a standard [ARM 20-pin JTAG].
 
 [ARM 20-pin JTAG]: https://developer.arm.com/documentation/dui0499/k/arm-dstream-target-interface-connections/the-arm-jtag-20-connector-pinouts-and-interface-signals/arm-jtag-20-pinouts?lang=en
+
+
+### `CPLD_JTAG`
+
+ Pin | idle | description
+-----|------|--------------------------
+  1  | 3.3V | 
+  2  | 3.3V | 
+  3  | 3.3V | 
+  4  |   0V | 
+  5  |   0V | 
+  6  | 3.3V | 
+  7  |   0V | GND
+  8  |   0V | 

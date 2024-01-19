@@ -61,3 +61,5 @@ This connector appears to be a standard [ARM 20-pin JTAG].
   6  | 3.3V | TMS     |
   7  |   0V | GND     |
   8  |   0V | TCK     |
+
+See also -> [./Dell-CPLD]

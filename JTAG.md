@@ -35,4 +35,5 @@ reset_config trst_and_srst combined
 adapter speed 20000                  # tell OpenOCD that the adapter runs at 20 MHz
 remote_bitbang use_remote_sleep on   # alternatively, tell OpenOCD not to insert any delays,
                                      # because they're handled on the adapter side
+soft_reset_halt                      # halt the CPU via soft reset, move PC to reset vector
 ```

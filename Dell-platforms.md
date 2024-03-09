@@ -63,3 +63,11 @@ This connector appears to be a standard [ARM 20-pin JTAG].
   8  |   0V | TCK     |
 
 See also: [[Dell CPLD]]
+
+
+### Jumper headers
+
+- **J_IBMC_MFG** enables "manufacturing mode", which means allowing U-Boot interaction[^1]
+- **J_IBMC_RST** resets the BMC
+
+[^1]: https://github.com/neuschaefer/wpcm450/issues/26#issuecomment-1913710311

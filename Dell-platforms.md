@@ -44,7 +44,11 @@ The firmware variant is selected by the presence of [iDRAC cards](./Dell-iDRAC)
 
 ### `BMC_JTAG`
 
-This connector appears to be a standard [ARM 20-pin JTAG].
+This connector appears to be a standard [ARM 20-pin JTAG]:
+
+![pinout diagram of the connector](https://www.robot-italy.com/images/arm-jtag-layout.gif)
+
+_(picture courtesy of robot-italy.com)_
 
 [ARM 20-pin JTAG]: https://developer.arm.com/documentation/dui0499/k/arm-dstream-target-interface-connections/the-arm-jtag-20-connector-pinouts-and-interface-signals/arm-jtag-20-pinouts?lang=en
 
